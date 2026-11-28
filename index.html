@@ -1,0 +1,417 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaunchLane - Know exactly where to find your first customers</title>
+  <meta name="description" content="LaunchLane scans your positioning, matches your price to the right channels, and hands you a 30-day daily checklist with every draft pre-written. 9 growth modules, zero setup.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ NAV ============ -->
+  <header class="site-nav" id="siteNav">
+    <div class="nav-inner">
+      <a class="logo" href="index.html">
+        <span class="logo-mark">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+        </span>
+        LaunchLane
+      </a>
+      <nav class="nav-links" aria-label="Main">
+        <a href="#how">How it works</a>
+        <a href="#features">9 modules</a>
+        <a href="#demo">Try it</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-btn" data-theme-toggle aria-label="Toggle dark mode">
+          <span class="icon-moon">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+          </span>
+          <span class="icon-sun">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          </span>
+        </button>
+        <a class="btn btn-primary" href="app.html">Open Dashboard</a>
+        <button class="nav-burger" id="navBurger" aria-label="Open menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#how">How it works</a>
+      <a href="#features">9 modules</a>
+      <a href="#demo">Try it</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <a href="app.html" style="color:var(--accent-text)">Open Dashboard &#8599;</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <span class="eyebrow">For founders who built the product but can't find buyers</span>
+          <h1>Know exactly <span class="grad">where to find</span> your first customers</h1>
+          <p class="sub">LaunchLane scans your positioning, matches your price to the right channels, and hands you a 30-day daily checklist with every draft pre-written. Nine growth modules. One afternoon to set up. Zero fluff.</p>
+          <div class="hero-ctas">
+            <a class="btn btn-primary btn-lg" href="app.html">Open the demo dashboard</a>
+            <a class="btn btn-ghost btn-lg" href="#features">See the 9 modules</a>
+          </div>
+          <div class="hero-meta">
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> No signup</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Works offline</span>
+            <span><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Demo data - nothing leaves your browser</span>
+          </div>
+        </div>
+
+        <!-- Pure CSS dashboard preview -->
+        <div class="preview" aria-hidden="true">
+          <div class="preview-top">
+            <span class="preview-dot"></span><span class="preview-dot"></span><span class="preview-dot"></span>
+            <span class="preview-badge">Demo mode: data is simulated</span>
+          </div>
+          <div class="preview-body">
+            <div class="preview-side"><i class="on"></i><i></i><i></i><i></i><i></i></div>
+            <div class="preview-main">
+              <div class="preview-kpis">
+                <div class="preview-kpi"><b>780</b><span>Visitors</span></div>
+                <div class="preview-kpi"><b>44</b><span>Signups</span></div>
+                <div class="preview-kpi"><b>5.6%</b><span>Conversion</span></div>
+              </div>
+              <div class="preview-chart">
+                <div class="pc-title">Signups per week</div>
+                <div class="pc-bars"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              </div>
+              <div class="preview-rows">
+                <div class="preview-row"><span class="pr-name">Bottom-funnel SEO</span><span class="pr-bar"><i style="width:92%"></i></span><span class="pr-num">92</span></div>
+                <div class="preview-row"><span class="pr-name">Directories</span><span class="pr-bar"><i style="width:85%"></i></span><span class="pr-num">85</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ STRIP ============ -->
+    <section class="strip">
+      <div class="wrap strip-inner">
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 9 growth modules</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 30-day daily action plan</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Every draft pre-written</span>
+        <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Plan &#8594; Do &#8594; Measure &#8594; Adjust</span>
+      </div>
+    </section>
+
+    <!-- ============ PROBLEMS ============ -->
+    <section class="section" id="problem">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">The real startup killer</span>
+          <h2>Building the product was the easy part</h2>
+          <p>Most great products don't die from bad code. They die quietly - ignored, invisible and leaking the few users they had.</p>
+        </div>
+        <div class="problem-grid">
+          <div class="card problem-card card-hover">
+            <div class="pc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+            </div>
+            <h3>You're invisible</h3>
+            <p>You shipped something genuinely good, but nobody searching, scrolling or asking ever finds it. A great product with zero distribution is a hobby.</p>
+          </div>
+          <div class="card problem-card card-hover">
+            <div class="pc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg>
+            </div>
+            <h3>You're everywhere, so you're nowhere</h3>
+            <p>Posting a little on six channels means real traction on none. Beginners fail by doing everything at once - focus is the entire strategy.</p>
+          </div>
+          <div class="card problem-card card-hover">
+            <div class="pc-icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20"/><path d="M5 7c2 2 5 2 7 0c2 2 5 2 7 0"/><path d="M5 13c2 2 5 2 7 0c2 2 5 2 7 0"/><path d="M5 19c2 2 5 2 7 0c2 2 5 2 7 0"/></svg>
+            </div>
+            <h3>You're leaking users</h3>
+            <p>Even the visitors you win don't stay: a confusing headline loses them in five seconds, and no welcome email ever brings them back.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section" id="how" style="background:var(--card);border-block:1px solid var(--border)">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Plan &#8594; Do &#8594; Measure &#8594; Adjust</span>
+          <h2>From "no idea where to start" to a daily checklist</h2>
+          <p>Four steps, one afternoon. The demo runs on realistic sample data so you can feel the full loop end to end.</p>
+        </div>
+        <div class="how-grid">
+          <div class="how-step">
+            <h3>Describe your product</h3>
+            <p>A two-minute form: what you built, who it's for, your price point, budget and weekly hours. Or load one of three ready examples.</p>
+          </div>
+          <div class="how-step">
+            <h3>Get the scan</h3>
+            <p>The analyzer audits your messaging, profiles your buyers, and matches exactly two channels to your price - not twelve.</p>
+          </div>
+          <div class="how-step">
+            <h3>Execute daily</h3>
+            <p>2-3 small tasks a day for 30 days. Launch packs, buyer replies, outreach sequences - every draft is already written.</p>
+          </div>
+          <div class="how-step">
+            <h3>Measure &amp; adjust</h3>
+            <p>Log weekly numbers. The scoreboard's AI coach says what to do more of, what to keep testing, and what to stop - in plain words.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES: 9 MODULES ============ -->
+    <section class="section" id="features">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Everything in one dashboard</span>
+          <h2>Nine modules that cover the whole go-to-market</h2>
+          <p>Each module is one screen in the demo dashboard, loaded with realistic sample data. Click any card to open its screen.</p>
+        </div>
+        <div class="feat-grid">
+
+          <a class="feat-card" href="app.html#/audit">
+            <span class="feat-num">01</span>
+            <div class="feat-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg></div>
+            <h3>Website Positioning &amp; Competitor Analyzer</h3>
+            <p>Scans your site like a first-time visitor: rewrites confusing headlines, defines clear customer profiles, and finds 3-5 direct competitors with your gap in each.</p>
+            <span class="feat-link">Open Website Audit &#8599;</span>
+          </a>
+
+          <a class="feat-card" href="app.html#/channels">
+            <span class="feat-num">02</span>
+            <div class="feat-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="4"/></svg></div>
+            <h3>Channel-Fit &amp; Buyer Match Engine</h3>
+            <p>Picks only the best two channels for your price point and audience - SEO and directories for a $15 tool, LinkedIn outreach for a $300 one - and explains what to skip.</p>
+            <span class="feat-link">Open Channel Match &#8599;</span>
+          </a>
+
+          <a class="feat-card" href="app.html#/pack">
+            <span class="feat-num">03</span>
+            <div class="feat-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg></div>
+            <h3>Directory &amp; Launch Pack Generator</h3>
+            <p>Taglines, short descriptions, feature bullets and step-by-step submission checklists for Product Hunt, AlternativeTo, SaaSHub and niche directories.</p>
+            <span class="feat-link">Open Launch Pack &#8599;</span>
+          </a>
+
+          <a class="feat-card" href="app.html#/buyers">
+            <span class="feat-num">04</span>
+            <div class="feat-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></div>
+            <h3>High-Intent Buyer &amp; Community Finder</h3>
+            <p>Finds people already complaining about your exact problem on Reddit, LinkedIn and forums - and drafts a helpful, non-spammy reply for each one.</p>
+            <span class="feat-link">Open Buyer Finder &#8599;</span>
+          </a>
+
+          <a class="feat-card" href="app.html#/seo">
+            <span class="feat-num">05</span>
+            <div class="feat-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18"/><path d="M12 3a15 15 0 0 1 0 18 15 15 0 0 1 0-18"/></svg></div>
+            <h3>Bottom-Funnel SEO &amp; AI Search (GEO)</h3>
+            <p>"Your App vs Competitor" pages, "Best Alternatives" roundups and FAQ schema - written to catch buyers on Google and inside ChatGPT and Gemini answers.</p>
+            <span class="feat-link">Open SEO &amp; GEO &#8599;</span>
+          </a>
+
+          <a class="feat-card" href="app.html#/outreach">
+            <span class="feat-num">06</span>
+            <div class="feat-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 2-7 20-4-9-9-4z"/><path d="M22 2 11 13"/></svg></div>
+            <h3>Outreach &amp; Creator Partnership Engine</h3>
+            <p>Newsletter writers, micro-influencers and ideal LinkedIn prospects - plus short, personalized 3-step email and DM sequences that get replies.</p>
+            <span class="feat-link">Open Outreach &#8599;</span>
+          </a>
+
+          <a class="feat-card" href="app.html#/marketplaces">
+            <span class="feat-num">07</span>
+            <div class="feat-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7 5.5 3h13L20 7"/><path d="M4 7v13h16V7"/><path d="M9 20v-6h6v6"/></svg></div>
+            <h3>Integration &amp; App Marketplace Launcher</h3>
+            <p>Checks where your product fits - Slack, Chrome, Shopify, Zapier, Figma - and writes complete store listings plus setup guides for each marketplace.</p>
+            <span class="feat-link">Open Marketplaces &#8599;</span>
+          </a>
+
+          <a class="feat-card" href="app.html#/loops">
+            <span class="feat-num">08</span>
+            <div class="feat-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 2l4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="M7 22l-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg></div>
+            <h3>Viral Loop &amp; Retention Booster</h3>
+            <p>"Powered by" badges, referral rewards, free mini-tools - plus three ready welcome emails that stop the leaky bucket before it starts.</p>
+            <span class="feat-link">Open Growth Loops &#8599;</span>
+          </a>
+
+          <a class="feat-card" href="app.html#/plan">
+            <span class="feat-num">09</span>
+            <div class="feat-icon"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg></div>
+            <h3>30-Day Checklist &amp; Growth Tracker</h3>
+            <p>2-3 small tasks a day, every draft pre-written. Log weekly visitor and signup numbers and the AI coach tells you what to do more of - and what to stop.</p>
+            <span class="feat-link">Open Daily Plan &#8599;</span>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ MINI DEMO ============ -->
+    <section class="section" id="demo" style="background:var(--card);border-block:1px solid var(--border)">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Try the match engine</span>
+          <h2>See the channel match in five seconds</h2>
+          <p>Type any product idea. The mini engine picks the two channels it would focus on - the real dashboard explains and executes them.</p>
+        </div>
+        <div class="minidemo-box">
+          <form class="minidemo-form" id="miniForm">
+            <input class="input" id="miniInput" placeholder="Type your product... e.g. invoicing for freelancers" aria-label="Your product">
+            <button class="btn btn-primary" type="submit" id="miniBtn">Find my channels</button>
+          </form>
+          <div class="md-status" id="miniStatus">Matching channels to your price point<span class="dots"></span></div>
+          <div class="minidemo-result" id="miniResult"></div>
+          <div class="md-cta" id="miniCta" style="display:none">
+            <a href="app.html">See the full plan, drafts and scoreboard in the dashboard &#8599;</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section" id="pricing">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Simple pricing</span>
+          <h2>Start free, upgrade when it pays for itself</h2>
+          <p>The demo dashboard is fully open - pricing below is what the real product would charge.</p>
+        </div>
+
+        <div class="bill-toggle">
+          <span>Monthly</span>
+          <button class="switch" id="billSwitch" aria-label="Toggle yearly billing"></button>
+          <span>Yearly</span>
+          <span class="badge save-badge">Save 20%</span>
+        </div>
+
+        <div class="price-grid">
+          <div class="price-card">
+            <div class="price-name">Free</div>
+            <div class="price-amount"><sup>$</sup><span data-m="0" data-y="0">0</span></div>
+            <div class="price-per" data-per>per month, billed monthly</div>
+            <div class="price-tagline">See the whole system with one project</div>
+            <ul class="price-feats">
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 1 project</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Website audit + channel match</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 7-day starter checklist</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Buyer Finder (5 posts)</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Watermarked exports</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="app.html">Start free</a>
+          </div>
+
+          <div class="price-card highlight">
+            <span class="price-flag">Most popular</span>
+            <div class="price-name">Pro</div>
+            <div class="price-amount"><sup>$</sup><span data-m="29" data-y="23">29</span></div>
+            <div class="price-per" data-per>per month, billed monthly</div>
+            <div class="price-tagline">For solo founders doing distribution seriously</div>
+            <ul class="price-feats">
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 3 projects</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> All 9 growth modules</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Full 30-day daily plan</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> SEO/GEO drafts + CSV export</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Unlimited outreach &amp; reply drafts</li>
+            </ul>
+            <a class="btn btn-primary btn-block" href="app.html">Go Pro</a>
+          </div>
+
+          <div class="price-card">
+            <div class="price-name">Team</div>
+            <div class="price-amount"><sup>$</sup><span data-m="59" data-y="47">59</span></div>
+            <div class="price-per" data-per>per month, billed monthly</div>
+            <div class="price-tagline">For agencies running client growth</div>
+            <ul class="price-feats">
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 10 projects</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> 5 team seats</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Shared scoreboard + weekly digest</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Client-ready PDF reports</li>
+              <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg> Priority support</li>
+            </ul>
+            <a class="btn btn-ghost btn-block" href="app.html">Get Team</a>
+          </div>
+        </div>
+        <p class="price-note">All three buttons open the same free demo. No payment, no signup, no backend.</p>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq" style="background:var(--card);border-block:1px solid var(--border)">
+      <div class="wrap">
+        <div class="section-head">
+          <span class="eyebrow">Questions</span>
+          <h2>Frequently asked</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>Is the AI output real?</summary>
+            <div class="faq-a">In this demo, everything is simulated - no crawling, no API calls, no data leaves your browser. In the real product, the scanner reads your site and drafts are generated by AI, but always editable by you.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Do I need to connect my website?</summary>
+            <div class="faq-a">For the demo, no - the Website Audit screen shows a simulated scan. In the real product you paste your URL and the analyzer rewrites headlines, profiles and competitor lists from your actual page.</div>
+          </details>
+          <details class="faq-item">
+            <summary>I'm pre-launch with zero visitors. Does this still work?</summary>
+            <div class="faq-a">Yes - that is the best time. Directories, communities and outreach work without any existing traffic, and the plan starts with assets you can build in days.</div>
+          </details>
+          <details class="faq-item">
+            <summary>Does this work for e-commerce or services, not just SaaS?</summary>
+            <div class="faq-a">Yes. The channel engine matches channels to your price point and audience - load the candle shop or designer examples in Setup and watch the whole plan change.</div>
+          </details>
+          <details class="faq-item">
+            <summary>How is this different from just asking ChatGPT?</summary>
+            <div class="faq-a">ChatGPT gives you a chat; LaunchLane gives you a system - nine connected modules that turn analysis into a daily checklist, track your numbers weekly, and tell you what to fix next. Execution, not another wall of text.</div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FINAL CTA ============ -->
+    <section class="section">
+      <div class="wrap">
+        <div class="cta-final">
+          <h2>Your plan is already written. Go execute it.</h2>
+          <p>Open the demo dashboard, load an example or describe your product, and start Day 1 in the next five minutes.</p>
+          <a class="btn btn-lg" href="app.html">Open the demo dashboard</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div class="logo" style="font-size:.9rem">
+        <span class="logo-mark" style="width:24px;height:24px;border-radius:7px">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09z"/><path d="m12 15-3-3a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.35 22.35 0 0 1-4 2z"/></svg>
+        </span>
+        LaunchLane
+      </div>
+      <div class="footer-links">
+        <a href="app.html">Dashboard</a>
+        <a href="#features">Modules</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </div>
+      <span id="footYear"></span>
+    </div>
+  </footer>
+
+  <script src="js/data.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>

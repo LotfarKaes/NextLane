@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>LaunchLane - Growth Dashboard</title>
+  <meta name="description" content="LaunchLane demo dashboard: website audit, channel match, launch packs, buyer finder, SEO/GEO, outreach, marketplaces, growth loops and a 30-day daily plan.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+
+    <!-- Sidebar (built by js/app.js) -->
+    <aside class="sidebar" id="sidebar" aria-label="Dashboard navigation"></aside>
+
+    <!-- Main column -->
+    <div class="main-wrap">
+
+      <header class="topbar" id="topbar"></header>
+
+      <!-- Onboarding progress: Setup > Audit > Channels > Plan > Results -->
+      <div class="onboard" id="onboard" aria-label="Onboarding progress"></div>
+
+      <!-- Active screen (rendered by js/app.js) -->
+      <main class="screen" id="screen" aria-live="polite"></main>
+    </div>
+  </div>
+
+  <!-- Toasts + modals -->
+  <div id="toast-wrap" aria-live="polite"></div>
+
+  <!-- Inline data fallback MUST load before app.js.
+       On a web server, app.js fetches data.json instead. -->
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
