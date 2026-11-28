@@ -1,8 +1,8 @@
 /* ============================================================
-   LaunchLane dashboard - app.js
+   NextLane dashboard - app.js
    Vanilla JS. Hash router + one render function per screen.
    Data: fetch('data.json') with inline <script> fallback
-   (window.LAUNCHLANE_DATA) so file:// never crashes.
+   (window.NEXTLANE_DATA) so file:// never crashes.
    ============================================================ */
 'use strict';
 
@@ -205,7 +205,7 @@ function renderSidebar() {
   const side = byId('sidebar');
   side.innerHTML =
     '<div class="sidebar-head">' +
-      '<a class="logo" href="index.html"><span class="logo-mark">' + icon('rocket', 16) + '</span>LaunchLane</a>' +
+      '<a class="logo" href="index.html"><span class="logo-mark">' + icon('rocket', 16) + '</span>NextLane</a>' +
       '<button class="sidebar-close" aria-label="Close menu">&#215;</button>' +
     '</div>' +
     groups +
@@ -312,7 +312,7 @@ function navigate() {
   renderOnboard();
   byId('sidebar').classList.remove('open');
   window.scrollTo(0, 0);
-  document.title = SCREEN_TITLES[route] + ' - LaunchLane';
+  document.title = SCREEN_TITLES[route] + ' - NextLane';
 }
 
 /* ---------- Shared UI builders ---------- */
@@ -1136,7 +1136,7 @@ function renderScoreboard(root) {
     const blob = new Blob([csv], { type: 'text/csv' });
     const a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
-    a.download = 'launchlane-results.csv';
+    a.download = 'nextlane-results.csv';
     document.body.appendChild(a);
     a.click();
     a.remove();
@@ -1288,7 +1288,7 @@ async function loadData() {
     DATA = await res.json();
   } catch (e) {
     // file:// or offline - use the inline <script> fallback
-    DATA = window.LAUNCHLANE_DATA || null;
+    DATA = window.NEXTLANE_DATA || null;
   }
 }
 

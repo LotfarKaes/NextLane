@@ -1,0 +1,7 @@
+{
+  "name": "@nextlane/backend",
+  "version": "0.0.0",
+  "private": true,
+  "description": "Future API service for NextLane. Not implemented until post–Step 10.",
+  "scripts": {}
+}

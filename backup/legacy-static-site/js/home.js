@@ -1,7 +1,7 @@
 /* ============================================================
-   LaunchLane landing page - home.js
+   NextLane landing page - home.js
    Vanilla JS: theme, nav, mini demo, billing toggle.
-   Data comes from js/data.js (window.LAUNCHLANE_DATA).
+   Data comes from js/data.js (window.NEXTLANE_DATA).
    ============================================================ */
 'use strict';
 
@@ -118,5 +118,5 @@
 
   /* ---------- Footer year ---------- */
   var year = document.getElementById('footYear');
-  if (year) year.textContent = 'LaunchLane demo - ' + new Date().getFullYear() + '. Plain HTML, CSS and JavaScript. All data simulated.';
+  if (year) year.textContent = 'NextLane demo - ' + new Date().getFullYear() + '. Plain HTML, CSS and JavaScript. All data simulated.';
 })();

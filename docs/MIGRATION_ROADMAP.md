@@ -1,0 +1,33 @@
+# NextLane migration roadmap (10 steps)
+
+Incremental migration from the static HTML/CSS/JS site (`backup/legacy-static-site/`) to **Next.js · React · TypeScript · Tailwind CSS**.
+
+Work one step at a time: finish the step, commit, push, then ask for the next step.
+
+> **New to this repo?** Read the full tutorial: [BEGINNER_GUIDE.md](./BEGINNER_GUIDE.md) (what / why / how for Step 1 and every step after).
+
+| Step | Focus | Outcome |
+|------|--------|---------|
+| **1** | Foundation | Legacy backup, Next.js app, folder structure, backend placeholder, health API |
+| **2** | Design tokens | Port CSS variables from `styles.css` into Tailwind v4 `@theme` + `globals.css` |
+| **3** | App shell | Root layout, theme toggle, shared `SiteHeader` / `SiteFooter`, Inter fonts |
+| **4** | Landing — top | Hero, trust strip, sticky nav (marketing route group) |
+| **5** | Landing — middle | Problem, how-it-works, 9-module features grid |
+| **6** | Landing — bottom | Mini demo, pricing toggle, FAQ, final CTA |
+| **7** | Data layer | Move `data.json` to typed modules under `src/data/`, shared types |
+| **8** | Dashboard shell | `/dashboard` layout, sidebar, top bar, onboarding progress UI |
+| **9** | Dashboard modules | Port core screens (setup, audit, channels, plan, scoreboard) |
+| **10** | Polish & ship | Metadata/SEO, CSV export, lint/build CI notes, remove dead code |
+
+## Commands
+
+```bash
+npm run dev      # local dev (http://localhost:3000)
+npm run build    # production build
+npm run lint     # ESLint
+npm run typecheck
+```
+
+## Legacy reference
+
+Open `backup/legacy-static-site/index.html` in a browser or serve that folder statically while comparing UI parity.
