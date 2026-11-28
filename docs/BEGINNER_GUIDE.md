@@ -1,6 +1,6 @@
 # NextLane — beginner’s guide (what, why, how)
 
-This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–6)**, and what will happen in **Steps 7–10**.
+This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–7)**, and what will happen in **Steps 8–10**.
 
 Each finished step has its **own section** below (what / why / how). New steps are **added**; older steps are not removed from this guide.
 
@@ -19,12 +19,13 @@ You do **not** need to be an expert. Read one section at a time. After each step
 7. [Step 4 — what we did, why, and how](#step-4--what-we-did-why-and-how)
 8. [Step 5 — what we did, why, and how](#step-5--what-we-did-why-and-how)
 9. [Step 6 — what we did, why, and how](#step-6--what-we-did-why-and-how)
-10. [Project folders (where everything lives)](#project-folders-where-everything-lives)
-11. [Commands you will use often](#commands-you-will-use-often)
-12. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
-13. [Steps 7–10 — preview (what and how)](#steps-710--preview-what-and-how)
-14. [Small glossary](#small-glossary)
-15. [Where to get help](#where-to-get-help)
+10. [Step 7 — what we did, why, and how](#step-7--what-we-did-why-and-how)
+11. [Project folders (where everything lives)](#project-folders-where-everything-lives)
+12. [Commands you will use often](#commands-you-will-use-often)
+13. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
+14. [Steps 8–10 — preview (what and how)](#steps-810--preview-what-and-how)
+15. [Small glossary](#small-glossary)
+16. [Where to get help](#where-to-get-help)
 
 ---
 
@@ -343,6 +344,36 @@ feat: step 6 — mini demo, pricing, FAQ, and final CTA
 
 ---
 
+## Step 7 — what we did, why, and how
+
+**Status: ✅ Step 7 is complete.**
+
+Adds a **typed demo dataset** for the dashboard (Steps 8–9) and wires landing **pricing + FAQ** to JSON.
+
+### What we did
+
+1. **`src/data/demo.json`** — copy of legacy `data.json` (~3k lines).  
+2. **`src/types/demo.ts`** — `DemoData`, `ExampleId`, analysis/channels types, etc.  
+3. **`getDemoData()`** in `src/data/loadDemoData.ts` — single loader (replaces `NEXTLANE_DATA`).  
+4. **`src/data/selectors.ts`** — `demoDataToPricingPlans()`, `demoFaqItems()`.  
+5. **Pricing + FAQ components** read plans/questions from demo data (not duplicated in `marketing.ts`).  
+6. **`GET /api/demo`** — metadata summary for smoke tests.  
+7. **`docs/DATA_LAYER.md`** — how to import data in code.
+
+### What you should see locally
+
+- Landing pricing/FAQ unchanged visually; text comes from `demo.json`.  
+- **http://localhost:3000/api/demo** → `{ version, exampleIds, … }`.  
+- `npm run typecheck` passes with JSON import.
+
+Suggested commit:
+
+```text
+feat: step 7 — typed demo data layer and selectors
+```
+
+---
+
 ## Project folders (where everything lives)
 
 ```
@@ -354,7 +385,8 @@ NextLane/                          ← project root (your Git repo)
 │   ├── README.md                  ← future API (empty for now)
 │   └── package.json
 ├── docs/
-│   ├── BEGINNER_GUIDE.md          ← this file (Steps 1–3 detailed)
+│   ├── BEGINNER_GUIDE.md          ← this file (Steps 1–7 detailed)
+│   ├── DATA_LAYER.md              ← Step 7 data guide
 │   ├── DESIGN_TOKENS.md           ← Step 2 token cheat sheet
 │   └── MIGRATION_ROADMAP.md       ← short step table
 ├── public/                        ← images, icons (served as-is)
@@ -384,6 +416,8 @@ NextLane/                          ← project root (your Git repo)
 │   ├── styles/marketing-sections.css ← Step 5: problem, how, features
 │   ├── styles/marketing-bottom.css  ← Step 6: demo, pricing, FAQ, CTA
 │   ├── lib/miniDemo.ts              ← Step 6: channel match logic
+│   ├── data/                        ← Step 7: demo.json + loaders
+│   ├── types/demo.ts                ← Step 7: DemoData types
 │   ├── hooks/                     ← custom React hooks (later)
 │   ├── lib/                       ← helpers (later)
 │   └── types/                     ← TypeScript types (Step 7+)
@@ -437,28 +471,18 @@ feat: step 3 — marketing shell, header, footer, saved theme
 feat: step 4 — landing hero and trust strip
 feat: step 5 — problem, how-it-works, and features grid
 feat: step 6 — mini demo, pricing, FAQ, and final CTA
+feat: step 7 — typed demo data layer and selectors
 ```
 
 Why this helps beginners: your Git history becomes a **tutorial** — each commit is one lesson.
 
-**Completed steps in detail:** [Step 1](#step-1--what-we-did-why-and-how) · [Step 2](#step-2--what-we-did-why-and-how) · [Step 3](#step-3--what-we-did-why-and-how) · [Step 4](#step-4--what-we-did-why-and-how) · [Step 5](#step-5--what-we-did-why-and-how) · [Step 6](#step-6--what-we-did-why-and-how)
+**Completed steps in detail:** [Step 1](#step-1--what-we-did-why-and-how) · [Step 2](#step-2--what-we-did-why-and-how) · [Step 3](#step-3--what-we-did-why-and-how) · [Step 4](#step-4--what-we-did-why-and-how) · [Step 5](#step-5--what-we-did-why-and-how) · [Step 6](#step-6--what-we-did-why-and-how) · [Step 7](#step-7--what-we-did-why-and-how)
 
 ---
 
-## Steps 7–10 — preview (what and how)
+## Steps 8–10 — preview (what and how)
 
-Below is **what** each **upcoming** step will deliver. Steps **1–6** are documented above (not removed from this guide).
-
-### Step 7 — Data layer (typed demo content)
-
-| | |
-|---|---|
-| **What** | Move **`data.json`** into `src/data/` with **TypeScript types** (`src/types/`) |
-| **Why** | Dashboard modules need the same demo data; types prevent typos |
-| **How** | Import JSON or split by domain (examples, analysis, plan); export types like `Example`, `AnalysisResult`; no live API yet |
-| **You check** | `npm run typecheck` passes; data imports work in a test component or page |
-
----
+Below is **what** each **upcoming** step will deliver. Steps **1–7** are documented above (not removed from this guide).
 
 ### Step 8 — Dashboard shell
 
@@ -503,7 +527,7 @@ Below is **what** each **upcoming** step will deliver. Steps **1–6** are docum
 | 4 ✅ | Hero + preview + strip | `src/components/marketing/`, `marketing-hero.css` |
 | 5 ✅ | Problem, how, features | `marketing-sections.css`, `marketing.ts` |
 | 6 ✅ | Demo, pricing, FAQ, CTA | `marketing-bottom.css`, `miniDemo.ts` |
-| 7 | Typed `data.json` | `src/data/`, `src/types/` |
+| 7 ✅ | Typed `data.json` | `src/data/`, `types/demo.ts` |
 |  8 | Dashboard frame | `src/app/dashboard/` |
 | 9 | Dashboard screens | `src/components/dashboard/` |
 | 10 | SEO, polish, deploy notes | `src/app`, `README.md`, `docs/` |
@@ -532,7 +556,7 @@ For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION
 1. **This guide** — `docs/BEGINNER_GUIDE.md`  
 2. **Short roadmap** — `docs/MIGRATION_ROADMAP.md`  
 3. **Old working UI** — open files in `backup/legacy-static-site/`  
-4. **Next step in chat** — after you push, say e.g. **“Step 7”** and we continue in order  
+4. **Next step in chat** — after you push, say e.g. **“Step 8”** and we continue in order  
 
 Official docs (when you are curious, not required now):
 
@@ -542,4 +566,4 @@ Official docs (when you are curious, not required now):
 
 ---
 
-*Last updated: Steps **1–6** documented in full above. Step 7 = typed demo data.*
+*Last updated: Steps **1–7** documented in full above. Step 8 = dashboard shell.*

@@ -1,0 +1,2970 @@
+{
+  "version": "2.0",
+  "demoNote": "Demo mode: every number, draft and analysis in this app is simulated sample data. Nothing is crawled, scraped or sent anywhere.",
+  "analyzingMessages": [
+    "Reading your website like a first-time visitor...",
+    "Running the 5-second messaging test...",
+    "Mapping your ideal customer profiles...",
+    "Scanning competitors and market gaps...",
+    "Matching channels to your price point and budget...",
+    "Assembling your directory launch pack...",
+    "Writing your 30-day daily action plan..."
+  ],
+  "examples": [
+    {
+      "id": "fokus",
+      "productName": "Fokus",
+      "description": "Calm project management that turns client chaos into one daily action list for solo consultants.",
+      "customer": "Solo consultants managing 3-10 clients",
+      "price": "$15/mo",
+      "businessType": "SaaS",
+      "hours": 6,
+      "budget": "$0-100",
+      "site": "fokus.app"
+    },
+    {
+      "id": "glow",
+      "productName": "Glow Candle Co.",
+      "description": "Hand-poured soy candles with a surprise crystal hidden inside, made in small batches in Austin.",
+      "customer": "Women 25-40 who love cozy decor and meaningful gifts",
+      "price": "$34 / candle",
+      "businessType": "E-commerce",
+      "hours": 10,
+      "budget": "$100-500",
+      "site": "glowcandleco.com"
+    },
+    {
+      "id": "pixel",
+      "productName": "PixelPro Studio",
+      "description": "Landing page design for early-stage startups - fixed price, shipped in 14 days.",
+      "customer": "Pre-seed and bootstrapped startup founders",
+      "price": "$1,200 / project",
+      "businessType": "Service",
+      "hours": 8,
+      "budget": "$100-500",
+      "site": "pixelpro.studio"
+    }
+  ],
+  "analysis": {
+    "fokus": {
+      "currentHeadline": "The ultimate all-in-one productivity workspace for modern teams",
+      "verdict": "Fails the 5-second test. Words like 'ultimate', 'all-in-one' and 'modern teams' describe nothing. A consultant landing here cannot tell who it is for, what problem it solves, or why it beats Trello - so they leave.",
+      "rewrites": [
+        "Plan client work in one calm timeline - built for solo consultants",
+        "Stop juggling Trello, email and Slack to manage 8 clients",
+        "Know exactly what to do for every client, every morning"
+      ],
+      "icp": [
+        {
+          "name": "The overloaded solo consultant",
+          "traits": "3-10 retainer clients, works alone, bills $50-120/h, lives in email and Slack",
+          "pains": "Tasks scattered across 5 tools; drops follow-ups; Sunday nights spent reconstructing what is due",
+          "where": [
+            "r/consulting",
+            "Indie Hackers",
+            "LinkedIn consultant groups"
+          ]
+        },
+        {
+          "name": "The boutique duo (2-3 person consultancy)",
+          "traits": "Two partners plus a VA, 6-15 clients, values shared visibility over reporting",
+          "pains": "Team tools like Asana feel heavy; client work mixes with internal admin; no single daily priority",
+          "where": [
+            "Facebook groups for boutique agencies",
+            "r/agency",
+            "agency newsletters"
+          ]
+        }
+      ],
+      "competitors": [
+        {
+          "name": "Trello",
+          "pricing": "Free; $5/user/mo",
+          "positioning": "Flexible boards anyone can shape",
+          "strength": "Huge brand, free tier, instant familiarity",
+          "weakness": "Empty canvas: solo consultants must invent their own client system and it decays",
+          "yourGap": "Fokus is opinionated: client work arrives pre-structured as a daily list, not blank boards"
+        },
+        {
+          "name": "Notion",
+          "pricing": "Free; $10/seat/mo",
+          "positioning": "One workspace for docs, wikis and projects",
+          "strength": "Endlessly flexible, strong template ecosystem",
+          "weakness": "Setup rabbit hole; users spend weekends building systems instead of doing client work",
+          "yourGap": "Zero setup: import your client list and Monday morning is already planned"
+        },
+        {
+          "name": "Asana",
+          "pricing": "Free; $10.99/user/mo",
+          "positioning": "Team project management with timelines and reporting",
+          "strength": "Powerful for teams of 10+, mature workflows",
+          "weakness": "Overkill for a solo consultant; notifications noise; priced per seat for teams",
+          "yourGap": "Built for a workforce of one: no seats, no admin, no meeting features"
+        },
+        {
+          "name": "Hello Bonsai",
+          "pricing": "$25/mo",
+          "positioning": "Business admin suite for freelancers (invoices, contracts, CRM)",
+          "strength": "Owns the 'freelancer back office' mindshare",
+          "weakness": "Project execution is shallow; invoices are first-class, daily client work is not",
+          "yourGap": "Fokus owns the 'what do I do today on each client' layer Bonsai ignores"
+        }
+      ],
+      "positioning": "For solo consultants drowning in client chaos, Fokus turns scattered messages, files and deadlines into one daily action list - an opinionated client-work hub, not another empty canvas like Trello or Notion."
+    },
+    "glow": {
+      "currentHeadline": "Hand-poured soy candles - home fragrance made with love",
+      "verdict": "Fails the 5-second test for buying intent. 'Made with love' describes every candle shop on the internet. Nothing says what makes it different (hidden crystal), nothing says who it is for (gift buyers), and there is no price anchor to qualify visitors.",
+      "rewrites": [
+        "Soy candles with a real crystal hidden inside - under $40, poured in Austin",
+        "The candle that gifts itself: find a crystal at the last burn",
+        "Small-batch crystal candles - the gift they'll actually post about"
+      ],
+      "icp": [
+        {
+          "name": "The cozy gift-giver",
+          "traits": "Women 25-40, buys 6+ gifts/year, shops Instagram and Pinterest, $30-60 per gift sweet spot",
+          "pains": "Gifts feel generic; wants something Instagram-worthy with a story behind it",
+          "where": [
+            "Instagram Reels",
+            "Pinterest search",
+            "r/gifts and r/candles"
+          ]
+        },
+        {
+          "name": "The self-care ritualist",
+          "traits": "Buys for herself monthly, values ritual and aesthetics, follows cozy-decor creators",
+          "pains": "Wants a repeatable 'wind down' product that feels special, not mass-made",
+          "where": [
+            "TikTok #selfcare",
+            "Facebook home-decor groups",
+            "Etsy favorites"
+          ]
+        }
+      ],
+      "competitors": [
+        {
+          "name": "Etsy crystal-candle sellers",
+          "pricing": "$18-32",
+          "positioning": "Thousands of small sellers, interchangeable listings",
+          "strength": "Marketplace traffic you can borrow from day one",
+          "weakness": "Generic photos, no brand story, inconsistent quality perception",
+          "yourGap": "A real brand site + Reels presence makes Glow feel premium at a similar price"
+        },
+        {
+          "name": "Bath & Body Works",
+          "pricing": "$25-30 (3-wick)",
+          "positioning": "Mass-market fragrance, constant sales",
+          "strength": "Distribution, brand recognition, scent range",
+          "weakness": "Zero story, synthetic-dominant, nothing personal about the purchase",
+          "yourGap": "Glow sells a moment (crystal reveal) mass brands structurally cannot"
+        },
+        {
+          "name": "Local Austin boutiques",
+          "pricing": "$28-42",
+          "positioning": "Local artisan goods, in-store only",
+          "strength": "Trust, immediacy, tourist foot traffic",
+          "weakness": "No online funnel, no repeat-purchase mechanics, tiny reach",
+          "yourGap": "Glow can serve the same buyer online with subscription + gifting angles"
+        },
+        {
+          "name": "Other Instagram candle brands",
+          "pricing": "$30-45",
+          "positioning": "Aesthetic-first DTC candle shops",
+          "strength": "Strong Reels game, influencer relationships",
+          "weakness": "Most lack a unique physical hook - they compete on vibes alone",
+          "yourGap": "The crystal-reveal mechanic is inherently shareable content, not just vibes"
+        }
+      ],
+      "positioning": "Glow Candle Co. makes small-batch soy candles with a genuine crystal hidden inside - so every gift has a reveal moment, every reorder has a story, and every $34 candle feels worth posting about."
+    },
+    "pixel": {
+      "currentHeadline": "Freelance designer with 10 years of experience",
+      "verdict": "Fails the 5-second test. 'Designer with experience' is a job title, not an offer. Founders can't tell what you make, in how long, at what price - so they scroll past to someone with a concrete promise.",
+      "rewrites": [
+        "Landing pages that turn startup visitors into users - designed in 14 days, fixed $1,200",
+        "Your startup's landing page, designed and live in 2 weeks. No agencies, no scope creep",
+        "The last landing page you'll need before launch - one flat price, 14 days"
+      ],
+      "icp": [
+        {
+          "name": "The pre-seed founder preparing to launch",
+          "traits": "Raised $50-500k, technical (often no designer), launching in 4-8 weeks, has copy but no page",
+          "pains": "Templates look generic; agencies quote $5k+ and 6 weeks; their own Figma attempts look DIY",
+          "where": [
+            "r/startups",
+            "Indie Hackers",
+            "X/Twitter build-in-public"
+          ]
+        },
+        {
+          "name": "The indie hacker shipping v1",
+          "traits": "Solo maker, $0-15k MRR goal, needs one great page + waitlist, budget-conscious",
+          "pains": "Conversion matters more than beauty; needs someone who understands funnels, not just pixels",
+          "where": [
+            "Product Hunt discussions",
+            "Indie Hackers",
+            "maker Discord servers"
+          ]
+        }
+      ],
+      "competitors": [
+        {
+          "name": "Fiverr logo/landing gigs",
+          "pricing": "$50-300",
+          "positioning": "Fast and cheap global marketplace",
+          "strength": "Price and speed; infinite supply",
+          "weakness": "Lottery quality; no strategy; zero understanding of startup funnels",
+          "yourGap": "PixelPro sells conversion thinking + fixed scope, not files"
+        },
+        {
+          "name": "DesignJoy (productized subscription)",
+          "pricing": "$2,495/mo",
+          "positioning": "Senior designer subscription, one request at a time",
+          "strength": "Great brand, async delivery, quality reputation",
+          "weakness": "Monthly commitment too heavy for a one-page need",
+          "yourGap": "PixelPro sells the single page founders actually need, at 1/2 the monthly cost"
+        },
+        {
+          "name": "Upwork freelancers",
+          "pricing": "$40-90/h",
+          "positioning": "Flexible hourly hiring",
+          "strength": "Huge pool, reviews, escrow",
+          "weakness": "Hourly pricing invites scope anxiety; vetting takes days",
+          "yourGap": "Fixed price ($1,200), fixed timeline (14 days), fixed scope - no hourly meter running"
+        },
+        {
+          "name": "Small design agencies",
+          "pricing": "$5,000-15,000 / project",
+          "positioning": "Full brand + web packages",
+          "strength": "Depth: brand systems, motion, multi-page sites",
+          "weakness": "Overkill before product-market fit; long contracts; PM overhead",
+          "yourGap": "One page, two weeks, launch-stage budget - agencies structurally can't sell this"
+        }
+      ],
+      "positioning": "PixelPro designs conversion-focused landing pages for early-stage startups: one page, one flat price of $1,200, live in 14 days - the exact scope agencies won't sell and marketplaces can't deliver."
+    }
+  },
+  "channels": {
+    "fokus": {
+      "top": [
+        {
+          "rank": 1,
+          "name": "Bottom-funnel SEO + AI answers (GEO)",
+          "fit": 92,
+          "effort": "Medium",
+          "timeToResult": "4-6 weeks",
+          "cost": "$0",
+          "why": "Consultants with a wallet open search 'Trello alternative for consultants' and ask ChatGPT the same question. At $15/mo you need organic, low-CAC traffic - and comparison pages are exactly what both Google and AI assistants quote."
+        },
+        {
+          "rank": 2,
+          "name": "Software directories & launch platforms",
+          "fit": 85,
+          "effort": "Low",
+          "timeToResult": "1-2 weeks",
+          "cost": "$0",
+          "why": "Product Hunt, AlternativeTo and SaaSHub send real trials in week one and hand you trust-building backlinks. Fastest zero-budget win for a $15/mo tool."
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Paid ads",
+          "reason": "Your budget is $0-100/mo and category CPCs run $4-8. You would buy 15 clicks before running out of money."
+        },
+        {
+          "name": "LinkedIn outreach",
+          "reason": "At $180/year per customer, even a great month closes 5 accounts. The math only works above $100/mo ACV."
+        },
+        {
+          "name": "Newsletter sponsorships",
+          "reason": "Relevant freelance newsletters charge $150-400 per send. One placement must outperform what free channels already deliver."
+        }
+      ]
+    },
+    "glow": {
+      "top": [
+        {
+          "rank": 1,
+          "name": "Instagram Reels + TikTok organic",
+          "fit": 90,
+          "effort": "Medium",
+          "timeToResult": "2-4 weeks",
+          "cost": "$0-50 (props)",
+          "why": "Pour videos and crystal reveals are inherently watchable, and gift-buyers live on these apps. One 30k-view Reel historically beats a month of $200 ad spend for a $34 AOV product."
+        },
+        {
+          "rank": 2,
+          "name": "Pinterest + Google search (gift intent)",
+          "fit": 82,
+          "effort": "Medium",
+          "timeToResult": "3-6 weeks",
+          "cost": "$0",
+          "why": "Searches like 'crystal candles' and 'candle gift under $40' carry wallet-out intent. Pins keep sending traffic for months - the only channel that compounds while you sleep."
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Cold email / LinkedIn",
+          "reason": "You sell to consumers, not inboxes at companies. It would read as spam and burn the brand."
+        },
+        {
+          "name": "Google Ads",
+          "reason": "Candle keywords cost $1.50-3 per click. At $34 AOV with ~45% margin, ads lose money until repeat rate is proven."
+        },
+        {
+          "name": "Product Hunt launch",
+          "reason": "Its audience hunts software, not soy wax. Effort would land in front of the wrong buyers."
+        }
+      ]
+    },
+    "pixel": {
+      "top": [
+        {
+          "rank": 1,
+          "name": "LinkedIn outreach (founders + dev agencies)",
+          "fit": 91,
+          "effort": "Medium",
+          "timeToResult": "1-2 weeks",
+          "cost": "$0",
+          "why": "At $1,200 per project, closing 2 clients a month is a $28.8k/yr run rate - 30 personalized DMs a week is enough. Founders announce launches publicly (build-in-public), so intent is visible."
+        },
+        {
+          "rank": 2,
+          "name": "Partnerships with dev agencies & no-code freelancers",
+          "fit": 84,
+          "effort": "Low",
+          "timeToResult": "2-4 weeks",
+          "cost": "$0",
+          "why": "Agencies and Webflow/development freelancers constantly need design overflow but hate hiring. One warm partner can send 2-4 projects a month - recurring, referral-priced, zero acquisition cost."
+        }
+      ],
+      "rejected": [
+        {
+          "name": "SEO",
+          "reason": "One-person service with limited capacity: months of content work to rank, then you can serve maybe 4 projects/month anyway. Revisit when you raise prices."
+        },
+        {
+          "name": "Product Hunt",
+          "reason": "You are the product hunter's customer, not its audience - founders there buy tools, not design services directly."
+        },
+        {
+          "name": "Paid ads",
+          "reason": "Design-service keywords cost $60-120 per lead. One landing ($1,200) barely covers a month of ads with zero guarantee."
+        }
+      ]
+    }
+  },
+  "launchPack": {
+    "fokus": {
+      "taglines": [
+        "Fokus - one calm daily list for every client you serve",
+        "Project management that plans your Monday before you wake up",
+        "The client hub for solo consultants - no boards to build, no seats to buy"
+      ],
+      "shortDescription": "Fokus is project management built for solo consultants. Connect your clients once and Fokus turns scattered emails, files and deadlines into a single daily action list - so you always know what to do next for every client. Unlike Trello or Notion, there is no setup rabbit hole and no empty canvas: your week is planned the moment you log in. $15/mo, unlimited clients, cancel anytime.",
+      "featureBullets": [
+        "One daily action list across all clients - auto-prioritized every morning",
+        "Client timelines that merge email threads, files and deadlines in one view",
+        "Morning brief: what is due today, what slipped, what can wait",
+        "Client portal sharing with read-only progress views",
+        "Works solo from day one - no seats, no admin panel, no setup wizard"
+      ],
+      "directories": [
+        {
+          "name": "Product Hunt",
+          "url": "producthunt.com",
+          "fit": "High",
+          "why": "Biggest early-adopter audience; a top-10 day finish can bring 500-1500 visits plus lasting backlinks.",
+          "checklist": [
+            "Create maker profile with photo and bio",
+            "Paste tagline (max 60 chars) and short description",
+            "Prepare gallery: 5 images - logo, daily list, client timeline, portal, pricing",
+            "Schedule launch for Tuesday-Thursday, 12:01 AM PT",
+            "Line up 5 supporters for first-hour comments (no vote begging)",
+            "Prep maker comment: why you built it, who it is for"
+          ]
+        },
+        {
+          "name": "AlternativeTo",
+          "url": "alternativeto.net",
+          "fit": "High",
+          "why": "Ranks on Google for 'X alternative' searches - exactly your bottom-funnel buyers.",
+          "checklist": [
+            "Submit as application under 'Project Management'",
+            "Add as alternative to Trello, Asana and Notion",
+            "Fill pricing ($15/mo), platforms and screenshots",
+            "Write 2-sentence 'why is Fokus a good alternative' answer",
+            "Ask existing users to upvote the listing"
+          ]
+        },
+        {
+          "name": "SaaSHub",
+          "url": "saashub.com",
+          "fit": "Medium",
+          "why": "Fast approval, clean dofollow listing, competes on the same 'alternatives' keywords.",
+          "checklist": [
+            "Submit with tagline and description from this pack",
+            "Add 4 screenshots and pricing",
+            "List alternatives: Trello, Notion, Asana, Bonsai",
+            "Verify listing email and claim ownership"
+          ]
+        },
+        {
+          "name": "Capterra",
+          "url": "capterra.com",
+          "fit": "Medium",
+          "why": "Buyers here are actively comparing tools with budget. Free listing; reviews compound over months.",
+          "checklist": [
+            "Create free vendor profile",
+            "Fill product details, pricing and screenshots",
+            "Enable 'collect reviews' link and send to 5 friendly users",
+            "Add FAQ from the SEO module to the profile"
+          ]
+        }
+      ]
+    },
+    "glow": {
+      "taglines": [
+        "A candle with a secret: find the crystal at the last burn",
+        "Small-batch soy candles that reveal a crystal - and a compliment",
+        "The $34 gift that looks $60 and burns for 45 hours"
+      ],
+      "shortDescription": "Glow Candle Co. pours small-batch soy candles in Austin, each hiding a genuine crystal revealed at the final burn. Every candle is a gift with a built-in reveal moment: 45-hour burn time, clean soy wax, reusable glass, and a surprise stone - amethyst, rose quartz or citrine - at the bottom. Under $40, shipped in 2-4 days, packaged to be posted.",
+      "featureBullets": [
+        "Genuine crystal hidden in every candle (amethyst, rose quartz or citrine)",
+        "45-hour burn time, clean-burning soy wax, phthalate-free fragrance",
+        "Gift-ready packaging - ribbon, reveal card and care card included",
+        "Reusable amber glass jar with bamboo lid",
+        "Hand-poured in Austin in weekly batches of 120"
+      ],
+      "directories": [
+        {
+          "name": "Etsy",
+          "url": "etsy.com",
+          "fit": "High",
+          "why": "Borrow existing gift-buyer traffic immediately; Etsy ranks on Google for 'crystal candle' searches from day one.",
+          "checklist": [
+            "List with title: 'Crystal Candle | Hidden Gemstone | Soy Candle Gift | Birthday Gift for Her'",
+            "Upload 10 photos: pour, jar, reveal card, lit, packaging, scale shot",
+            "Fill attributes (occasion, scent, wax) - they drive Etsy search",
+            "Enable free-shipping guarantee badge",
+            "Ask 5 past customers/friends for the first 5 reviews (Etsy requires ~25 chars each)"
+          ]
+        },
+        {
+          "name": "Google Shopping (free listings)",
+          "url": "google.com/shopping",
+          "fit": "High",
+          "why": "Free product listings appear in the Shopping tab when people search 'crystal candle' - pure intent, zero CPC.",
+          "checklist": [
+            "Create Google Merchant Center account",
+            "Connect Shopify/WooCommerce feed or upload CSV (title, price, image, GTIN optional)",
+            "Verify + claim website URL",
+            "Enable free listings (surfaces across Google)",
+            "Check disapprovals weekly for the first month"
+          ]
+        },
+        {
+          "name": "Amazon Handmade",
+          "url": "amazon.com/handmade",
+          "fit": "Medium",
+          "why": "Application-only (keeps it artisan) and buyers arrive with Prime-wallet trust. Worth the paperwork.",
+          "checklist": [
+            "Apply as artisan (photos of your process required)",
+            "Build listing with 6 images + crystal-reveal video clip",
+            "Price $34 + Prime shipping cushion",
+            "Enroll in 'Handmade Gifts' seasonal events"
+          ]
+        },
+        {
+          "name": "Instagram Shop",
+          "url": "instagram.com",
+          "fit": "High",
+          "why": "Turns your Reels audience into buyers without leaving the app - tags on Reels are your highest-intent social surface.",
+          "checklist": [
+            "Switch to Business account + connect Facebook Page",
+            "Upload catalog via Shopify (auto-sync prices/stock)",
+            "Submit for Shop approval",
+            "Tag products in every Reel and Story once approved"
+          ]
+        }
+      ]
+    },
+    "pixel": {
+      "taglines": [
+        "PixelPro - startup landing pages, designed in 14 days, $1,200 flat",
+        "Your launch page, live before your next investor update",
+        "Conversion-first landing design for founders who ship"
+      ],
+      "shortDescription": "PixelPro designs conversion-focused landing pages for early-stage startups. One page, one flat price ($1,200), live in 14 days: strategy call, wireframe, two design directions, mobile-first build in Framer or Webflow, and conversion notes you keep forever. No retainers, no scope creep - built by a 10-year designer who has shipped 60+ startup pages.",
+      "featureBullets": [
+        "Fixed scope: strategy, 2 design directions, 1 revision round, live build",
+        "14-day delivery or you don't pay the second half",
+        "Framer or Webflow build included - handoff-free, you can edit it after",
+        "Conversion teardown of your current page included in week 1",
+        "60+ startup pages shipped since 2019 - portfolio on request"
+      ],
+      "directories": [
+        {
+          "name": "Dribbble",
+          "url": "dribbble.com",
+          "fit": "High",
+          "why": "Where founders and agencies go to judge design quality. Your shots are your SEO here.",
+          "checklist": [
+            "Upgrade to Pro (removes watermarks, enables contact button)",
+            "Post 6 shots: 3 landing pages, 1 teardown graphic, 2 process frames",
+            "Every shot links to the live page or case study",
+            "Fill bio with positioning line + 'Available for projects'"
+          ]
+        },
+        {
+          "name": "Behance",
+          "url": "behance.net",
+          "fit": "Medium",
+          "why": "Case studies rank on Google ('landing page case study fintech') - long-tail proof.",
+          "checklist": [
+            "Publish 2 full case studies (problem, process, result, numbers)",
+            "Add 'Available for freelance' badge in profile settings",
+            "Curate one moodboard per niche (SaaS, fintech, AI tools)",
+            "Cross-embed case studies on your site for backlink symmetry"
+          ]
+        },
+        {
+          "name": "Clutch",
+          "url": "clutch.com",
+          "fit": "Medium",
+          "why": "Startups comparing 'design agency vs freelancer' check Clutch reviews - your 3 client reviews live here.",
+          "checklist": [
+            "Create free provider profile (agency-style is allowed for studios)",
+            "Request 3 client reviews via Clutch's form (they interview clients)",
+            "Add portfolio items and service focus 'Landing pages'",
+            "Set budget band $1,000-5,000 so you appear in startup filters"
+          ]
+        },
+        {
+          "name": "DesignRush",
+          "url": "designrush.com",
+          "fit": "Low",
+          "why": "Aggregator traffic is lower intent, but the free listing earns another branded search result for your name.",
+          "checklist": [
+            "Free listing with portfolio link",
+            "Answer their agency questionnaire (takes 20 min)",
+            "Skip their paid placement - not worth it at your volume"
+          ]
+        }
+      ]
+    }
+  },
+  "buyers": {
+    "fokus": {
+      "posts": [
+        {
+          "id": "p1",
+          "platform": "Reddit",
+          "where": "r/consulting",
+          "author": "u/strategy_sam",
+          "intent": "High",
+          "text": "I manage 7 clients across Trello, a notebook and 40 browser tabs. Every Sunday I rebuild my to-do list from scratch. How do you all track deliverables across retainer clients without drowning?",
+          "signal": "Names the exact tool stack + the exact pain Fokus removes. Actively asking for a fix.",
+          "reply": "I felt this exact pain - my Sunday rebuild ritual was the reason I built Fokus. Honest take: the fix is less about another board and more about one place that assembles 'what's due for each client today' automatically. Two things that helped me before the tool existed: (1) one Trello list per client, sorted by due date, nothing else; (2) a Friday 30-min sweep to pre-plan Monday. If you want, happy to share how I structure it - no pitch."
+        },
+        {
+          "id": "p2",
+          "platform": "Reddit",
+          "where": "r/freelance",
+          "author": "u/brandi_mktg",
+          "intent": "High",
+          "text": "Client work tracking is killing me. I have 5 retainer clients and I keep missing small deliverables. Asana feels like overkill for one person. What are you using?",
+          "signal": "Says 'Asana feels like overkill for one person' - your positioning statement verbatim.",
+          "reply": "Solo here too - Asana's team features are exactly why I bounced off it. What worked for me was flipping the model: instead of a project board I look at, the tool hands me a list. If you want a lightweight test, write tomorrow's 3 priorities per client in one note each evening; it shows whether the 'daily list' approach fits before you adopt anything. (For transparency: I build Fokus, a daily-list tool for exactly this - happy to answer questions.)"
+        },
+        {
+          "id": "p3",
+          "platform": "Indie Hackers",
+          "where": "Solo consulting group",
+          "author": "Priya R.",
+          "intent": "Medium",
+          "text": "Solo consultants: what does your project management stack look like in 2026? I'm on Notion + Google Calendar and dropping balls occasionally.",
+          "signal": "Stack question with a visible failure ('dropping balls'). Good fit for a process-first answer.",
+          "reply": "Notion + Calendar works until client count passes ~4, then context-switching eats you. The stack that survived for me: Calendar for time, one doc per client for context, and a daily assembler that merges both into one list. That third piece is what I now ship as Fokus. If you're DIY-ing it, a Notion dashboard with a 'today' filtered view gets you 70% there."
+        },
+        {
+          "id": "p4",
+          "platform": "LinkedIn",
+          "where": "Consultant post",
+          "author": "Marcus T. - operations consultant",
+          "intent": "Medium",
+          "text": "Unpopular opinion: most consultants don't need Asana. They need to stop treating client work like a software team. Still waiting for a tool that just tells me what to do today on each client.",
+          "signal": "Publicly describes your product in one sentence. High-visibility place to be useful.",
+          "reply": "This is exactly the gap I kept hitting as a consultant - 'tell me what to do today, per client' is a different job than team project management. I've been building that as Fokus; happy to give you a walkthrough if you're curious, and either way I'd love to hear how you structure client work now."
+        },
+        {
+          "id": "p5",
+          "platform": "Facebook group",
+          "where": "Freelance Consultants Collective (12k members)",
+          "author": "Danielle W.",
+          "intent": "High",
+          "text": "Looking for a simple PM tool. Asana is too heavy, Trello is too loose. Needs: daily view across clients, reminders, nothing else. Budget under $20/mo.",
+          "signal": "Explicit requirements + budget that matches your price exactly.",
+          "reply": "Fokus was built for this exact spec - daily view across clients, reminders, no team features. It's $15/mo. If you try it, I'd genuinely love your feedback on the daily brief: that screen is where most of the magic is. (Mod: hope a founder answer is OK - removing if not.)"
+        }
+      ]
+    },
+    "glow": {
+      "posts": [
+        {
+          "id": "p1",
+          "platform": "Reddit",
+          "where": "r/candles",
+          "author": "u/cozykat",
+          "intent": "High",
+          "text": "Looking for a candle gift that's actually special - everyone gets my mom a plain candle. Budget under $40. Does anything with a surprise or story exist?",
+          "signal": "Gift intent + budget matches exactly + asks for exactly your hook.",
+          "reply": "You're describing exactly why we pour Glow candles - each one hides a real crystal (amethyst, rose quartz or citrine) that appears at the final burn, so the gift has a second moment a week later. $34, soy wax, gift packaging included. If you want a non-brand answer too: any candle with a 'reveal' mechanic or a handwritten note will always beat a plain jar. Happy to answer burn-time questions either way."
+        },
+        {
+          "id": "p2",
+          "platform": "Reddit",
+          "where": "r/gifts",
+          "author": "u/dan_gifts",
+          "intent": "High",
+          "text": "Gift for mom who loves candles but I bought her one last year and it was meh. Want something under $40 that feels more personal. Ideas?",
+          "signal": "Repeat gift problem - the exact gap 'personal + story' fills.",
+          "reply": "Personal beats expensive here. Two ideas under $40: (1) a candle with a hidden crystal inside - the reveal on the last burn makes it a two-part gift (Glow Candle Co. is mine, $34, no pressure); (2) any local pour-your-own workshop if she likes experiences. Either way, add a handwritten note about WHY you picked the scent - that's the part they keep."
+        },
+        {
+          "id": "p3",
+          "platform": "Facebook group",
+          "where": "Home Decor & Cozy Vibes (86k members)",
+          "author": "Jess R.",
+          "intent": "Medium",
+          "text": "Where do you all buy crystal candles that aren't dropshipped? I keep seeing the same AliExpress ones on IG ads.",
+          "signal": "Trust-conscious buyer actively looking - perfect place to show your process.",
+          "reply": "Great filter to use, honestly. Real makers usually show: pouring videos (hands, workspace), batch dates, and the actual crystals before setting. We're Glow Candle Co. - we post every Friday's pour from our Austin studio, crystals photographed before they go in. Whatever you buy, ask a seller for a pour video; dropshippers never have one."
+        },
+        {
+          "id": "p4",
+          "platform": "TikTok comment",
+          "where": "Under a viral candle-melting video",
+          "author": "@notyouravgmel",
+          "intent": "Medium",
+          "text": "ok but where do I find the ones with crystals inside?? every comment is asking and no one answers",
+          "signal": "Pooled demand in comments - answer + link in bio converts spectators.",
+          "reply": "We make exactly this - Glow Candle Co., crystal revealed at the final burn, $34. Link in bio. (To everyone asking here: look for small-batch sellers who show the pour + the actual stone, so you know it's real.)"
+        },
+        {
+          "id": "p5",
+          "platform": "Pinterest",
+          "where": "Search insight",
+          "author": "Trend data",
+          "intent": "High",
+          "text": "Searches rising: 'crystal candle' +64% YoY, 'candle gift for her under 40' +41%, 'soy candle aesthetic' +28%. Top pins all show the reveal moment.",
+          "signal": "Not a single post - a demand map. Pin titles should use these exact phrases.",
+          "reply": "Action: create 5 pins this week titled with these exact searches. Pin 1: crystal reveal clip. Pin 2: '45-hour burn' photo with text overlay. Pin 3: gift packaging flat-lay. Pin 4: scent guide. Pin 5: behind-the-scenes pour. Each pins to the product page, not the homepage."
+        }
+      ]
+    },
+    "pixel": {
+      "posts": [
+        {
+          "id": "p1",
+          "platform": "Reddit",
+          "where": "r/startups",
+          "author": "u/ceo_of_nothing",
+          "intent": "High",
+          "text": "Launching in 5 weeks. Product works, copy is written, but our landing page is embarrassing. Agencies quoted us $8k and 2 months. What are founders actually doing for landing pages now?",
+          "signal": "Budget conflict ($8k too much) + hard deadline = your exact offer.",
+          "reply": "Founder-side reality: you need one page that converts, not a brand system. That's why fixed-scope designers exist now - flat price, two weeks. I do exactly this (landing pages for early-stage startups, $1,200, 14 days - PixelPro). Non-pitch advice that works regardless: steal structure from 3 pages in your category, keep one primary CTA, and ship v1 ugly-but-clear. Happy to do a free 5-min teardown of yours if useful."
+        },
+        {
+          "id": "p2",
+          "platform": "Indie Hackers",
+          "where": "Design & launch thread",
+          "author": "Tom W. (building in public)",
+          "intent": "High",
+          "text": "Who designs your landing pages? I can code anything but everything I design looks like 2012 Bootstrap. Willing to pay someone who gets conversions, not just pretty.",
+          "signal": "Explicit buying intent + names the conversion angle that is your differentiator.",
+          "reply": "'Gets conversions, not just pretty' is the whole spec. Process that works: start from your hero copy, design the first screen around ONE action, then earn the scroll. I run this as a 14-day fixed-scope service (PixelPro) - week 1 teardown + wireframe, week 2 design + Framer build. If you want to DIY first, my free checklist: headline promise, 3-step how-it-works, single proof section, one CTA repeated 3 times."
+        },
+        {
+          "id": "p3",
+          "platform": "X/Twitter",
+          "where": "Build-in-public reply thread",
+          "author": "@mira_builds",
+          "intent": "Medium",
+          "text": "Unpopular: most indie landing pages convert terribly. Everyone copies the same Tailwind template. Who are the designers that actually understand funnels?",
+          "signal": "Asks for recommendations publicly - a name-drop here is warm, not cold.",
+          "reply": "This is exactly the gap I built PixelPro around - every project starts with a conversion teardown of the current page before any pixels. Recommend starting with your headline A/B (promise vs pain) before touching layout; most 'bad design' is actually unclear promise. Happy to look at yours, Mira - free 5-point teardown, no strings."
+        },
+        {
+          "id": "p4",
+          "platform": "LinkedIn",
+          "where": "Founder post",
+          "author": "Josh P. - fintech founder",
+          "intent": "High",
+          "text": "Just raised our pre-seed. Next 60 days: new landing page, waitlist, pilot outreach. If anyone knows a designer who works fast and speaks 'conversion' - tag them.",
+          "signal": "Budget + urgency + public ask for referrals. Perfect timing.",
+          "reply": "Congrats on the round, Josh! This is exactly what I do: conversion-first landing pages for early-stage startups, fixed $1,200, live in 14 days (recent fintech + devtool examples in my featured section). I can start with a free 5-point teardown of your current page this week - useful whether we work together or not."
+        },
+        {
+          "id": "p5",
+          "platform": "Reddit",
+          "where": "r/SaaS",
+          "author": "u/bootstrapped_ben",
+          "intent": "Medium",
+          "text": "MRR at $900. My landing page converts at 1.2%. At what point do you pay a designer vs keep iterating yourself?",
+          "signal": "Conversion math question - answer earns trust with the whole thread, not just OP.",
+          "reply": "Quick math: at $900 MRR and 1.2%, doubling conversion = doubling traffic's value, which usually beats another month of features. Rule of thumb I give founders: iterate yourself while copy is unclear (cheap fixes), pay a designer once copy works but layout/mobile/proof fight you. I do fixed-price 14-day redesigns ($1,200, PixelPro) - and even if you DIY, spend this week on your headline; it's usually 80% of the lift."
+        }
+      ]
+    }
+  },
+  "seo": {
+    "fokus": {
+      "comparisons": [
+        {
+          "title": "Fokus vs Trello: which fits a solo consultant in 2026?",
+          "keyword": "fokus vs trello",
+          "meta": "Fokus vs Trello compared for solo consultants: setup time, daily planning, client views and pricing. See where a $15/mo client hub beats a $5/mo empty canvas.",
+          "outline": [
+            "The 5-second verdict table",
+            "Where Trello wins (free, flexible, familiar)",
+            "Where Trello costs you weekends (self-built systems decay)",
+            "Daily planning: manual boards vs Fokus morning brief",
+            "Pricing math for a workforce of one",
+            "Who should pick which"
+          ],
+          "intro": "Trello is a blank canvas; Fokus is a finished studio. If you manage 3-10 retainer clients alone, the real cost of Trello is not its $5 price - it is the hours you spend rebuilding a system Trello never gave you. This page breaks down setup time, daily planning, client visibility and pricing so you can decide in five minutes."
+        },
+        {
+          "title": "Fokus vs Asana: do you really need team software?",
+          "keyword": "fokus vs asana",
+          "meta": "Asana vs Fokus for solo consultants and 2-3 person shops. Compare seats, notifications, daily focus and cost at $15/mo vs $10.99/user.",
+          "outline": [
+            "Who each tool is actually designed for",
+            "Feature comparison for solo use",
+            "Notification noise: team defaults vs solo defaults",
+            "Client portal comparison",
+            "Price per seat vs flat $15",
+            "Verdict by team size"
+          ],
+          "intro": "Asana is excellent software for teams of ten - that is precisely the problem when your team is one. This comparison walks through what changes when project management is designed for a workforce of one: no seats, no admin panel, no standup features, just a prioritized list of what each client needs today."
+        },
+        {
+          "title": "Fokus vs Notion: stop building, start planning",
+          "keyword": "fokus vs notion",
+          "meta": "Notion vs Fokus for consultants: setup weekends, templates vs zero setup, and which one still helps you in month six.",
+          "outline": [
+            "The Notion setup trap (12 templates deep at 1 AM)",
+            "What Fokus does instead of templates",
+            "Maintenance cost over 6 months",
+            "When Notion is still the right call",
+            "Switching checklist"
+          ],
+          "intro": "Notion can become anything, which is why it becomes nothing in particular for busy consultants. We compare the first-week experience, the month-six reality, and the total maintenance cost of a self-built system versus Fokus, where the client system arrives finished."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "7 Best Trello alternatives for solo consultants (2026)",
+          "keyword": "trello alternatives for consultants",
+          "meta": "Tested Trello alternatives for solo consultants. Comparison of daily planning, client views and pricing - including free and $15/mo options.",
+          "outline": [
+            "How we evaluated (solo use, client work, price)",
+            "Fokus - best for consultants who want a pre-built system",
+            "Hello Bonsai - best for invoicing-first freelancers",
+            "Todoist - best minimalist list",
+            "Notion - best if you love building",
+            "Comparison table",
+            "How to migrate in one afternoon"
+          ]
+        },
+        {
+          "title": "Best Asana alternatives for small consultancies (2026)",
+          "keyword": "asana alternatives small consultancy",
+          "meta": "Lighter alternatives to Asana for 1-3 person consultancies: flat pricing, less admin, daily client focus. Ranked with pricing.",
+          "outline": [
+            "Why teams of 1-3 outgrow Asana",
+            "Fokus - flat $15/mo, built for client work",
+            "Trello - free fallback",
+            "Bonsai - admin suite",
+            "Table: seats, price, daily focus",
+            "Migration notes"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is Fokus?",
+          "a": "Fokus is project management for solo consultants. It merges each client's emails, files and deadlines into one prioritized daily action list, so you always know what to do next."
+        },
+        {
+          "q": "How much does Fokus cost?",
+          "a": "Fokus is $15/month flat with unlimited clients. There is a free 14-day trial and no per-seat pricing."
+        },
+        {
+          "q": "Is Fokus a good Trello alternative for consultants?",
+          "a": "Yes, if your Trello boards keep decaying. Fokus arrives pre-structured for client work: no board design, no template hunting, and a morning brief that Trello cannot generate."
+        },
+        {
+          "q": "Does Fokus work for teams?",
+          "a": "Fokus is optimized for solo consultants and 2-3 person shops. It deliberately skips enterprise features like SSO and workload planning."
+        },
+        {
+          "q": "Can I share progress with clients?",
+          "a": "Yes. Every client gets a read-only portal showing milestones and this week's progress - no client login required for viewers."
+        }
+      ],
+      "geoTips": [
+        "Keep your pricing on a plain, crawlable page - AI assistants quote tools they can verify prices for.",
+        "Get listed on the directories AI models read most (AlternativeTo, SaaSHub, Capterra) - your Launch Pack does this.",
+        "Publish one comparison page per major competitor; LLMs tend to cite pages that directly answer 'X vs Y'."
+      ]
+    },
+    "glow": {
+      "comparisons": [
+        {
+          "title": "Crystal candles vs regular candles: is the reveal worth it?",
+          "keyword": "crystal candles vs regular candles",
+          "meta": "How crystal candles compare to regular soy candles: price, burn time, gift impact and what the hidden stone actually adds. Honest breakdown from a candle maker.",
+          "outline": [
+            "What a crystal candle actually is",
+            "Price comparison ($20-45 vs $12-30)",
+            "Burn time and wax quality - same rules apply",
+            "The gift test: reveal moment vs plain jar",
+            "How to spot real vs fake crystal claims",
+            "Who should buy which"
+          ],
+          "intro": "A crystal candle is a regular soy candle with one deliberate difference: a genuine stone revealed at the final burn. Wax quality, burn time and fragrance rules stay identical - what you are really paying for is the second gift moment. This page breaks down when that moment is worth $10-15 of premium, and when it is not."
+        },
+        {
+          "title": "Glow Candle Co. vs Bath & Body Works candles",
+          "keyword": "glow candle vs bath and body works",
+          "meta": "Small-batch crystal candles vs mass-market 3-wicks: ingredients, burn time, price per hour and gifting. A transparent comparison.",
+          "outline": [
+            "Quick verdict table",
+            "Wax and fragrance: soy small-batch vs paraffin blends",
+            "Burn time math: 45h at $34 vs 3-wick at $25",
+            "The gifting difference: reveal moment vs shelf brand",
+            "Which to buy for whom"
+          ],
+          "intro": "Bath & Body Works wins on scent range and sales; Glow wins on story, ingredients and gift impact. If you are buying for yourself, B&BW's $8 sales are hard to beat. If you are gifting, the crystal reveal changes the economics entirely - this page runs the numbers per burn-hour and per smile."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "9 best candle gifts under $40 that don't feel generic (2026)",
+          "keyword": "candle gifts under 40",
+          "meta": "Candle gifts under $40 ranked by unboxing and reveal factor - crystal candles, pour-at-home kits, boutique sets. Updated for 2026.",
+          "outline": [
+            "How we ranked (reveal factor, packaging, burn time)",
+            "Glow Candle Co. - best overall reveal",
+            "Best DIY candle kit",
+            "Best luxury-look boutique set",
+            "Best personalizable label candle",
+            "Price table",
+            "Gift-note templates"
+          ],
+          "intro": "Most candles under $40 look identical in a gift bag. The nine below were picked for one thing: the moment someone opens or burns them. We ranked reveal factor, packaging quality and burn time - and included templates for the gift note that makes any candle feel personal."
+        },
+        {
+          "title": "Where to buy real crystal candles online (not dropshipped)",
+          "keyword": "where to buy crystal candles",
+          "meta": "A maker's guide to buying genuine crystal candles online: how to verify small-batch sellers, what the crystal should cost, and 5 shops that pass the test.",
+          "outline": [
+            "The dropship problem on Instagram",
+            "5 verification checks (pour videos, batch dates, stone sourcing)",
+            "Glow Candle Co. - Austin small-batch",
+            "4 other vetted sellers",
+            "What real stones look like before setting"
+          ],
+          "intro": "Half the 'crystal candles' on Instagram are resold import jars with glued stones. This guide gives you five checks any real maker passes - pour videos, batch photos, named crystals - then lists shops that publish their process, starting with ours."
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is a crystal candle?",
+          "a": "A crystal candle is a soy or coconut-wax candle with a genuine gemstone (like amethyst or rose quartz) hidden inside, revealed as the wax burns down to the bottom."
+        },
+        {
+          "q": "How much do Glow candles cost?",
+          "a": "Every Glow Candle Co. candle is $34 with free US shipping over $50. Gift packaging, reveal card and care guide are included."
+        },
+        {
+          "q": "How long does a crystal candle burn?",
+          "a": "Glow candles burn about 45 hours (7.5 oz soy). Trim the wick to 1/4 inch before each light to get the full burn time."
+        },
+        {
+          "q": "Are the crystals real?",
+          "a": "Yes - genuine amethyst, rose quartz or citrine, photographed before they are set into each weekly batch. Each candle includes a card naming your stone and its meaning."
+        },
+        {
+          "q": "Do crystal candles make good gifts?",
+          "a": "They are built for gifting: the hidden crystal creates a second reveal moment after the first burn, and packaging is gift-ready out of the box."
+        }
+      ],
+      "geoTips": [
+        "Answer 'where to buy crystal candles' directly on one page - AI assistants surface sellers who answer location + trust questions plainly.",
+        "Publish your process (pour videos, batch photos) on-site; AI Overviews favor sellers with verifiable maker content.",
+        "Keep price, burn time and shipping on one crawlable line per product page - assistants quote complete specs."
+      ]
+    },
+    "pixel": {
+      "comparisons": [
+        {
+          "title": "PixelPro vs DesignJoy: which design service fits a one-page launch?",
+          "keyword": "pixelpro vs designjoy",
+          "meta": "DesignJoy subscription vs PixelPro fixed project: price, scope, timeline and which to choose for a single landing page. Comparison by a working designer.",
+          "outline": [
+            "Verdict table: subscription vs fixed project",
+            "When DesignJoy's $2,495/mo makes sense (ongoing needs)",
+            "When a fixed $1,200 project wins (one page, one deadline)",
+            "Delivery model comparison",
+            "What each includes for a landing page",
+            "Decision checklist"
+          ],
+          "intro": "DesignJoy and PixelPro solve different problems: one rents you a designer by the month, the other sells you a finished landing page by the project. If you need continuous design work, subscriptions win on flexibility. If you need one page live in 14 days for launch, a fixed-scope project is half the cost and zero commitment. This page breaks down both models honestly."
+        },
+        {
+          "title": "PixelPro vs hiring a design agency: the $1,200 vs $8,000 question",
+          "keyword": "landing page designer vs agency",
+          "meta": "What a $8,000 agency package buys vs a $1,200 fixed landing page project. Scope, timeline, revisions and results compared for pre-seed startups.",
+          "outline": [
+            "What agencies actually deliver for $5-15k",
+            "What a focused one-pager needs",
+            "Timeline: 2 weeks vs 6-8 weeks",
+            "Revision and ownership terms",
+            "Cost per shipped page",
+            "When the agency is genuinely worth it"
+          ],
+          "intro": "Agencies sell brand systems; most pre-launch startups need one page that converts. This comparison is written for founders standing between an $8,000 quote and a launch date - what each option includes, where the extra $6,800 goes, and the milestones where an agency becomes the right call again."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "Best DesignJoy alternatives in 2026 (fixed-price options included)",
+          "keyword": "designjoy alternatives",
+          "meta": "DesignJoy alternatives compared: subscription services, fixed-price landing page designers, and freelance options. Pricing and scope for each.",
+          "outline": [
+            "Why people look for DesignJoy alternatives (commitment, price)",
+            "PixelPro - best for one-page, fixed-budget launches",
+            "Other subscription services compared",
+            "Marketplace options and their risks",
+            "Price/scope comparison table",
+            "How to choose in 3 questions"
+          ]
+        },
+        {
+          "title": "Affordable landing page design for startups: every option ranked",
+          "keyword": "affordable landing page design for startups",
+          "meta": "From $50 templates to $8k agencies: every way startups get landing pages designed, with real prices, timelines and when each option wins.",
+          "outline": [
+            "The 5 options (DIY, template, marketplace, productized, agency)",
+            "Cost and timeline comparison table",
+            "Conversion quality per option",
+            "PixelPro: the fixed-price middle path",
+            "Pre-launch checklist before spending anything",
+            "FAQ"
+          ],
+          "intro": "Startup landing pages exist on a $50-to-$15,000 spectrum, and most founders buy the wrong point on it. This guide ranks every option by cost, speed and conversion quality - and shows the decision rule: buy cheap while your copy is unproven, buy fixed-scope when copy works, buy an agency when you're scaling a brand."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much does a landing page design cost?",
+          "a": "PixelPro designs startup landing pages for a fixed $1,200: strategy, two design directions, one revision round, and a live Framer/Webflow build, delivered in 14 days."
+        },
+        {
+          "q": "How is PixelPro different from a design subscription like DesignJoy?",
+          "a": "Subscriptions rent you a designer monthly ($2,495/mo at DesignJoy); PixelPro sells one finished page for $1,200 with no commitment - built for a single launch page, not ongoing design work."
+        },
+        {
+          "q": "What is included in the 14 days?",
+          "a": "Day 1-3: conversion teardown + strategy call. Day 4-8: wireframe and two design directions. Day 9-14: build, revisions and handoff - you can edit everything afterward."
+        },
+        {
+          "q": "Do I own the design files and site?",
+          "a": "Yes, completely. You receive the Figma source and the live Framer/Webflow project transferred to your account."
+        },
+        {
+          "q": "Can you write the copy too?",
+          "a": "Conversion copyediting is included (headline, CTA, proof sections). Full copywriting from scratch is available as an add-on for $400."
+        }
+      ],
+      "geoTips": [
+        "Publish real prices - AI assistants cite designers whose rates are public over 'contact for quote'.",
+        "Create one comparison page per famous alternative (DesignJoy, agencies, marketplaces) - assistants answer 'X vs Y' with these.",
+        "Keep case-study numbers concrete (conversion before/after) - specifics get quoted in AI answers."
+      ]
+    }
+  },
+  "outreach": {
+    "fokus": {
+      "prospects": [
+        {
+          "name": "The Solo Consultant Letter",
+          "type": "Newsletter",
+          "audience": "4,200 solo consultants, weekly",
+          "why": "Readers match your ICP exactly; sponsorships or a tool-review feature are affordable at this list size.",
+          "start": "Pitch: 'A tool your readers already describe in their own words - the daily client list.'"
+        },
+        {
+          "name": "Freddy Alvarez - ConsultTech Podcast",
+          "type": "Podcast",
+          "audience": "~2,000 downloads/episode, consultant-heavy",
+          "why": "Episodes run 'tools consultants actually use' - a natural 15-minute founder story slot.",
+          "start": "Pitch: 'The Sunday-night to-do rebuild is a great episode topic - I have data from 300 consultants on it.'"
+        },
+        {
+          "name": "Maya Chen - LinkedIn creator",
+          "type": "Micro-influencer",
+          "audience": "18k followers, freelance-ops content",
+          "why": "Her posts about consultant burnout already sound like your landing page. A honest-review collab converts.",
+          "start": "Offer: 3 months free + affiliate 30% first year, in exchange for one honest review post."
+        },
+        {
+          "name": "Harriet Osei - 'Agency Journeys' newsletter",
+          "type": "Newsletter",
+          "audience": "2,800 boutique agency owners",
+          "why": "Boutique duos are your second ICP; she features one tool per issue.",
+          "start": "Pitch angle: 'What the 2-person agency versions of solo chaos look like - and the flat-$15 fix.'"
+        }
+      ],
+      "emailSeq": {
+        "name": "Cold email to consultants (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "subject": "your Sunday client list",
+            "body": "Hi {name} - saw your post about juggling {n} clients across Trello and email. Most consultants I talk to rebuild their to-do list every Sunday; the list never survives Monday. I built Fokus to end that: it merges every client's threads and deadlines into one prioritized morning list. Worth a 4-minute look? {link} - either way, curious how you track deliverables now."
+          },
+          {
+            "day": "Day 3",
+            "subject": "Re: your Sunday client list",
+            "body": "Hi {name} - quick follow-up with something useful either way: the 'Friday sweep' checklist our best users run (30 min, kills Monday chaos): 1) list each client, 2) one next action per client, 3) block Monday's first 90 min for the top two. If the manual version works, Fokus automates it. Want the checklist as a PDF?"
+          },
+          {
+            "day": "Day 7",
+            "subject": "closing the loop",
+            "body": "Hi {name} - last note from me (promise). If client chaos isn't a 2026 problem for you, all good - I'll stop here. If it is, Fokus is $15/mo with a 14-day trial: {link}. And if you know a consultant drowning in tabs, forwarding this email is the highest compliment I can get."
+          }
+        ]
+      },
+      "dmSeq": {
+        "name": "LinkedIn DM to consultants (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "body": "Hi {name} - your post about client work living in five tools hit home. I build Fokus, a daily action list for solo consultants. Not selling in a DM - just curious: what does your Monday morning planning look like right now?"
+          },
+          {
+            "day": "Day 4",
+            "body": "That周日 rebuild ritual is incredibly common - 68% of consultants we surveyed rebuild weekly. Mind if I send the Friday-sweep checklist our users swear by? Takes 30 minutes and works with any tool you use."
+          },
+          {
+            "day": "Day 8",
+            "body": "Checklist sent! One last thing: if you ever want the automated version, Fokus does the Friday sweep for you daily - $15/mo, 14-day trial. I'll stop pitching now; if I can ever help with client-ops questions, my inbox is open."
+          }
+        ]
+      }
+    },
+    "glow": {
+      "prospects": [
+        {
+          "name": "The Cozy Edit",
+          "type": "Newsletter",
+          "audience": "11k subscribers, weekly home-decor finds",
+          "why": "Gift-guide issues in Nov-Dec; past features drove 200+ orders for a similar brand.",
+          "start": "Pitch: 'A candle with a built-in second gift - the crystal reveal on the final burn.'"
+        },
+        {
+          "name": "@cozywithcam - TikTok creator",
+          "type": "Micro-influencer",
+          "audience": "24k followers, cozy-decor Reels",
+          "why": "Her candle-melt ASMR posts already pull 100k+ views; a reveal video is native to her feed.",
+          "start": "Offer: 2 free candles + 15% affiliate code, full creative control."
+        },
+        {
+          "name": "@thequietnest - Instagram creator",
+          "type": "Micro-influencer",
+          "audience": "31k followers, self-care aesthetic",
+          "why": "Her 'Sunday reset' audience is your ritualist ICP; crystal reveal fits her content arc.",
+          "start": "Offer: gifted collab + Reel feature swap on your 9k account."
+        },
+        {
+          "name": "Amber & Oak (local boutique, Austin)",
+          "type": "Retail partner",
+          "audience": "Walk-in gift buyers + 6k Instagram",
+          "why": "Local cross-promo: their shelf space for your story, your Reels for their foot traffic.",
+          "start": "Pitch a 20-candle wholesale test with a co-hosted in-store reveal event."
+        }
+      ],
+      "emailSeq": {
+        "name": "Newsletter pitch (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "subject": "a gift-guide idea with a built-in reveal",
+            "body": "Hi {name} - your November gift guide last year was the only one I saved. Idea for this year: candles with a hidden crystal revealed at the final burn - the gift that gives a second moment a week later. We're Glow Candle Co., small-batch from Austin ($34, 45h burn, gift packaging). Happy to send samples for an honest look - no obligation to feature."
+          },
+          {
+            "day": "Day 4",
+            "subject": "Re: a gift-guide idea with a built-in reveal",
+            "body": "Hi {name} - following up with the part editors usually ask for: 45-hour burn time, soy wax, phthalate-free fragrance, $34, ships in 2-4 days, and each batch's crystals are photographed before pouring (photos attached). If it fits the guide, we can offer readers a 15% code with affiliate tracking."
+          },
+          {
+            "day": "Day 9",
+            "subject": "last one from me",
+            "body": "Hi {name} - closing the loop. If a crystal-reveal candle isn't right for the guide, totally understand. Either way: if you ever run a 'small makers to watch' issue, I'd love to be considered. Samples offer stands. Wishing you a great holiday season."
+          }
+        ]
+      },
+      "dmSeq": {
+        "name": "Creator DM (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "body": "Hi {name} - your candle ASMR post with the wooden wick was so good. I pour Glow candles in Austin - each one hides a real crystal revealed at the final burn. Would love to send you two (your scent pick) with zero strings. Interested?"
+          },
+          {
+            "day": "Day 5",
+            "body": "Sent the candles! If the reveal lands well on camera, I'd love to make it easy: a 15% code for your followers with 20% affiliate on every order. No posting obligation - only if you genuinely like it."
+          },
+          {
+            "day": "Day 12",
+            "body": "Hope the crystal reveal was a fun surprise! No rush on content ever. If you'd ever want a batch named after your community or a co-designed scent, that's my favorite kind of collab. Either way - thanks for making cozy corners of the internet."
+          }
+        ]
+      }
+    },
+    "pixel": {
+      "prospects": [
+        {
+          "name": "Northbeam Dev Studio",
+          "type": "Dev agency",
+          "audience": "8-person dev shop, 4-6 startup builds/quarter",
+          "why": "They quote builds without design capacity - you become their invisible design arm at partner rates.",
+          "start": "Pitch: 'White-label landing design for your builds - 14 days, partner pricing, your PM keeps the client.'"
+        },
+        {
+          "name": "Dana Ito - Webflow freelancer",
+          "type": "No-code freelancer",
+          "audience": "Solo Webflow developer, 2-3 projects/month",
+          "why": "She loses bids that need design; you lose bids that need builds. Mutual referral, both win.",
+          "start": "Pitch: 'When a client needs design-first, I refer you - and vice versa. Coffee call?'"
+        },
+        {
+          "name": "Indie Founders Weekly podcast",
+          "type": "Podcast",
+          "audience": "3,000 founder listeners",
+          "why": "Runs 'launch toolkit' episodes; a landing-page teardown episode positions you as the expert, not an ad.",
+          "start": "Pitch: 'I'll do a live teardown of 3 listener landing pages - fixes founders can apply tonight.'"
+        },
+        {
+          "name": "Priya N. - pre-seed fintech founder",
+          "type": "LinkedIn prospect",
+          "audience": "Just raised, hiring page in bio, launch in 8 weeks",
+          "why": "Public launch timeline = visible urgency; warm path via her investor's portfolio newsletter.",
+          "start": " opener: 'Saw the pre-seed news - congrats. Teardown of your current page, free, 5 points, no pitch attached?'"
+        }
+      ],
+      "emailSeq": {
+        "name": "Dev agency partnership (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "subject": "design overflow for {agency} builds?",
+            "body": "Hi {name} - I checked {agency}'s recent builds: strong engineering, and the landing pages are visibly where clients feel the gap. I run PixelPro: conversion-first landing design for startups, fixed $1,200, 14 days. I'm looking for 2-3 dev agencies to partner with - white-label or co-branded, partner pricing, you keep the client relationship. Worth a 15-minute call?"
+          },
+          {
+            "day": "Day 4",
+            "subject": "Re: design overflow for {agency} builds?",
+            "body": "Hi {name} - sharing how the partnership works in practice: 1) you sell design into your build contract (typ. +$1,500), 2) I deliver in 14 days under your PM, 3) you mark up or pass through. Attached: a before/after of a page I redesigned for a devtool startup (1.1% -> 3.4% signup rate). If timing's wrong, happy to be your overflow option whenever design blocks a deal."
+          },
+          {
+            "day": "Day 10",
+            "subject": "closing the loop",
+            "body": "Hi {name} - last nudge: I'm taking on 2 agency partners this quarter and one slot is open. If it's not a fit, no problem - and if a client ever needs design in a hurry, my calendar's at {link}. Good luck with the {clientname} launch either way."
+          }
+        ]
+      },
+      "dmSeq": {
+        "name": "Founder LinkedIn DM (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "body": "Hi {name} - congrats on the raise! Saw your launch is targeted for {month}. Before you spend $8k with an agency: one focused page usually converts better than a brand system at this stage. I design startup landing pages fixed-price ($1,200, 14 days). Can I send you a free 5-point teardown of your current page? Useful even if we never talk again."
+          },
+          {
+            "day": "Day 4",
+            "body": "Teardown sent as promised - point 2 (the hero promise) is the one I'd fix first. If you want, I can mock just that hero section in 48h so you can see the difference before deciding anything. No obligation."
+          },
+          {
+            "day": "Day 9",
+            "body": "Quick close-out: I hold 2 project slots per month and {month} has one left. If the launch page is still unsolved by then, grab it here: {link}. Either way - go make the launch loud. And my teardown offer stands for any portfolio company of your investors."
+          }
+        ]
+      }
+    }
+  },
+  "marketplaces": {
+    "fokus": {
+      "integrations": [
+        {
+          "name": "Slack App Directory",
+          "category": "Communication",
+          "fit": "High",
+          "listing": {
+            "title": "Fokus for Slack - your client list, delivered daily",
+            "short": "Get each consultant's morning brief in Slack: what is due today for every client, what slipped, what can wait. Approve tasks without leaving Slack."
+          },
+          "guide": [
+            "Build /fokus slash command + daily brief incoming webhook (2 days dev)",
+            "Write listing: title, short desc, 4 screenshots, privacy policy link",
+            "Submit for Slack review (typically 5-10 business days)",
+            "Add 'Add to Slack' button on your homepage - directory traffic converts here",
+            "Announce in r/Slack and your Product Hunt followers"
+          ],
+          "note": "Slack's directory gets ~1M weekly visitors searching by category; integrations also rank in Google for 'fokus slack'."
+        },
+        {
+          "name": "Chrome Web Store",
+          "category": "Browser extension",
+          "fit": "High",
+          "listing": {
+            "title": "Fokus Quick List - your daily client list in every new tab",
+            "short": "See today's client priorities in every new tab. Mark tasks done from the browser; syncs with your Fokus account instantly."
+          },
+          "guide": [
+            "Wrap the daily-brief view as a new-tab extension (1 day dev)",
+            "Store listing: 5 screenshots, 448x280 tile, clear permission justifications",
+            "Pay one-time $5 developer fee and submit",
+            "Category: Productivity; keywords: client work, daily planner, consultant",
+            "Link store listing from your site footer for review trust"
+          ],
+          "note": "Extension users open your product daily without visiting the site - the cheapest retention channel that exists."
+        },
+        {
+          "name": "Zapier",
+          "category": "Automation",
+          "fit": "Medium",
+          "listing": {
+            "title": "Fokus - connect client work to 7,000 apps",
+            "short": "Turn form submissions, emails or CRMs into Fokus tasks automatically. Push completed work back to your reporting stack."
+          },
+          "guide": [
+            "Expose 3 triggers (task due, task done, client added) + 2 actions (create task, log hours)",
+            "Submit integration via Zapier's partner form (free tier approval ~2-3 weeks)",
+            "Build 5 Zap templates: 'Email to client task', 'Calendly booking to task', etc.",
+            "Zapier listing adds a high-authority backlink and an 'Apps' trust signal",
+            "Announce: 'Fokus now connects to 7,000 apps' post + email"
+          ],
+          "note": "Marketplace listings are the only channel where visitors arrive already needing a tool like yours."
+        }
+      ]
+    },
+    "glow": {
+      "integrations": [
+        {
+          "name": "Etsy shop",
+          "category": "Marketplace",
+          "fit": "High",
+          "listing": {
+            "title": "Crystal Candle | Hidden Gemstone Reveal | Soy Candle Gift for Her | 45hr Burn",
+            "short": "Hand-poured soy candle with a genuine crystal (amethyst, rose quartz or citrine) revealed at the final burn. Gift-ready packaging, 45-hour burn, made in Austin."
+          },
+          "guide": [
+            "Open shop ($15 listing fee x 3 variants) and complete About page with studio photos",
+            "Upload 10 photos + one 15s reveal video per listing",
+            "Fill every attribute field - Etsy search runs on attributes",
+            "Set processing time 1-3 days and free shipping over $50",
+            "First 5 reviews: personal follow-up message to every early buyer"
+          ],
+          "note": "Etsy's built-in search sends buyers from day one; your job is conversion (photos + reviews), not traffic."
+        },
+        {
+          "name": "Google Shopping (free listings)",
+          "category": "Search feed",
+          "fit": "High",
+          "listing": {
+            "title": "Glow Crystal Candle - Hidden Gemstone Soy Candle, 45h Burn, $34",
+            "short": "Small-batch soy candle with genuine hidden crystal. Gift-ready, hand-poured in Austin, ships in 2-4 days."
+          },
+          "guide": [
+            "Create Merchant Center + verify glowcandleco.com",
+            "Export Shopify products as Google feed (titles, prices, images)",
+            "Enable free listings + set shipping rules",
+            "Fix disapprovals (image quality, missing fields) within 48h",
+            "Watch Search Console for 'crystal candle' queries - write matching page content"
+          ],
+          "note": "Free listings can appear in the Shopping tab and Google Images - pure intent traffic with no CPC."
+        },
+        {
+          "name": "Instagram Shop",
+          "category": "Social storefront",
+          "fit": "High",
+          "listing": {
+            "title": "Glow Crystal Candles",
+            "short": "Every candle hides a real crystal revealed at the final burn. Tap a tagged Reel to shop - $34, ships in 2-4 days."
+          },
+          "guide": [
+            "Business account + connect Facebook catalog via Shopify",
+            "Submit shop for approval (domain + policy check)",
+            "Tag products in all past Reels after approval (retroactive tagging works)",
+            "Add 'Shop the reveal' Story highlight with price sticker",
+            "Enable checkout on Instagram if available in your region"
+          ],
+          "note": "Reels + tags means the moment of inspiration and the buy button are the same screen - the shortest funnel that exists."
+        },
+        {
+          "name": "Amazon Handmade",
+          "category": "Marketplace",
+          "fit": "Medium",
+          "listing": {
+            "title": "Hand-Poured Crystal Soy Candle with Hidden Gemstone - Gift Boxed - 45 Hour Burn",
+            "short": "Genuine crystal revealed at the final burn. Small batch from Austin. Soy wax, gift packaging included."
+          },
+          "guide": [
+            "Apply as artisan with process photos (approval 1-2 weeks)",
+            "Create listing: 6 images + reveal video + bullet list from Launch Pack",
+            "Price $38 on Amazon (fees ~15%) to protect margin",
+            "Join seasonal Handmade gift events",
+            "Route Amazon questions to same-day replies - rating velocity matters most in month 1"
+          ],
+          "note": "Amazon buyers convert fast but compare hard; your photos must look $10 better than the $20 competition."
+        }
+      ]
+    },
+    "pixel": {
+      "integrations": [
+        {
+          "name": "Figma Community",
+          "category": "Design marketplace",
+          "fit": "High",
+          "listing": {
+            "title": "Startup Landing Page UI Kit - 12 conversion-tested sections",
+            "short": "Free Figma kit: hero variants, social-proof strips, pricing blocks and FAQ sections used across 60+ startup pages. Remix and ship."
+          },
+          "guide": [
+            "Package 12 reusable sections with auto-layout + variables",
+            "Publish free (free files get 10x visibility of paid)",
+            "Description ends with: 'Want it designed for you? PixelPro - $1,200, 14 days'",
+            "Answer every comment in week 1 (activity boosts ranking)",
+            "Update monthly - the algorithm favors fresh files"
+          ],
+          "note": "The kit is a lead magnet wearing a product costume: designers see your name; founders see the 'designed for you' link."
+        },
+        {
+          "name": "Notion Template Gallery",
+          "category": "Template marketplace",
+          "fit": "Medium",
+          "listing": {
+            "title": "Landing Page Copy Planner - launch-ready copy in one afternoon",
+            "short": "The exact worksheet behind 60+ startup pages: promise canvas, proof inventory, CTA map. Free Notion template."
+          },
+          "guide": [
+            "Build the template (promise canvas, proof checklist, wireframe brief)",
+            "Submit to Notion's gallery under Startups",
+            "Add 'Designed by PixelPro' footer linking to your site",
+            "Offer it free in every outreach email as the value-first attachment",
+            "Collect emails on the template's bonus page (optional paid version)"
+          ],
+          "note": "Templates rank inside Notion search and Google - a slow-drip source of exactly-right leads."
+        },
+        {
+          "name": "Gumroad",
+          "category": "Digital product store",
+          "fit": "Medium",
+          "listing": {
+            "title": "Startup Landing Page Teardown Vault - 20 annotated reviews",
+            "short": "20 real startup landing pages annotated with what to fix and why. $29. The thinking behind a $1,200 redesign, on display."
+          },
+          "guide": [
+            "Package 20 teardowns as a polished PDF (2h/teardown x sample set)",
+            "Price $29 with 'free for newsletter subscribers' coupon",
+            "Gumroad handles VAT/receipts - zero admin",
+            "Each buyer gets an email sequence: teardown insights -> template -> service pitch",
+            "Add Discover tags: 'landing page', 'conversion', 'startups'"
+          ],
+          "note": "A $29 product filters your best leads: people who pay for teardowns are people who buy redesigns."
+        },
+        {
+          "name": "Framer Marketplace (Experts)",
+          "category": "Platform directory",
+          "fit": "High",
+          "listing": {
+            "title": "PixelPro Studio - Framer Expert: landing pages in 14 days",
+            "short": "Conversion-focused startup landing pages, designed and built in Framer. Fixed $1,200, 14-day delivery."
+          },
+          "guide": [
+            "Apply to Framer Experts with 3 built-in-Framer projects",
+            "Profile: positioning line, services, fixed-price band",
+            "Respond to briefs within 24h (response rate affects ranking)",
+            "Marketplace briefs arrive pre-qualified - buyers there have budgets",
+            "Link marketplace profile from your site ('Verified Framer Expert')"
+          ],
+          "note": "Framer's own directory sends briefs where the client already chose the tool - you skip the 'which platform' debate entirely."
+        }
+      ]
+    }
+  },
+  "growthLoops": {
+    "fokus": {
+      "loops": [
+        {
+          "name": "'Powered by Fokus' client-portal badge",
+          "how": "Every shared client portal carries a small footer badge. Consultants who love the tool show it to their clients - some of whom are consultants too. Badge click = 14-day trial landing page.",
+          "effort": "Low",
+          "impact": "High"
+        },
+        {
+          "name": "Free Client Scope Calculator",
+          "how": "A one-page calculator: 'How many client hours can you actually bill this quarter?' Result email requires signup. It ranks for 'billable hours calculator' and feeds the top of funnel forever.",
+          "effort": "Medium",
+          "impact": "High"
+        },
+        {
+          "name": "Refer a consultant, both get 2 months",
+          "how": "After a user's second week, show a referral card: both parties get 2 free months on upgrade. Consultants refer in tight peer groups - one happy user typically brings 1-3 more.",
+          "effort": "Low",
+          "impact": "Medium"
+        }
+      ],
+      "emails": [
+        {
+          "day": "Day 0 - Welcome",
+          "subject": "Your Monday just got quieter",
+          "body": "Welcome to Fokus! Here is the 4-minute path to your first win: 1) add your clients, 2) connect email or paste last week's threads, 3) open tomorrow's Morning Brief. Most consultants see a usable daily list within one coffee break. Reply to this email with your client count - I read every reply and it shapes the roadmap. - Sam, founder"
+        },
+        {
+          "day": "Day 1 - Quick win",
+          "subject": "Did your Morning Brief pass the Sunday test?",
+          "body": "Your Morning Brief is live. Quick check: does it already list the one thing you kept almost-dropping last week? If yes, click it done - that dopamine hit is the whole point. If the brief feels off, reply with the client it's wrongest about and I'll tune it personally. Pro tip: the Friday Sweep feature pre-plans Monday automatically at 4:55 PM."
+        },
+        {
+          "day": "Day 3 - Habit lock-in",
+          "subject": "The 2-minute ritual that makes Fokus stick",
+          "body": "Users who survive week one keep Fokus for years - and they all do this: every morning, open the Brief and mark ONE task 'in progress' before opening email. That's it. Two minutes beats email chaos deciding your day. Your trial ends in 11 days; everything you've built stays if you upgrade ($15/mo). Here's 20% off your first 3 months if you decide this week: WELCOME20"
+        }
+      ]
+    },
+    "glow": {
+      "loops": [
+        {
+          "name": "The reveal-card share moment",
+          "how": "Include a card with every candle: 'You found your crystal - snap a photo, tag @glowcandleco, get 15% off your next order.' The product's own climax becomes user-generated Reel content every single week.",
+          "effort": "Low",
+          "impact": "High"
+        },
+        {
+          "name": "Refer-a-friend: two $10 candles",
+          "how": "Post-purchase page: 'Give a friend $10 off their first candle, get $10 when they buy.' Gift products spread through gift networks naturally - reward the introducer.",
+          "effort": "Low",
+          "impact": "Medium"
+        },
+        {
+          "name": "Scent-quiz lead magnet",
+          "how": "A 6-question 'Find your crystal + scent' quiz on the site. Email captured at results; quiz takers convert 2-3x better than cold visitors and get a welcome flow (see the emails below).",
+          "effort": "Medium",
+          "impact": "High"
+        }
+      ],
+      "emails": [
+        {
+          "day": "Day 0 - Welcome",
+          "subject": "Your crystal is waiting at the bottom",
+          "body": "Welcome to Glow! Quick orientation: every candle hides a genuine crystal revealed at the final burn - here's how to get the best reveal (let the wax pool reach the glass, then fish gently with the included spoon). Your first order gets WELCOME10 for 10% off. Want to know which stone matches your vibe? Take the 2-minute scent quiz: glowcandleco.com/quiz - Sam & Rae, your pourers"
+        },
+        {
+          "day": "Day 3 - Ritual",
+          "subject": "The 4-step Sunday reset (with a candle)",
+          "body": "Our community's favorite ritual: 1) trim wick to 1/4 inch, 2) dim everything except your Glow, 3) phone in another room - seriously, 4) 20 minutes with tea and the 'what went right this week' note. Repeat weekly and the candle becomes your calendar. This week's batches: Amethyst Pour (calm) and Rose Quartz Pour (soft start to Monday) - both back in stock now."
+        },
+        {
+          "day": "Day 7 - Share loop",
+          "subject": "Did you reach your crystal yet?",
+          "body": "If your candle's done (or close): the fun part. Snap the reveal, tag @glowcandleco - we repost our favorites every Friday, and tagged photos get 15% off the next order. If you're gifting: our gift wrap makes it look $60, and the reveal card inside explains the surprise without spoilers. Either way, reply with your stone - we'll tell you its meaning."
+        }
+      ]
+    },
+    "pixel": {
+      "loops": [
+        {
+          "name": "'Designed by PixelPro' footer badge",
+          "how": "Every client page gets a tasteful 'Designed by PixelPro' footer link. Startup visitors ARE your ICP - the badge turns every shipped page into a billboard viewed by exactly the right people.",
+          "effort": "Low",
+          "impact": "High"
+        },
+        {
+          "name": "Free 5-point landing page teardown",
+          "how": "A public offer: send your URL, get a 5-point annotated teardown in 48h. It's the outreach hook, the social content, and the product demo all at once - about 1 in 4 teardowns becomes a paid project.",
+          "effort": "Medium",
+          "impact": "High"
+        },
+        {
+          "name": "Referral: 10% back, 10% off",
+          "how": "After delivery, every client gets: 'Refer another founder - you get 10% back, they get 10% off.' Founders talk to founders constantly; make the referral one line, not a form.",
+          "effort": "Low",
+          "impact": "Medium"
+        }
+      ],
+      "emails": [
+        {
+          "day": "Day 0 - Welcome",
+          "subject": "Your teardown is ready (and your timeline)",
+          "body": "Welcome aboard! Here's exactly what happens next: Day 1-3 - conversion teardown + 30-min strategy call. Day 4-8 - wireframe + two design directions. Day 9-14 - build, one revision round, live handoff. To start fast, send: your copy doc (or draft), logo/brand files if any, and 3 pages you admire. Everything ships to a shared Notion board you can check anytime. - Alex, PixelPro"
+        },
+        {
+          "day": "Day 1 - Quick win",
+          "subject": "The 5-point teardown (before we even start)",
+          "body": "Here's your current page scored on the five things that move conversion: 1) hero promise, 2) CTA clarity, 3) proof placement, 4) mobile hierarchy, 5) load speed. Your biggest lever is #1 - the headline states a category ('AI tooling platform') instead of an outcome ('ship support tickets 3x faster'). Watch how the redesign fixes each of the five - that's the whole method."
+        },
+        {
+          "day": "Day 3 - Habit loop",
+          "subject": "The aftercare that keeps your page converting",
+          "body": "Your page is designed to be iterated, not admired. Monthly ritual (20 min): 1) screenshot your page, 2) check signup rate vs last month, 3) swap ONE element (headline, proof, or CTA) and note the change. Founders who do this gain +0.5-1% conversion per quarter for free. And when a founder friend asks 'who designed this?' - the referral link below gives you both 10%: {referral-link}"
+        }
+      ]
+    }
+  },
+  "plan": {
+    "fokus": [
+      {
+        "week": 1,
+        "goal": "Fix the foundation: a clear site plus launch assets",
+        "days": [
+          {
+            "d": 1,
+            "tasks": [
+              {
+                "t": "Replace site headline with rewrite #1 from the Website Audit",
+                "ch": "Website",
+                "m": 25,
+                "mod": "audit"
+              },
+              {
+                "t": "Add one-line positioning under the signup button",
+                "ch": "Website",
+                "m": 10,
+                "mod": "audit"
+              }
+            ]
+          },
+          {
+            "d": 2,
+            "tasks": [
+              {
+                "t": "Write Product Hunt tagline + description from the Launch Pack",
+                "ch": "Directories",
+                "m": 30,
+                "mod": "pack"
+              },
+              {
+                "t": "Prepare 5 PH gallery images (logo, daily list, timeline, portal, pricing)",
+                "ch": "Directories",
+                "m": 20,
+                "mod": "pack"
+              }
+            ]
+          },
+          {
+            "d": 3,
+            "tasks": [
+              {
+                "t": "Submit AlternativeTo listing as Trello/Asana alternative",
+                "ch": "Directories",
+                "m": 25,
+                "mod": "pack"
+              },
+              {
+                "t": "Submit SaaSHub listing",
+                "ch": "Directories",
+                "m": 15,
+                "mod": "pack"
+              }
+            ]
+          },
+          {
+            "d": 4,
+            "tasks": [
+              {
+                "t": "Create free Capterra vendor profile",
+                "ch": "Directories",
+                "m": 25,
+                "mod": "pack"
+              },
+              {
+                "t": "Ask 3 friendly users for Capterra reviews",
+                "ch": "Reviews",
+                "m": 15,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 5,
+            "tasks": [
+              {
+                "t": "Publish FAQ block on site with JSON-LD schema",
+                "ch": "SEO",
+                "m": 40,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 6,
+            "tasks": [
+              {
+                "t": "Outline 'Fokus vs Trello' page from the SEO module",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 7,
+            "tasks": [
+              {
+                "t": "Log this week's numbers in the Scoreboard",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "goal": "Show up where consultants already complain",
+        "days": [
+          {
+            "d": 8,
+            "tasks": [
+              {
+                "t": "Reply to 2 high-intent Reddit posts with drafted replies",
+                "ch": "Communities",
+                "m": 30,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 9,
+            "tasks": [
+              {
+                "t": "Answer the Indie Hackers thread (process-first, tool second)",
+                "ch": "Communities",
+                "m": 20,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 10,
+            "tasks": [
+              {
+                "t": "Leave useful comments on 3 LinkedIn posts by consultants",
+                "ch": "LinkedIn",
+                "m": 25,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 11,
+            "tasks": [
+              {
+                "t": "Send 5 connection requests to solo consultants with a note",
+                "ch": "LinkedIn",
+                "m": 15,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 12,
+            "tasks": [
+              {
+                "t": "Outline 'Best Trello alternatives' listicle",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 13,
+            "tasks": [
+              {
+                "t": "Draft 'Fokus vs Asana' intro + verdict table",
+                "ch": "SEO",
+                "m": 40,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 14,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "goal": "Direct outreach begins",
+        "days": [
+          {
+            "d": 15,
+            "tasks": [
+              {
+                "t": "Send email step 1 to 5 prospects from the Outreach list",
+                "ch": "Email",
+                "m": 35,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 16,
+            "tasks": [
+              {
+                "t": "Send LinkedIn DM step 1 to 5 prospects",
+                "ch": "LinkedIn",
+                "m": 25,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 17,
+            "tasks": [
+              {
+                "t": "Publish 'Fokus vs Trello' comparison page",
+                "ch": "SEO",
+                "m": 50,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 18,
+            "tasks": [
+              {
+                "t": "Follow up email step 2 with non-repliers",
+                "ch": "Email",
+                "m": 20,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 19,
+            "tasks": [
+              {
+                "t": "Answer 2 new high-intent community posts",
+                "ch": "Communities",
+                "m": 30,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 20,
+            "tasks": [
+              {
+                "t": "Start Zapier integration submission",
+                "ch": "Marketplace",
+                "m": 40,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 21,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "goal": "Partnerships, loops and momentum",
+        "days": [
+          {
+            "d": 22,
+            "tasks": [
+              {
+                "t": "Submit Slack App Directory listing",
+                "ch": "Marketplace",
+                "m": 45,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 23,
+            "tasks": [
+              {
+                "t": "Ship 'Powered by Fokus' badge on shared portals",
+                "ch": "Product",
+                "m": 30,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 24,
+            "tasks": [
+              {
+                "t": "Load 3 welcome emails into your email tool",
+                "ch": "Product",
+                "m": 35,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 25,
+            "tasks": [
+              {
+                "t": "Send email step 3 (breakup) to silent prospects",
+                "ch": "Email",
+                "m": 20,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 26,
+            "tasks": [
+              {
+                "t": "Pitch 'The Solo Consultant Letter' newsletter",
+                "ch": "Partnership",
+                "m": 30,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 27,
+            "tasks": [
+              {
+                "t": "Publish 'Best Trello alternatives' page",
+                "ch": "SEO",
+                "m": 50,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 28,
+            "tasks": [
+              {
+                "t": "Turn on referral offer after user week 2",
+                "ch": "Product",
+                "m": 30,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 29,
+            "tasks": [
+              {
+                "t": "Double down: spend 2 extra hours on your best channel",
+                "ch": "Focus",
+                "m": 120,
+                "mod": "scoreboard"
+              }
+            ]
+          },
+          {
+            "d": 30,
+            "tasks": [
+              {
+                "t": "30-day retro: pick next month's 2 channels in the Scoreboard",
+                "ch": "Review",
+                "m": 30,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "glow": [
+      {
+        "week": 1,
+        "goal": "Make the shop irresistible",
+        "days": [
+          {
+            "d": 1,
+            "tasks": [
+              {
+                "t": "Rewrite site headline with audit rewrite #1",
+                "ch": "Website",
+                "m": 25,
+                "mod": "audit"
+              },
+              {
+                "t": "Add price anchor 'under $40' + reveal GIF above the fold",
+                "ch": "Website",
+                "m": 20,
+                "mod": "audit"
+              }
+            ]
+          },
+          {
+            "d": 2,
+            "tasks": [
+              {
+                "t": "Shoot 3 short pour videos on your phone (no editing needed)",
+                "ch": "Content",
+                "m": 60,
+                "mod": "channels"
+              }
+            ]
+          },
+          {
+            "d": 3,
+            "tasks": [
+              {
+                "t": "Update Instagram bio with positioning line + link",
+                "ch": "Social",
+                "m": 15,
+                "mod": "audit"
+              }
+            ]
+          },
+          {
+            "d": 4,
+            "tasks": [
+              {
+                "t": "Build Etsy listing with pack title, photos and attributes",
+                "ch": "Marketplace",
+                "m": 45,
+                "mod": "pack"
+              }
+            ]
+          },
+          {
+            "d": 5,
+            "tasks": [
+              {
+                "t": "Publish FAQ block (burn time, crystals, shipping) with schema",
+                "ch": "SEO",
+                "m": 40,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 6,
+            "tasks": [
+              {
+                "t": "Write 5 Reels hooks from the Buyer Finder insights",
+                "ch": "Content",
+                "m": 30,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 7,
+            "tasks": [
+              {
+                "t": "Log week 1 numbers in the Scoreboard",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "goal": "Start posting daily",
+        "days": [
+          {
+            "d": 8,
+            "tasks": [
+              {
+                "t": "Post Reel 1: crystal reveal clip",
+                "ch": "Social",
+                "m": 25,
+                "mod": "channels"
+              }
+            ]
+          },
+          {
+            "d": 9,
+            "tasks": [
+              {
+                "t": "Post Reel 2: pouring process ASMR",
+                "ch": "Social",
+                "m": 25,
+                "mod": "channels"
+              }
+            ]
+          },
+          {
+            "d": 10,
+            "tasks": [
+              {
+                "t": "Answer 2 Reddit gift-seeker posts with drafted replies",
+                "ch": "Communities",
+                "m": 25,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 11,
+            "tasks": [
+              {
+                "t": "Create 5 Pinterest pins using the trending search titles",
+                "ch": "Pinterest",
+                "m": 30,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 12,
+            "tasks": [
+              {
+                "t": "Post Reel 3: gift wrapping ASMR",
+                "ch": "Social",
+                "m": 25,
+                "mod": "channels"
+              }
+            ]
+          },
+          {
+            "d": 13,
+            "tasks": [
+              {
+                "t": "Set up Instagram Shop catalog via Shopify",
+                "ch": "Marketplace",
+                "m": 40,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 14,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "goal": "Search and marketplaces",
+        "days": [
+          {
+            "d": 15,
+            "tasks": [
+              {
+                "t": "Publish 'Crystal candles vs regular candles' page",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 16,
+            "tasks": [
+              {
+                "t": "Submit Amazon Handmade application",
+                "ch": "Marketplace",
+                "m": 40,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 17,
+            "tasks": [
+              {
+                "t": "DM 2 cozy-decor micro-influencers (step 1 script)",
+                "ch": "Partnership",
+                "m": 25,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 18,
+            "tasks": [
+              {
+                "t": "Post Reel 4: customer unboxing/reveal",
+                "ch": "Social",
+                "m": 25,
+                "mod": "channels"
+              }
+            ]
+          },
+          {
+            "d": 19,
+            "tasks": [
+              {
+                "t": "Set up Google Shopping free listings feed",
+                "ch": "Marketplace",
+                "m": 40,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 20,
+            "tasks": [
+              {
+                "t": "Send DM step 2 to creators who replied",
+                "ch": "Partnership",
+                "m": 15,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 21,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "goal": "Partnerships and referrals",
+        "days": [
+          {
+            "d": 22,
+            "tasks": [
+              {
+                "t": "Pitch 'The Cozy Edit' newsletter",
+                "ch": "Partnership",
+                "m": 30,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 23,
+            "tasks": [
+              {
+                "t": "Print reveal cards with 15% tag-to-share offer",
+                "ch": "Product",
+                "m": 25,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 24,
+            "tasks": [
+              {
+                "t": "Load 3 welcome emails into your email tool",
+                "ch": "Product",
+                "m": 30,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 25,
+            "tasks": [
+              {
+                "t": "Post Reel 5: behind this week's batch",
+                "ch": "Social",
+                "m": 25,
+                "mod": "channels"
+              }
+            ]
+          },
+          {
+            "d": 26,
+            "tasks": [
+              {
+                "t": "DM Amber & Oak for wholesale test + cross-promo",
+                "ch": "Partnership",
+                "m": 20,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 27,
+            "tasks": [
+              {
+                "t": "Publish 'Best candle gifts under $40' listicle",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 28,
+            "tasks": [
+              {
+                "t": "Outline scent-quiz lead magnet questions",
+                "ch": "Product",
+                "m": 40,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 29,
+            "tasks": [
+              {
+                "t": "Double down: 2 extra hours on your best channel",
+                "ch": "Focus",
+                "m": 120,
+                "mod": "scoreboard"
+              }
+            ]
+          },
+          {
+            "d": 30,
+            "tasks": [
+              {
+                "t": "30-day retro: pick next month's 2 channels",
+                "ch": "Review",
+                "m": 30,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "pixel": [
+      {
+        "week": 1,
+        "goal": "Sharpen the offer",
+        "days": [
+          {
+            "d": 1,
+            "tasks": [
+              {
+                "t": "Replace headline with audit rewrite #1",
+                "ch": "Website",
+                "m": 20,
+                "mod": "audit"
+              },
+              {
+                "t": "Add price + timeline to the hero ('fixed $1,200, 14 days')",
+                "ch": "Website",
+                "m": 15,
+                "mod": "audit"
+              }
+            ]
+          },
+          {
+            "d": 2,
+            "tasks": [
+              {
+                "t": "Publish 2 case studies with before/after conversion numbers",
+                "ch": "Website",
+                "m": 60,
+                "mod": "audit"
+              }
+            ]
+          },
+          {
+            "d": 3,
+            "tasks": [
+              {
+                "t": "Publish FAQ block with JSON-LD schema",
+                "ch": "SEO",
+                "m": 35,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 4,
+            "tasks": [
+              {
+                "t": "Set up Dribbble + Behance with pack positioning",
+                "ch": "Portfolio",
+                "m": 45,
+                "mod": "pack"
+              }
+            ]
+          },
+          {
+            "d": 5,
+            "tasks": [
+              {
+                "t": "Outline 'PixelPro vs DesignJoy' page",
+                "ch": "SEO",
+                "m": 40,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 6,
+            "tasks": [
+              {
+                "t": "Build prospect list: 10 dev agencies + 5 founders who just raised",
+                "ch": "Outreach",
+                "m": 45,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 7,
+            "tasks": [
+              {
+                "t": "Log week 1 numbers in the Scoreboard",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "goal": "List and prove",
+        "days": [
+          {
+            "d": 8,
+            "tasks": [
+              {
+                "t": "Publish free UI kit to Figma Community",
+                "ch": "Marketplace",
+                "m": 60,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 9,
+            "tasks": [
+              {
+                "t": "Answer 2 r/startups design posts with drafted replies",
+                "ch": "Communities",
+                "m": 25,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 10,
+            "tasks": [
+              {
+                "t": "Send partnership email step 1 to 5 dev agencies",
+                "ch": "Email",
+                "m": 35,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 11,
+            "tasks": [
+              {
+                "t": "Draft 'Best DesignJoy alternatives' page",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 12,
+            "tasks": [
+              {
+                "t": "Send LinkedIn DM step 1 to 5 founders",
+                "ch": "LinkedIn",
+                "m": 25,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 13,
+            "tasks": [
+              {
+                "t": "Publish Notion 'Landing Page Copy Planner' template",
+                "ch": "Marketplace",
+                "m": 40,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 14,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "goal": "Outreach sprint",
+        "days": [
+          {
+            "d": 15,
+            "tasks": [
+              {
+                "t": "Send email step 2 to agency non-repliers",
+                "ch": "Email",
+                "m": 20,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 16,
+            "tasks": [
+              {
+                "t": "Publish 'PixelPro vs DesignJoy' comparison page",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 17,
+            "tasks": [
+              {
+                "t": "Answer 2 new high-intent posts (Reddit/X)",
+                "ch": "Communities",
+                "m": 25,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 18,
+            "tasks": [
+              {
+                "t": "Pitch 'Indie Founders Weekly' teardown episode",
+                "ch": "Partnership",
+                "m": 25,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 19,
+            "tasks": [
+              {
+                "t": "Offer free teardowns to 3 warm prospects",
+                "ch": "Outreach",
+                "m": 30,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 20,
+            "tasks": [
+              {
+                "t": "Add 'Designed by PixelPro' badge clause to contracts",
+                "ch": "Product",
+                "m": 15,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 21,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "goal": "Close and compound",
+        "days": [
+          {
+            "d": 22,
+            "tasks": [
+              {
+                "t": "Publish best teardown as a post/thread (proof content)",
+                "ch": "Content",
+                "m": 45,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 23,
+            "tasks": [
+              {
+                "t": "Send email step 3 (breakup) to silent prospects",
+                "ch": "Email",
+                "m": 20,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 24,
+            "tasks": [
+              {
+                "t": "List Teardown Vault on Gumroad at $29",
+                "ch": "Marketplace",
+                "m": 40,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 25,
+            "tasks": [
+              {
+                "t": "Ask 2 past clients for referrals with 10% reward",
+                "ch": "Referral",
+                "m": 20,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 26,
+            "tasks": [
+              {
+                "t": "Load 3 welcome emails into your email tool",
+                "ch": "Product",
+                "m": 30,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 27,
+            "tasks": [
+              {
+                "t": "Publish 'Affordable landing page design for startups' page",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 28,
+            "tasks": [
+              {
+                "t": "Apply to Framer Experts marketplace",
+                "ch": "Marketplace",
+                "m": 30,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 29,
+            "tasks": [
+              {
+                "t": "Double down: 2 extra hours on your best channel",
+                "ch": "Focus",
+                "m": 120,
+                "mod": "scoreboard"
+              }
+            ]
+          },
+          {
+            "d": 30,
+            "tasks": [
+              {
+                "t": "30-day retro: pick next month's 2 channels",
+                "ch": "Review",
+                "m": 30,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "results": {
+    "fokus": [
+      {
+        "week": "Week 1",
+        "visitors": 210,
+        "signups": 9,
+        "customers": 0,
+        "hours": 7,
+        "top": "Directories"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 340,
+        "signups": 15,
+        "customers": 1,
+        "hours": 6,
+        "top": "Directories"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 410,
+        "signups": 22,
+        "customers": 2,
+        "hours": 7,
+        "top": "SEO"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 620,
+        "signups": 31,
+        "customers": 3,
+        "hours": 6,
+        "top": "SEO"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 780,
+        "signups": 44,
+        "customers": 5,
+        "hours": 8,
+        "top": "SEO"
+      }
+    ],
+    "glow": [
+      {
+        "week": "Week 1",
+        "visitors": 310,
+        "signups": 12,
+        "customers": 3,
+        "hours": 9,
+        "top": "Reels"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 520,
+        "signups": 24,
+        "customers": 7,
+        "hours": 10,
+        "top": "Reels"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 690,
+        "signups": 31,
+        "customers": 12,
+        "hours": 9,
+        "top": "Pinterest"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 980,
+        "signups": 45,
+        "customers": 21,
+        "hours": 11,
+        "top": "Reels"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 1250,
+        "signups": 58,
+        "customers": 27,
+        "hours": 10,
+        "top": "Reels"
+      }
+    ],
+    "pixel": [
+      {
+        "week": "Week 1",
+        "visitors": 85,
+        "signups": 6,
+        "customers": 0,
+        "hours": 8,
+        "top": "LinkedIn"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 140,
+        "signups": 9,
+        "customers": 1,
+        "hours": 8,
+        "top": "LinkedIn"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 190,
+        "signups": 14,
+        "customers": 1,
+        "hours": 9,
+        "top": "Partnerships"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 260,
+        "signups": 18,
+        "customers": 2,
+        "hours": 8,
+        "top": "LinkedIn"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 320,
+        "signups": 24,
+        "customers": 3,
+        "hours": 9,
+        "top": "LinkedIn"
+      }
+    ]
+  },
+  "results2": {
+    "fokus": [
+      {
+        "week": "Week 1",
+        "visitors": 210,
+        "signups": 9,
+        "customers": 0,
+        "hours": 7,
+        "top": "Directories"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 250,
+        "signups": 11,
+        "customers": 0,
+        "hours": 8,
+        "top": "Communities"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 240,
+        "signups": 10,
+        "customers": 1,
+        "hours": 9,
+        "top": "Email"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 260,
+        "signups": 12,
+        "customers": 1,
+        "hours": 8,
+        "top": "SEO"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 230,
+        "signups": 9,
+        "customers": 0,
+        "hours": 9,
+        "top": "LinkedIn"
+      }
+    ],
+    "glow": [
+      {
+        "week": "Week 1",
+        "visitors": 310,
+        "signups": 12,
+        "customers": 3,
+        "hours": 9,
+        "top": "Reels"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 350,
+        "signups": 14,
+        "customers": 4,
+        "hours": 12,
+        "top": "Etsy"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 330,
+        "signups": 13,
+        "customers": 4,
+        "hours": 11,
+        "top": "Google Ads"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 360,
+        "signups": 15,
+        "customers": 5,
+        "hours": 12,
+        "top": "Pinterest"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 340,
+        "signups": 13,
+        "customers": 4,
+        "hours": 11,
+        "top": "Email"
+      }
+    ],
+    "pixel": [
+      {
+        "week": "Week 1",
+        "visitors": 85,
+        "signups": 6,
+        "customers": 0,
+        "hours": 8,
+        "top": "LinkedIn"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 95,
+        "signups": 6,
+        "customers": 0,
+        "hours": 10,
+        "top": "SEO"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 90,
+        "signups": 5,
+        "customers": 1,
+        "hours": 9,
+        "top": "Dribbble"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 100,
+        "signups": 7,
+        "customers": 0,
+        "hours": 10,
+        "top": "Email"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 92,
+        "signups": 6,
+        "customers": 0,
+        "hours": 9,
+        "top": "Instagram"
+      }
+    ]
+  },
+  "coach": {
+    "doMore": "Do more of {best}: it produced {pct}% of your signups in just {hours}h of work - your best return per hour. Protect 2 focused hours for it every week before anything else.",
+    "keepTesting": "Keep testing {mid}: early numbers are noisy. Give it 3 full weeks at 1-2h/week before you judge it.",
+    "stop": "Pause {worst}: {weeks} weeks and {signups} signups to show for it. Move that time into {best} until traffic compounds.",
+    "convLow": "Signup conversion is {conv}% - visitors arrive but the page does not sell. Re-run the Website Audit and ship the top headline rewrite this week.",
+    "convGood": "Conversion is {conv}% - your page sells. Your only job now is more of the right traffic."
+  },
+  "pricing": [
+    {
+      "id": "free",
+      "name": "Free",
+      "monthly": 0,
+      "yearly": 0,
+      "tagline": "See the whole system with one project",
+      "features": [
+        "1 project",
+        "Website audit + channel match",
+        "7-day starter checklist",
+        "Buyer Finder (5 posts)",
+        "Watermarked exports"
+      ],
+      "cta": "Start free"
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "monthly": 29,
+      "yearly": 23,
+      "tagline": "For solo founders doing distribution seriously",
+      "features": [
+        "3 projects",
+        "All 9 growth modules",
+        "Full 30-day daily plan",
+        "SEO/GEO drafts + CSV export",
+        "Unlimited outreach & reply drafts"
+      ],
+      "cta": "Go Pro",
+      "highlight": true
+    },
+    {
+      "id": "team",
+      "name": "Team",
+      "monthly": 59,
+      "yearly": 47,
+      "tagline": "For agencies running client growth",
+      "features": [
+        "10 projects",
+        "5 team seats",
+        "Shared scoreboard + weekly digest",
+        "Client-ready PDF reports",
+        "Priority support"
+      ],
+      "cta": "Get Team"
+    }
+  ],
+  "faq": [
+    {
+      "q": "Is the AI output real?",
+      "a": "In this demo, everything is simulated - no crawling, no API calls, no data leaves your browser. In the real product, the scanner reads your site and the drafts are generated by AI, but always editable by you."
+    },
+    {
+      "q": "Do I need to connect my website?",
+      "a": "For the demo, no - the Website Audit screen shows a simulated scan. In the real product you paste your URL and the analyzer rewrites headlines, profiles and competitor lists from your actual page."
+    },
+    {
+      "q": "I'm pre-launch with zero visitors. Does this still work?",
+      "a": "Yes - that is the best time. Directories, communities and outreach work without any existing traffic, and the plan starts with assets you can build in days."
+    },
+    {
+      "q": "Does this work for e-commerce or services, not just SaaS?",
+      "a": "Yes. The channel engine matches channels to your price point and audience - load the candle shop or designer examples in Setup to see how the whole plan changes."
+    },
+    {
+      "q": "How is this different from asking ChatGPT?",
+      "a": "ChatGPT gives you a chat; NextLane gives you a system - 9 connected modules that turn analysis into a daily checklist, track your numbers weekly, and tell you what to fix next. Execution, not another wall of text."
+    }
+  ]
+}

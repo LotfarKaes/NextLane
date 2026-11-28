@@ -14,7 +14,7 @@ Work one step at a time: finish the step, commit, push, then ask for the next st
 | **4** ✅ | Landing — top | Hero, CSS dashboard preview, trust strip |
 | **5** ✅ | Landing — middle | Problem, how-it-works, 9-module features grid |
 | **6** ✅ | Landing — bottom | Mini demo, pricing toggle, FAQ, final CTA |
-| **7** | Data layer | Move `data.json` to typed modules under `src/data/`, shared types |
+| **7** ✅ | Data layer | `src/data/demo.json`, `types/demo.ts`, `getDemoData()`, `/api/demo` |
 | **8** | Dashboard shell | `/dashboard` layout, sidebar, top bar, onboarding progress UI |
 | **9** | Dashboard modules | Port core screens (setup, audit, channels, plan, scoreboard) |
 | **10** | Polish & ship | Metadata/SEO, CSV export, lint/build CI notes, remove dead code |

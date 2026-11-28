@@ -26,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Migration status
 
-**Step 6 complete** — full landing on `/` (demo, pricing, FAQ, CTA). Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
+**Step 7 complete** — typed `demo.json` + `getDemoData()`. See [`docs/DATA_LAYER.md`](docs/DATA_LAYER.md). Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
 
 ## Scripts
 

@@ -3,7 +3,9 @@
 import Link from "next/link";
 import { useState } from "react";
 import { CheckIcon } from "@/components/icons/CheckIcon";
-import { pricingSection, type PricingPlan } from "@/config/marketing";
+import { pricingSection } from "@/config/marketing";
+import type { PricingPlan } from "@/config/marketing";
+import { demoDataToPricingPlans } from "@/data/selectors";
 import { SectionHead } from "@/components/marketing/SectionHead";
 
 function PlanCard({ plan, yearly }: { plan: PricingPlan; yearly: boolean }) {
@@ -42,6 +44,7 @@ function PlanCard({ plan, yearly }: { plan: PricingPlan; yearly: boolean }) {
 
 export function PricingSection() {
   const [yearly, setYearly] = useState(false);
+  const plans = demoDataToPricingPlans();
 
   return (
     <section className="section" id="pricing">
@@ -66,7 +69,7 @@ export function PricingSection() {
         </div>
 
         <div className="price-grid">
-          {pricingSection.plans.map((plan) => (
+          {plans.map((plan) => (
             <PlanCard key={plan.id} plan={plan} yearly={yearly} />
           ))}
         </div>
