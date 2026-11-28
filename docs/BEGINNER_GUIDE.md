@@ -1,6 +1,6 @@
 # NextLane — beginner’s guide (what, why, how)
 
-This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1 and 2)**, and what will happen in **Steps 3–10**.
+This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–3)**, and what will happen in **Steps 4–10**.
 
 Each finished step has its **own section** below (what / why / how). New steps are **added**; older steps are not removed from this guide.
 
@@ -15,12 +15,13 @@ You do **not** need to be an expert. Read one section at a time. After each step
 3. [How the old site and the new app relate](#how-the-old-site-and-the-new-app-relate)
 4. [Step 1 — what we did, why, and how](#step-1--what-we-did-why-and-how)
 5. [Step 2 — what we did, why, and how](#step-2--what-we-did-why-and-how)
-6. [Project folders (where everything lives)](#project-folders-where-everything-lives)
-7. [Commands you will use often](#commands-you-will-use-often)
-8. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
-9. [Steps 3–10 — preview (what and how)](#steps-310--preview-what-and-how)
-10. [Small glossary](#small-glossary)
-11. [Where to get help](#where-to-get-help)
+6. [Step 3 — what we did, why, and how](#step-3--what-we-did-why-and-how)
+7. [Project folders (where everything lives)](#project-folders-where-everything-lives)
+8. [Commands you will use often](#commands-you-will-use-often)
+9. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
+10. [Steps 4–10 — preview (what and how)](#steps-410--preview-what-and-how)
+11. [Small glossary](#small-glossary)
+12. [Where to get help](#where-to-get-help)
 
 ---
 
@@ -179,6 +180,57 @@ feat: step 2 — design tokens and Tailwind theme
 
 ---
 
+## Step 3 — what we did, why, and how
+
+**Status: ✅ Step 3 is complete.**
+
+Step 3 **added** the shared marketing shell. Steps **1–2** (backup, API, tokens) are still in the repo.
+
+### What we did
+
+1. **`ThemeProvider`** + **`useTheme`** — toggles `data-theme` on `<html>` and saves **`ll_theme`** in `localStorage` (same as legacy `home.js`).  
+2. **`themeInitScript`** in root **`layout.tsx`** — runs before paint to avoid a light flash when dark mode was saved.  
+3. **`SiteHeader`** — logo, nav links, theme button, mobile menu, sticky blur on scroll.  
+4. **`SiteFooter`** — logo, footer links, copyright line.  
+5. **`BrandLogo`**, **`ThemeToggle`**, **`src/config/navigation.ts`** — reusable pieces.  
+6. **Route group `(marketing)`** — `src/app/(marketing)/layout.tsx` wraps home with header + footer only on marketing pages.  
+7. **Home moved** to `src/app/(marketing)/page.tsx` (still URL `/`).  
+8. **`/dashboard` placeholder** — no marketing header (prep for Step 8).  
+9. **Removed** temporary `ThemePreviewToggle` (replaced by header theme button).  
+10. **`.btn` / `.btn-primary` / `.btn-ghost`** in `base.css` for nav CTA styling.
+
+### Why we did it
+
+| Action | Why |
+|--------|-----|
+| Marketing layout group | Dashboard should not show landing nav later |
+| Same `ll_theme` key | User theme survives from old site during migration |
+| Inline theme script | Better UX: no white flash on reload |
+| Sticky header | Matches legacy landing behavior |
+| Placeholder `/dashboard` | “Open Dashboard” works before Step 8 |
+
+### How we did it (technical summary)
+
+1. Root **`layout.tsx`**: `Script` + `ThemeProvider` wrap all routes.  
+2. **`(marketing)/layout.tsx`**: renders `SiteHeader` → `{children}` → `SiteFooter`.  
+3. **`SiteHeader`**: client component with `scroll` listener + mobile menu state.  
+4. Nav hashes (`/#how`, …) ready for sections in Steps 4–6.
+
+### What you should see locally (after Steps 1–3)
+
+- **http://localhost:3000** — header, footer, theme toggle in nav, token swatch content.  
+- Toggle theme → refresh → **theme should persist**.  
+- **http://localhost:3000/dashboard** — simple placeholder **without** marketing header.  
+- **http://localhost:3000/api/health** — still works (Step 1).
+
+Suggested commit:
+
+```text
+feat: step 3 — marketing shell, header, footer, saved theme
+```
+
+---
+
 ## Project folders (where everything lives)
 
 ```
@@ -190,25 +242,31 @@ NextLane/                          ← project root (your Git repo)
 │   ├── README.md                  ← future API (empty for now)
 │   └── package.json
 ├── docs/
-│   ├── BEGINNER_GUIDE.md          ← this file (Steps 1 & 2 detailed)
+│   ├── BEGINNER_GUIDE.md          ← this file (Steps 1–3 detailed)
 │   ├── DESIGN_TOKENS.md           ← Step 2 token cheat sheet
 │   └── MIGRATION_ROADMAP.md       ← short step table
 ├── public/                        ← images, icons (served as-is)
 ├── src/
 │   ├── app/                       ← pages & API (Next.js App Router)
-│   │   ├── layout.tsx             ← wrapper for all pages (Step 1 + theme attr Step 2)
-│   │   ├── page.tsx               ← home page / (Step 1, content updated Step 2)
+│   │   ├── layout.tsx             ← root: fonts, ThemeProvider, theme script
+│   │   ├── (marketing)/           ← Step 3: landing shell
+│   │   │   ├── layout.tsx         ← SiteHeader + SiteFooter
+│   │   │   └── page.tsx           ← home /
+│   │   ├── dashboard/page.tsx     ← Step 3 placeholder (no marketing nav)
 │   │   ├── globals.css            ← Tailwind + @theme (Step 2)
 │   │   └── api/health/route.ts    ← /api/health (Step 1)
 │   ├── styles/                    ← Step 2: tokens.css, base.css
 │   ├── components/
-│   │   ├── dev/                   ← Step 2: theme preview toggle (temporary)
-│   │   ├── ui/                    ← buttons, cards (Steps 3–6)
-│   │   ├── layout/                ← header, footer (Step 3–4)
+│   │   ├── providers/             ← Step 3: ThemeProvider
+│   │   ├── layout/                ← Step 3: header, footer, logo, theme
+│   │   ├── icons/                 ← Step 3: rocket icon
+│   │   ├── ui/                    ← buttons, cards (Steps 4–6)
 │   │   ├── marketing/             ← landing sections (Steps 4–6)
 │   │   └── dashboard/           ← app screens (Steps 8–9)
 │   ├── config/
-│   │   └── site.ts                ← name, description, URL
+│   │   ├── site.ts                ← name, description, URL
+│   │   ├── theme.ts               ← Step 3: ll_theme, init script
+│   │   └── navigation.ts          ← Step 3: nav link list
 │   ├── hooks/                     ← custom React hooks (later)
 │   ├── lib/                       ← helpers (later)
 │   └── types/                     ← TypeScript types (Step 7+)
@@ -258,28 +316,18 @@ Example commit messages:
 ```text
 chore: step 1 — Next.js scaffold and legacy backup
 feat: step 2 — design tokens and Tailwind theme
+feat: step 3 — marketing shell, header, footer, saved theme
 ```
 
 Why this helps beginners: your Git history becomes a **tutorial** — each commit is one lesson.
 
-**Completed steps in detail:** [Step 1](#step-1--what-we-did-why-and-how) · [Step 2](#step-2--what-we-did-why-and-how)
+**Completed steps in detail:** [Step 1](#step-1--what-we-did-why-and-how) · [Step 2](#step-2--what-we-did-why-and-how) · [Step 3](#step-3--what-we-did-why-and-how)
 
 ---
 
-## Steps 3–10 — preview (what and how)
+## Steps 4–10 — preview (what and how)
 
-Below is **what** each **upcoming** step will deliver. Steps **1 and 2** are already documented above (not removed from this guide).
-
-### Step 3 — App shell (layout everyone shares)
-
-| | |
-|---|---|
-| **What** | Shared **header**, **footer**, dark/light **theme toggle**, consistent page wrapper |
-| **Why** | Same nav on landing and later dashboard; one place to update the logo “NextLane” |
-| **How** | Create components in `src/components/layout/`; use them in `layout.tsx` or a marketing layout; port behavior from legacy `home.js` (theme in `localStorage`) |
-| **You check** | Header/footer visible; theme switch works; font still Inter |
-
----
+Below is **what** each **upcoming** step will deliver. Steps **1–3** are documented above (not removed from this guide).
 
 ### Step 4 — Landing page (top)
 
@@ -364,7 +412,7 @@ Below is **what** each **upcoming** step will deliver. Steps **1 and 2** are alr
 |------|----------------|--------------|
 | 1 ✅ | Next.js scaffold, backup, health API | `src/app`, `backup/`, `backend/` |
 | 2 ✅ | Colors & theme tokens | `src/styles/tokens.css`, `globals.css` |
-| 3 | Header, footer, theme | `src/components/layout/` |
+| 3 ✅ | Header, footer, saved theme | `src/components/layout/`, `(marketing)/` |
 | 4 | Hero + nav + strip | `src/components/marketing/` |
 | 5 | Problem, how, features | `src/components/marketing/` |
 | 6 | Demo, pricing, FAQ, CTA | `src/components/marketing/` |
@@ -397,7 +445,7 @@ For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION
 1. **This guide** — `docs/BEGINNER_GUIDE.md`  
 2. **Short roadmap** — `docs/MIGRATION_ROADMAP.md`  
 3. **Old working UI** — open files in `backup/legacy-static-site/`  
-4. **Next step in chat** — after you push, say e.g. **“Step 3”** and we continue in order  
+4. **Next step in chat** — after you push, say e.g. **“Step 4”** and we continue in order  
 
 Official docs (when you are curious, not required now):
 
@@ -407,4 +455,4 @@ Official docs (when you are curious, not required now):
 
 ---
 
-*Last updated: Steps **1** and **2** are both documented in full above. Step 3 = header, footer, and saved theme.*
+*Last updated: Steps **1–3** documented in full above. Step 4 = hero and landing top.*

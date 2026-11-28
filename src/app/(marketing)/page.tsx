@@ -1,5 +1,4 @@
 import Link from "next/link";
-import { ThemePreviewToggle } from "@/components/dev/ThemePreviewToggle";
 import { siteConfig } from "@/config/site";
 
 const swatches = [
@@ -15,21 +14,17 @@ export default function HomePage() {
   return (
     <main className="flex flex-1 flex-col gap-10 bg-bg py-16">
       <div className="wrap space-y-6">
-        <div className="flex flex-wrap items-center gap-3">
-          <span className="eyebrow">Step 2 · Design tokens</span>
-          <ThemePreviewToggle />
-        </div>
+        <span className="eyebrow">Step 3 · App shell</span>
 
         <div className="space-y-3">
           <h1 className="text-4xl tracking-tight">
-            <span className="grad-text">Where to find</span> customers —{" "}
+            Shared <span className="grad-text">header &amp; footer</span> —{" "}
             {siteConfig.name}
           </h1>
           <p className="max-w-2xl text-[1.05rem]">
-            Colors, radii, and shadows now match the legacy{" "}
-            <code className="text-fg">styles.css</code>. Use Tailwind utilities like{" "}
-            <code className="text-accent-text">bg-card</code> and{" "}
-            <code className="text-accent-text">text-fg-secondary</code>.
+            Theme toggle saves to <code className="text-fg">localStorage</code> under{" "}
+            <code className="text-accent-text">ll_theme</code> (same as the legacy site).
+            Use the nav theme button or scroll to see the sticky header border.
           </p>
         </div>
 
@@ -51,21 +46,28 @@ export default function HomePage() {
           aria-label="Design token focus demo"
         />
 
+        <label id="how" className="block scroll-mt-24 text-sm text-muted">
+          Anchor IDs (#how, #features, …) will get real sections in Steps 4–6.
+        </label>
+
         <div className="flex flex-wrap gap-3 text-sm">
           <Link
+            href="/dashboard"
+            className="btn btn-primary no-underline hover:no-underline"
+          >
+            Open Dashboard
+          </Link>
+          <Link
             href="/api/health"
-            className="inline-flex rounded-md bg-accent px-4 py-2 font-medium text-on-accent no-underline hover:bg-accent-strong"
+            className="btn btn-ghost border border-border-strong no-underline hover:no-underline"
           >
             API health
           </Link>
-          <span className="inline-flex rounded-md border border-border bg-card-2 px-4 py-2 font-medium text-fg-secondary">
-            Token map → <code className="ml-1 text-accent-text">docs/DESIGN_TOKENS.md</code>
-          </span>
         </div>
 
         <p className="text-sm text-muted">
-          Commit Step 2, push, then say <strong className="text-fg">Step 3</strong> for
-          header, footer, and saved theme toggle.
+          Commit Step 3, push, then say <strong className="text-fg">Step 4</strong> for hero
+          and landing top.
         </p>
       </div>
     </main>
