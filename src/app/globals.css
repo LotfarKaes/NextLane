@@ -2,6 +2,7 @@
 @import "../styles/tokens.css";
 @import "../styles/base.css";
 @import "../styles/marketing-hero.css";
+@import "../styles/marketing-sections.css";
 
 /* Tailwind v4: map semantic CSS variables to utility class names */
 @theme inline {

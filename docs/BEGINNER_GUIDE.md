@@ -1,6 +1,6 @@
 # NextLane — beginner’s guide (what, why, how)
 
-This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–4)**, and what will happen in **Steps 5–10**.
+This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–5)**, and what will happen in **Steps 6–10**.
 
 Each finished step has its **own section** below (what / why / how). New steps are **added**; older steps are not removed from this guide.
 
@@ -17,12 +17,13 @@ You do **not** need to be an expert. Read one section at a time. After each step
 5. [Step 2 — what we did, why, and how](#step-2--what-we-did-why-and-how)
 6. [Step 3 — what we did, why, and how](#step-3--what-we-did-why-and-how)
 7. [Step 4 — what we did, why, and how](#step-4--what-we-did-why-and-how)
-8. [Project folders (where everything lives)](#project-folders-where-everything-lives)
-9. [Commands you will use often](#commands-you-will-use-often)
-10. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
-11. [Steps 5–10 — preview (what and how)](#steps-510--preview-what-and-how)
-12. [Small glossary](#small-glossary)
-13. [Where to get help](#where-to-get-help)
+8. [Step 5 — what we did, why, and how](#step-5--what-we-did-why-and-how)
+9. [Project folders (where everything lives)](#project-folders-where-everything-lives)
+10. [Commands you will use often](#commands-you-will-use-often)
+11. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
+12. [Steps 6–10 — preview (what and how)](#steps-610--preview-what-and-how)
+13. [Small glossary](#small-glossary)
+14. [Where to get help](#where-to-get-help)
 
 ---
 
@@ -271,6 +272,45 @@ feat: step 4 — landing hero and trust strip
 
 ---
 
+## Step 5 — what we did, why, and how
+
+**Status: ✅ Step 5 is complete.**
+
+Adds the **middle** of the landing page. Steps **1–4** (hero, strip, header, tokens) stay as they were.
+
+### What we did
+
+1. **`ProblemSection`** — 3 cards (`#problem`).  
+2. **`HowItWorksSection`** — 4 numbered steps (`#how`).  
+3. **`FeaturesSection`** — 9 module cards (`#features`) linking to `/dashboard#audit`, etc.  
+4. **`SectionHead`** — shared eyebrow + title + description block.  
+5. **`MarketingIcons`** — SVGs for problem + module icons.  
+6. **`src/styles/marketing-sections.css`** — grid, cards, feat-card hover (from legacy CSS).  
+7. **Extended `src/config/marketing.ts`** — all copy for these sections.
+
+### Why we did it
+
+| Action | Why |
+|--------|-----|
+| Data in `marketing.ts` | One file to edit marketing text |
+| Hash links to dashboard | Matches legacy `app.html#/audit` until Step 9 routes exist |
+| Section `id`s | Header nav `/#how`, `/#features` scroll correctly |
+| `scroll-margin-top` | Anchors clear the sticky header |
+
+### What you should see locally
+
+- Scroll **How it works** / **9 modules** in the nav — page jumps to the right section.  
+- Click a module card → `/dashboard#audit` (placeholder page until Step 8–9).  
+- **Steps 1–4** (hero, theme, footer) unchanged above these sections.
+
+Suggested commit:
+
+```text
+feat: step 5 — problem, how-it-works, and features grid
+```
+
+---
+
 ## Project folders (where everything lives)
 
 ```
@@ -309,6 +349,7 @@ NextLane/                          ← project root (your Git repo)
 │   │   ├── theme.ts               ← Step 3: ll_theme, init script
 │   │   └── navigation.ts          ← Step 3: nav link list
 │   ├── styles/marketing-hero.css  ← Step 4: hero + strip CSS
+│   ├── styles/marketing-sections.css ← Step 5: problem, how, features
 │   ├── hooks/                     ← custom React hooks (later)
 │   ├── lib/                       ← helpers (later)
 │   └── types/                     ← TypeScript types (Step 7+)
@@ -360,28 +401,18 @@ chore: step 1 — Next.js scaffold and legacy backup
 feat: step 2 — design tokens and Tailwind theme
 feat: step 3 — marketing shell, header, footer, saved theme
 feat: step 4 — landing hero and trust strip
+feat: step 5 — problem, how-it-works, and features grid
 ```
 
 Why this helps beginners: your Git history becomes a **tutorial** — each commit is one lesson.
 
-**Completed steps in detail:** [Step 1](#step-1--what-we-did-why-and-how) · [Step 2](#step-2--what-we-did-why-and-how) · [Step 3](#step-3--what-we-did-why-and-how) · [Step 4](#step-4--what-we-did-why-and-how)
+**Completed steps in detail:** [Step 1](#step-1--what-we-did-why-and-how) · [Step 2](#step-2--what-we-did-why-and-how) · [Step 3](#step-3--what-we-did-why-and-how) · [Step 4](#step-4--what-we-did-why-and-how) · [Step 5](#step-5--what-we-did-why-and-how)
 
 ---
 
-## Steps 5–10 — preview (what and how)
+## Steps 6–10 — preview (what and how)
 
-Below is **what** each **upcoming** step will deliver. Steps **1–4** are documented above (not removed from this guide).
-
-### Step 5 — Landing page (middle)
-
-| | |
-|---|---|
-| **What** | **Problem** cards, **How it works** steps, **9 modules** feature grid with links toward dashboard |
-| **Why** | Core marketing story |
-| **How** | One component per section; use Next.js `Link` to `/dashboard` routes (even if dashboard is empty at first) |
-| **You check** | All sections scroll correctly on mobile |
-
----
+Below is **what** each **upcoming** step will deliver. Steps **1–5** are documented above (not removed from this guide).
 
 ### Step 6 — Landing page (bottom)
 
@@ -446,7 +477,7 @@ Below is **what** each **upcoming** step will deliver. Steps **1–4** are docum
 | 2 ✅ | Colors & theme tokens | `src/styles/tokens.css`, `globals.css` |
 | 3 ✅ | Header, footer, saved theme | `src/components/layout/`, `(marketing)/` |
 | 4 ✅ | Hero + preview + strip | `src/components/marketing/`, `marketing-hero.css` |
-| 5 | Problem, how, features | `src/components/marketing/` |
+| 5 ✅ | Problem, how, features | `marketing-sections.css`, `marketing.ts` |
 | 6 | Demo, pricing, FAQ, CTA | `src/components/marketing/` |
 | 7 | Typed `data.json` | `src/data/`, `src/types/` |
 |  8 | Dashboard frame | `src/app/dashboard/` |
@@ -477,7 +508,7 @@ For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION
 1. **This guide** — `docs/BEGINNER_GUIDE.md`  
 2. **Short roadmap** — `docs/MIGRATION_ROADMAP.md`  
 3. **Old working UI** — open files in `backup/legacy-static-site/`  
-4. **Next step in chat** — after you push, say e.g. **“Step 5”** and we continue in order  
+4. **Next step in chat** — after you push, say e.g. **“Step 6”** and we continue in order  
 
 Official docs (when you are curious, not required now):
 
@@ -487,4 +518,4 @@ Official docs (when you are curious, not required now):
 
 ---
 
-*Last updated: Steps **1–4** documented in full above. Step 5 = problem, how-it-works, features.*
+*Last updated: Steps **1–5** documented in full above. Step 6 = demo, pricing, FAQ, CTA.*

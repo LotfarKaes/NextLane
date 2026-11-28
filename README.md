@@ -26,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Migration status
 
-**Step 4 complete** — hero + trust strip on `/`. Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
+**Step 5 complete** — problem, how-it-works, 9 modules on `/`. Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
 
 ## Scripts
 

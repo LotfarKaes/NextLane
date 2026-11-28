@@ -15,3 +15,163 @@ export const trustStripItems = [
   "Every draft pre-written",
   "Plan → Do → Measure → Adjust",
 ] as const;
+
+export const problemSection = {
+  eyebrow: "The real startup killer",
+  title: "Building the product was the easy part",
+  description:
+    "Most great products don't die from bad code. They die quietly — ignored, invisible and leaking the few users they had.",
+  cards: [
+    {
+      id: "invisible",
+      title: "You're invisible",
+      description:
+        "You shipped something genuinely good, but nobody searching, scrolling or asking ever finds it. A great product with zero distribution is a hobby.",
+      icon: "search" as const,
+    },
+    {
+      id: "everywhere",
+      title: "You're everywhere, so you're nowhere",
+      description:
+        "Posting a little on six channels means real traction on none. Beginners fail by doing everything at once — focus is the entire strategy.",
+      icon: "target" as const,
+    },
+    {
+      id: "leaking",
+      title: "You're leaking users",
+      description:
+        "Even the visitors you win don't stay: a confusing headline loses them in five seconds, and no welcome email ever brings them back.",
+      icon: "leak" as const,
+    },
+  ],
+};
+
+export const howSection = {
+  eyebrow: "Plan → Do → Measure → Adjust",
+  title: 'From "no idea where to start" to a daily checklist',
+  description:
+    "Four steps, one afternoon. The demo runs on realistic sample data so you can feel the full loop end to end.",
+  steps: [
+    {
+      title: "Describe your product",
+      description:
+        "A two-minute form: what you built, who it's for, your price point, budget and weekly hours. Or load one of three ready examples.",
+    },
+    {
+      title: "Get the scan",
+      description:
+        "The analyzer audits your messaging, profiles your buyers, and matches exactly two channels to your price — not twelve.",
+    },
+    {
+      title: "Execute daily",
+      description:
+        "2-3 small tasks a day for 30 days. Launch packs, buyer replies, outreach sequences — every draft is already written.",
+    },
+    {
+      title: "Measure & adjust",
+      description:
+        "Log weekly numbers. The scoreboard's AI coach says what to do more of, what to keep testing, and what to stop — in plain words.",
+    },
+  ],
+};
+
+export type ModuleIconId =
+  | "audit"
+  | "channels"
+  | "pack"
+  | "buyers"
+  | "seo"
+  | "outreach"
+  | "marketplaces"
+  | "loops"
+  | "plan";
+
+export const featuresSection = {
+  eyebrow: "Everything in one dashboard",
+  title: "Nine modules that cover the whole go-to-market",
+  description:
+    "Each module is one screen in the demo dashboard, loaded with realistic sample data. Click any card to open its screen.",
+  modules: [
+    {
+      num: "01",
+      slug: "audit",
+      icon: "audit" as ModuleIconId,
+      title: "Website Positioning & Competitor Analyzer",
+      description:
+        "Scans your site like a first-time visitor: rewrites confusing headlines, defines clear customer profiles, and finds 3-5 direct competitors with your gap in each.",
+      linkLabel: "Open Website Audit ↗",
+    },
+    {
+      num: "02",
+      slug: "channels",
+      icon: "channels" as ModuleIconId,
+      title: "Channel-Fit & Buyer Match Engine",
+      description:
+        "Picks only the best two channels for your price point and audience — SEO and directories for a $15 tool, LinkedIn outreach for a $300 one — and explains what to skip.",
+      linkLabel: "Open Channel Match ↗",
+    },
+    {
+      num: "03",
+      slug: "pack",
+      icon: "pack" as ModuleIconId,
+      title: "Directory & Launch Pack Generator",
+      description:
+        "Taglines, short descriptions, feature bullets and step-by-step submission checklists for Product Hunt, AlternativeTo, SaaSHub and niche directories.",
+      linkLabel: "Open Launch Pack ↗",
+    },
+    {
+      num: "04",
+      slug: "buyers",
+      icon: "buyers" as ModuleIconId,
+      title: "High-Intent Buyer & Community Finder",
+      description:
+        "Finds people already complaining about your exact problem on Reddit, LinkedIn and forums — and drafts a helpful, non-spammy reply for each one.",
+      linkLabel: "Open Buyer Finder ↗",
+    },
+    {
+      num: "05",
+      slug: "seo",
+      icon: "seo" as ModuleIconId,
+      title: "Bottom-Funnel SEO & AI Search (GEO)",
+      description:
+        '"Your App vs Competitor" pages, "Best Alternatives" roundups and FAQ schema — written to catch buyers on Google and inside ChatGPT and Gemini answers.',
+      linkLabel: "Open SEO & GEO ↗",
+    },
+    {
+      num: "06",
+      slug: "outreach",
+      icon: "outreach" as ModuleIconId,
+      title: "Outreach & Creator Partnership Engine",
+      description:
+        "Newsletter writers, micro-influencers and ideal LinkedIn prospects — plus short, personalized 3-step email and DM sequences that get replies.",
+      linkLabel: "Open Outreach ↗",
+    },
+    {
+      num: "07",
+      slug: "marketplaces",
+      icon: "marketplaces" as ModuleIconId,
+      title: "Integration & App Marketplace Launcher",
+      description:
+        "Checks where your product fits — Slack, Chrome, Shopify, Zapier, Figma — and writes complete store listings plus setup guides for each marketplace.",
+      linkLabel: "Open Marketplaces ↗",
+    },
+    {
+      num: "08",
+      slug: "loops",
+      icon: "loops" as ModuleIconId,
+      title: "Viral Loop & Retention Booster",
+      description:
+        '"Powered by" badges, referral rewards, free mini-tools — plus three ready welcome emails that stop the leaky bucket before it starts.',
+      linkLabel: "Open Growth Loops ↗",
+    },
+    {
+      num: "09",
+      slug: "plan",
+      icon: "plan" as ModuleIconId,
+      title: "30-Day Checklist & Growth Tracker",
+      description:
+        "2-3 small tasks a day, every draft pre-written. Log weekly visitor and signup numbers and the AI coach tells you what to do more of — and what to stop.",
+      linkLabel: "Open Daily Plan ↗",
+    },
+  ],
+};

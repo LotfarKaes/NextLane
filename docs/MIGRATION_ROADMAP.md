@@ -12,7 +12,7 @@ Work one step at a time: finish the step, commit, push, then ask for the next st
 | **2** ✅ | Design tokens | `src/styles/tokens.css`, `@theme` in `globals.css`, `docs/DESIGN_TOKENS.md` |
 | **3** ✅ | App shell | `(marketing)` layout, header/footer, `ThemeProvider`, `ll_theme`, `/dashboard` stub |
 | **4** ✅ | Landing — top | Hero, CSS dashboard preview, trust strip |
-| **5** | Landing — middle | Problem, how-it-works, 9-module features grid |
+| **5** ✅ | Landing — middle | Problem, how-it-works, 9-module features grid |
 | **6** | Landing — bottom | Mini demo, pricing toggle, FAQ, final CTA |
 | **7** | Data layer | Move `data.json` to typed modules under `src/data/`, shared types |
 | **8** | Dashboard shell | `/dashboard` layout, sidebar, top bar, onboarding progress UI |
