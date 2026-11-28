@@ -1,6 +1,6 @@
 # NextLane — beginner’s guide (what, why, how)
 
-This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–7)**, and what will happen in **Steps 8–10**.
+This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–8)**, and what will happen in **Steps 9–10**.
 
 Each finished step has its **own section** below (what / why / how). New steps are **added**; older steps are not removed from this guide.
 
@@ -20,12 +20,13 @@ You do **not** need to be an expert. Read one section at a time. After each step
 8. [Step 5 — what we did, why, and how](#step-5--what-we-did-why-and-how)
 9. [Step 6 — what we did, why, and how](#step-6--what-we-did-why-and-how)
 10. [Step 7 — what we did, why, and how](#step-7--what-we-did-why-and-how)
-11. [Project folders (where everything lives)](#project-folders-where-everything-lives)
-12. [Commands you will use often](#commands-you-will-use-often)
-13. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
-14. [Steps 8–10 — preview (what and how)](#steps-810--preview-what-and-how)
-15. [Small glossary](#small-glossary)
-16. [Where to get help](#where-to-get-help)
+11. [Step 8 — what we did, why, and how](#step-8--what-we-did-why-and-how)
+12. [Project folders (where everything lives)](#project-folders-where-everything-lives)
+13. [Commands you will use often](#commands-you-will-use-often)
+14. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
+15. [Steps 9–10 — preview (what and how)](#steps-910--preview-what-and-how)
+16. [Small glossary](#small-glossary)
+17. [Where to get help](#where-to-get-help)
 
 ---
 
@@ -374,6 +375,52 @@ feat: step 7 — typed demo data layer and selectors
 
 ---
 
+## Step 8 — what we did, why, and how
+
+**Status: ✅ Step 8 is complete.**
+
+Adds the **dashboard app shell** (no marketing header/footer), matching legacy `app.html` + the sidebar/topbar/onboarding code in `app.js`.
+
+### What we did
+
+1. **`src/app/dashboard/layout.tsx`** — dashboard-only layout; imports `dashboard-shell.css`; wraps children in `DashboardProvider` + `DashboardShell`.
+2. **`src/styles/dashboard-shell.css`** — sidebar, top bar, onboarding strip, and screen area (ported from legacy `styles.css`).
+3. **`src/config/dashboard.ts`** — nav groups, screen titles, onboarding steps, route guard `isDashboardRoute()`.
+4. **`src/types/dashboard.ts`** — `DashboardRoute` and `DashboardState` (same shape as legacy `DEFAULT_STATE` / `ll_state_v2`).
+5. **`src/hooks/useDashboardState.ts`** — loads and saves `ll_state_v2` in `localStorage`.
+6. **Components** in `src/components/dashboard/`:
+   - `DashboardSidebar`, `DashboardTopbar`, `OnboardingBar`, `DashboardNavIcon`
+   - `DashboardModulePlaceholder` — “Step 9 coming” content per module
+7. **Routes**
+   - `/dashboard` → redirects to `/dashboard/setup` (or `/dashboard/{hash}` if someone uses old `#/audit` links)
+   - `/dashboard/[module]` — one URL per module (12 static paths at build time)
+8. **`FeaturesSection`** — module cards now link to `/dashboard/audit` instead of `/dashboard#audit`.
+
+### Why we did it
+
+| Action | Why |
+|--------|-----|
+| Separate layout from `(marketing)` | Dashboard should feel like the old `app.html`, not the landing page |
+| Real paths `/dashboard/audit` | Next.js App Router replaces hash routing `#/audit` |
+| Same `ll_state_v2` key | Existing demo state from the legacy site can carry over in the same browser |
+| Placeholder screens | Shell and navigation first; Step 9 fills in setup, audit, plan, etc. |
+
+### What you should see locally
+
+- **http://localhost:3000/dashboard/setup** — sidebar groups, demo badge top bar, onboarding pills, theme toggle.
+- Click **Website Audit** in the sidebar → `/dashboard/audit` with a placeholder headline (not empty).
+- **/** still has marketing header/footer; dashboard does **not**.
+- Mobile width — burger opens the sidebar drawer.
+- `npm run build` — 12 dashboard module routes pre-render.
+
+Suggested commit:
+
+```text
+feat: step 8 — dashboard shell layout and module routes
+```
+
+---
+
 ## Project folders (where everything lives)
 
 ```
@@ -396,15 +443,21 @@ NextLane/                          ← project root (your Git repo)
 │   │   ├── (marketing)/           ← Step 3: landing shell
 │   │   │   ├── layout.tsx         ← SiteHeader + SiteFooter
 │   │   │   └── page.tsx           ← home /
-│   │   ├── dashboard/page.tsx     ← Step 3 placeholder (no marketing nav)
+│   │   ├── dashboard/
+│   │   │   ├── layout.tsx         ← Step 8: shell (sidebar, topbar, onboard)
+│   │   │   ├── page.tsx           ← redirects to /dashboard/setup
+│   │   │   └── [module]/page.tsx  ← Step 8 placeholders; Step 9 real screens
 │   │   ├── globals.css            ← Tailwind + @theme (Step 2)
 │   │   └── api/health/route.ts    ← /api/health (Step 1)
 │   ├── styles/                    ← Step 2: tokens.css, base.css
 │   ├── components/
 │   │   ├── providers/             ← Step 3: ThemeProvider
 │   │   ├── layout/                ← Step 3: header, footer, logo, theme
+│   │   ├── dashboard/             ← Step 8: app shell components
 │   │   ├── icons/                 ← Step 3: rocket icon
 │   │   ├── ui/                    ← buttons, cards (Steps 4–6)
+│   │   ├── hooks/                 ← Step 8: useDashboardState
+│   │   ├── lib/                   ← Step 8: onboarding helpers
 │   │   ├── marketing/             ← Step 4+: HeroSection, TrustStrip, …
 │   │   └── dashboard/           ← app screens (Steps 8–9)
 │   ├── config/
@@ -480,20 +533,9 @@ Why this helps beginners: your Git history becomes a **tutorial** — each commi
 
 ---
 
-## Steps 8–10 — preview (what and how)
+## Steps 9–10 — preview (what and how)
 
-Below is **what** each **upcoming** step will deliver. Steps **1–7** are documented above (not removed from this guide).
-
-### Step 8 — Dashboard shell
-
-| | |
-|---|---|
-| **What** | Route **`/dashboard`**, **sidebar**, **top bar**, **onboarding progress** strip |
-| **Why** | Replaces `app.html` + sidebar HTML built in `app.js` |
-| **How** | `src/app/dashboard/layout.tsx` + components in `src/components/dashboard/`; client-side routing for modules can be Step 9 |
-| **You check** | Navigate to `/dashboard`; sidebar and shell match legacy layout roughly |
-
----
+Below is **what** each **upcoming** step will deliver. Steps **1–8** are documented above (not removed from this guide).
 
 ### Step 9 — Dashboard modules (core screens)
 
@@ -528,7 +570,7 @@ Below is **what** each **upcoming** step will deliver. Steps **1–7** are docum
 | 5 ✅ | Problem, how, features | `marketing-sections.css`, `marketing.ts` |
 | 6 ✅ | Demo, pricing, FAQ, CTA | `marketing-bottom.css`, `miniDemo.ts` |
 | 7 ✅ | Typed `data.json` | `src/data/`, `types/demo.ts` |
-|  8 | Dashboard frame | `src/app/dashboard/` |
+| 8 ✅ | Dashboard frame | `src/app/dashboard/`, `dashboard-shell.css` |
 | 9 | Dashboard screens | `src/components/dashboard/` |
 | 10 | SEO, polish, deploy notes | `src/app`, `README.md`, `docs/` |
 
@@ -556,7 +598,7 @@ For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION
 1. **This guide** — `docs/BEGINNER_GUIDE.md`  
 2. **Short roadmap** — `docs/MIGRATION_ROADMAP.md`  
 3. **Old working UI** — open files in `backup/legacy-static-site/`  
-4. **Next step in chat** — after you push, say e.g. **“Step 8”** and we continue in order  
+4. **Next step in chat** — after you push, say e.g. **“Step 9”** and we continue in order  
 
 Official docs (when you are curious, not required now):
 
@@ -566,4 +608,4 @@ Official docs (when you are curious, not required now):
 
 ---
 
-*Last updated: Steps **1–7** documented in full above. Step 8 = dashboard shell.*
+*Last updated: Steps **1–8** documented in full above. Step 9 = dashboard module screens.*

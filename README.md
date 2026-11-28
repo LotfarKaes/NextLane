@@ -26,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Migration status
 
-**Step 7 complete** — typed `demo.json` + `getDemoData()`. See [`docs/DATA_LAYER.md`](docs/DATA_LAYER.md). Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
+**Step 8 complete** — dashboard shell at `/dashboard/*` (sidebar, top bar, onboarding). Step 7 data: [`docs/DATA_LAYER.md`](docs/DATA_LAYER.md). Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
 
 ## Scripts
 

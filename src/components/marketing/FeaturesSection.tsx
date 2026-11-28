@@ -16,7 +16,7 @@ export function FeaturesSection() {
           {featuresSection.modules.map((mod) => (
             <Link
               key={mod.slug}
-              href={`/dashboard#${mod.slug}`}
+              href={`/dashboard/${mod.slug}`}
               className="feat-card card-hover"
             >
               <span className="feat-num">{mod.num}</span>
