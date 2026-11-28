@@ -1,7 +1,7 @@
 type SectionHeadProps = {
   eyebrow: string;
   title: string;
-  description: string;
+  description?: string;
 };
 
 export function SectionHead({ eyebrow, title, description }: SectionHeadProps) {
@@ -9,7 +9,7 @@ export function SectionHead({ eyebrow, title, description }: SectionHeadProps) {
     <div className="section-head">
       <span className="eyebrow">{eyebrow}</span>
       <h2>{title}</h2>
-      <p>{description}</p>
+      {description ? <p>{description}</p> : null}
     </div>
   );
 }
