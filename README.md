@@ -26,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Migration status
 
-**Step 3 complete** — marketing header/footer + saved theme. Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md). Tokens: [`docs/DESIGN_TOKENS.md`](docs/DESIGN_TOKENS.md).
+**Step 4 complete** — hero + trust strip on `/`. Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
 
 ## Scripts
 

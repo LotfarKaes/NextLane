@@ -1,6 +1,6 @@
 # NextLane — beginner’s guide (what, why, how)
 
-This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–3)**, and what will happen in **Steps 4–10**.
+This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–4)**, and what will happen in **Steps 5–10**.
 
 Each finished step has its **own section** below (what / why / how). New steps are **added**; older steps are not removed from this guide.
 
@@ -16,12 +16,13 @@ You do **not** need to be an expert. Read one section at a time. After each step
 4. [Step 1 — what we did, why, and how](#step-1--what-we-did-why-and-how)
 5. [Step 2 — what we did, why, and how](#step-2--what-we-did-why-and-how)
 6. [Step 3 — what we did, why, and how](#step-3--what-we-did-why-and-how)
-7. [Project folders (where everything lives)](#project-folders-where-everything-lives)
-8. [Commands you will use often](#commands-you-will-use-often)
-9. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
-10. [Steps 4–10 — preview (what and how)](#steps-410--preview-what-and-how)
-11. [Small glossary](#small-glossary)
-12. [Where to get help](#where-to-get-help)
+7. [Step 4 — what we did, why, and how](#step-4--what-we-did-why-and-how)
+8. [Project folders (where everything lives)](#project-folders-where-everything-lives)
+9. [Commands you will use often](#commands-you-will-use-often)
+10. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
+11. [Steps 5–10 — preview (what and how)](#steps-510--preview-what-and-how)
+12. [Small glossary](#small-glossary)
+13. [Where to get help](#where-to-get-help)
 
 ---
 
@@ -231,6 +232,45 @@ feat: step 3 — marketing shell, header, footer, saved theme
 
 ---
 
+## Step 4 — what we did, why, and how
+
+**Status: ✅ Step 4 is complete.**
+
+Step 4 **replaced** the temporary home demo with the **real landing top** from legacy `index.html`. Steps **1–3** are unchanged.
+
+### What we did
+
+1. **`HeroSection`** — eyebrow, headline with gradient, subcopy, CTAs, trust bullets.  
+2. **`DashboardPreview`** — CSS-only animated mock dashboard (right side of hero).  
+3. **`TrustStrip`** — four checkmark highlights below the hero.  
+4. **`src/styles/marketing-hero.css`** — hero, preview, strip styles + responsive rules from legacy CSS.  
+5. **`src/config/marketing.ts`** — hero and strip text in one place.  
+6. **`CheckIcon`** — shared SVG for meta + strip.  
+7. **Home page** — now only hero + strip (no token swatches).
+
+### Why we did it
+
+| Action | Why |
+|--------|-----|
+| Separate components | Steps 5–6 add more sections without one huge file |
+| `marketing.ts` copy | Same words as legacy; easy to edit later |
+| CSS file for preview | Complex animations stay maintainable |
+| Links to `/dashboard` and `/#features` | Matches legacy CTAs (`features` lands in Step 5) |
+
+### What you should see locally
+
+- **http://localhost:3000** — full hero + strip like the old site top; sticky header from Step 3.  
+- Resize mobile — preview sidebar hides; hero stacks in one column.  
+- **Steps 1–3** features (theme, footer, API) still work.
+
+Suggested commit:
+
+```text
+feat: step 4 — landing hero and trust strip
+```
+
+---
+
 ## Project folders (where everything lives)
 
 ```
@@ -261,12 +301,14 @@ NextLane/                          ← project root (your Git repo)
 │   │   ├── layout/                ← Step 3: header, footer, logo, theme
 │   │   ├── icons/                 ← Step 3: rocket icon
 │   │   ├── ui/                    ← buttons, cards (Steps 4–6)
-│   │   ├── marketing/             ← landing sections (Steps 4–6)
+│   │   ├── marketing/             ← Step 4+: HeroSection, TrustStrip, …
 │   │   └── dashboard/           ← app screens (Steps 8–9)
 │   ├── config/
 │   │   ├── site.ts                ← name, description, URL
+│   │   ├── marketing.ts           ← Step 4: landing copy
 │   │   ├── theme.ts               ← Step 3: ll_theme, init script
 │   │   └── navigation.ts          ← Step 3: nav link list
+│   ├── styles/marketing-hero.css  ← Step 4: hero + strip CSS
 │   ├── hooks/                     ← custom React hooks (later)
 │   ├── lib/                       ← helpers (later)
 │   └── types/                     ← TypeScript types (Step 7+)
@@ -317,28 +359,18 @@ Example commit messages:
 chore: step 1 — Next.js scaffold and legacy backup
 feat: step 2 — design tokens and Tailwind theme
 feat: step 3 — marketing shell, header, footer, saved theme
+feat: step 4 — landing hero and trust strip
 ```
 
 Why this helps beginners: your Git history becomes a **tutorial** — each commit is one lesson.
 
-**Completed steps in detail:** [Step 1](#step-1--what-we-did-why-and-how) · [Step 2](#step-2--what-we-did-why-and-how) · [Step 3](#step-3--what-we-did-why-and-how)
+**Completed steps in detail:** [Step 1](#step-1--what-we-did-why-and-how) · [Step 2](#step-2--what-we-did-why-and-how) · [Step 3](#step-3--what-we-did-why-and-how) · [Step 4](#step-4--what-we-did-why-and-how)
 
 ---
 
-## Steps 4–10 — preview (what and how)
+## Steps 5–10 — preview (what and how)
 
-Below is **what** each **upcoming** step will deliver. Steps **1–3** are documented above (not removed from this guide).
-
-### Step 4 — Landing page (top)
-
-| | |
-|---|---|
-| **What** | Sticky **navigation**, **hero** section, **trust strip** (checkmarks / bullets) |
-| **Why** | First impression; matches `index.html` top half |
-| **How** | React components in `src/components/marketing/`; copy text from backup HTML; style with Tailwind tokens from Step 2 |
-| **You check** | Compare side by side with `backup/legacy-static-site/index.html` |
-
----
+Below is **what** each **upcoming** step will deliver. Steps **1–4** are documented above (not removed from this guide).
 
 ### Step 5 — Landing page (middle)
 
@@ -413,7 +445,7 @@ Below is **what** each **upcoming** step will deliver. Steps **1–3** are docum
 | 1 ✅ | Next.js scaffold, backup, health API | `src/app`, `backup/`, `backend/` |
 | 2 ✅ | Colors & theme tokens | `src/styles/tokens.css`, `globals.css` |
 | 3 ✅ | Header, footer, saved theme | `src/components/layout/`, `(marketing)/` |
-| 4 | Hero + nav + strip | `src/components/marketing/` |
+| 4 ✅ | Hero + preview + strip | `src/components/marketing/`, `marketing-hero.css` |
 | 5 | Problem, how, features | `src/components/marketing/` |
 | 6 | Demo, pricing, FAQ, CTA | `src/components/marketing/` |
 | 7 | Typed `data.json` | `src/data/`, `src/types/` |
@@ -445,7 +477,7 @@ For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION
 1. **This guide** — `docs/BEGINNER_GUIDE.md`  
 2. **Short roadmap** — `docs/MIGRATION_ROADMAP.md`  
 3. **Old working UI** — open files in `backup/legacy-static-site/`  
-4. **Next step in chat** — after you push, say e.g. **“Step 4”** and we continue in order  
+4. **Next step in chat** — after you push, say e.g. **“Step 5”** and we continue in order  
 
 Official docs (when you are curious, not required now):
 
@@ -455,4 +487,4 @@ Official docs (when you are curious, not required now):
 
 ---
 
-*Last updated: Steps **1–3** documented in full above. Step 4 = hero and landing top.*
+*Last updated: Steps **1–4** documented in full above. Step 5 = problem, how-it-works, features.*

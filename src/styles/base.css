@@ -139,6 +139,12 @@
     text-decoration: none;
   }
 
+  .btn-lg {
+    padding: 13px 24px;
+    font-size: 1rem;
+    border-radius: 12px;
+  }
+
   .btn-ghost {
     background: transparent;
     color: var(--text-2);
