@@ -1,4 +1,4 @@
-import type { ExampleId } from "@/types/demo";
+import type { ExampleId, ResultWeekRow } from "@/types/demo";
 
 export type DashboardRoute =
   | "setup"
@@ -34,7 +34,7 @@ export type DashboardState = {
   buyer: Record<string, Record<string, string>>;
   pack: Record<string, Record<string, boolean[]>>;
   edits: Record<string, Record<string, string>>;
-  results: Record<string, unknown[]>;
+  results: Partial<Record<ExampleId, ResultWeekRow[]>>;
   mode: Record<string, "a" | "b">;
   viewed: Partial<Record<DashboardRoute, boolean>>;
 };

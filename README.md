@@ -26,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Migration status
 
-**Step 8 complete** — dashboard shell at `/dashboard/*` (sidebar, top bar, onboarding). Step 7 data: [`docs/DATA_LAYER.md`](docs/DATA_LAYER.md). Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
+**Step 9 complete** — full demo dashboard modules at `/dashboard/*` (setup → scoreboard). Data: [`docs/DATA_LAYER.md`](docs/DATA_LAYER.md). Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
 
 ## Scripts
 

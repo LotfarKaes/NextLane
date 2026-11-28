@@ -61,6 +61,22 @@ export function isDashboardRoute(value: string): value is DashboardRoute {
   return (DASHBOARD_ROUTES as readonly string[]).includes(value);
 }
 
+/** Modules that require `state.setup` before viewing (legacy `needsSetup`). */
+export const DASHBOARD_NEEDS_SETUP: Record<DashboardRoute, boolean> = {
+  setup: false,
+  settings: false,
+  audit: true,
+  channels: true,
+  buyers: true,
+  outreach: true,
+  pack: true,
+  seo: true,
+  marketplaces: true,
+  loops: true,
+  plan: true,
+  scoreboard: true,
+};
+
 export const ONBOARDING_STEPS: { id: DashboardRoute; label: string }[] = [
   { id: "setup", label: "Setup" },
   { id: "audit", label: "Audit" },

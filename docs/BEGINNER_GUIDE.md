@@ -1,6 +1,6 @@
 # NextLane — beginner’s guide (what, why, how)
 
-This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–8)**, and what will happen in **Steps 9–10**.
+This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–9)**, and what will happen in **Step 10**.
 
 Each finished step has its **own section** below (what / why / how). New steps are **added**; older steps are not removed from this guide.
 
@@ -21,12 +21,13 @@ You do **not** need to be an expert. Read one section at a time. After each step
 9. [Step 6 — what we did, why, and how](#step-6--what-we-did-why-and-how)
 10. [Step 7 — what we did, why, and how](#step-7--what-we-did-why-and-how)
 11. [Step 8 — what we did, why, and how](#step-8--what-we-did-why-and-how)
-12. [Project folders (where everything lives)](#project-folders-where-everything-lives)
-13. [Commands you will use often](#commands-you-will-use-often)
-14. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
-15. [Steps 9–10 — preview (what and how)](#steps-910--preview-what-and-how)
-16. [Small glossary](#small-glossary)
-17. [Where to get help](#where-to-get-help)
+12. [Step 9 — what we did, why, and how](#step-9--what-we-did-why-and-how)
+13. [Project folders (where everything lives)](#project-folders-where-everything-lives)
+14. [Commands you will use often](#commands-you-will-use-often)
+15. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
+16. [Step 10 — preview (what and how)](#step-10--preview-what-and-how)
+17. [Small glossary](#small-glossary)
+18. [Where to get help](#where-to-get-help)
 
 ---
 
@@ -421,6 +422,53 @@ feat: step 8 — dashboard shell layout and module routes
 
 ---
 
+## Step 9 — what we did, why, and how
+
+**Status: ✅ Step 9 is complete.**
+
+Ports **all 12 dashboard screens** from legacy `app.js` into React components, wired to `demo.json` and the same `ll_state_v2` localStorage behavior.
+
+### What we did
+
+1. **`src/styles/dashboard-screens.css`** — forms, cards, audit/channel/plan/scoreboard UI (from legacy `styles.css`).
+2. **`src/types/dashboard-modules.ts`** + **`src/data/dashboardMod.ts`** — typed module payloads and `modAnalysis()`, `modPlan()`, etc.
+3. **Shared UI** under `src/components/dashboard/ui/` — `ScreenHead`, `NoteBanner`, `CopyButton`, `FitRing`, `AnalyzingOverlay`, `Modal`.
+4. **One screen per module** in `src/components/dashboard/screens/`:
+   - **Setup** — example chips, form validation, fake “AI analyzing” overlay → audit
+   - **Audit, channels, buyers, pack, SEO, outreach, marketplaces, loops** — read-only/copy UI from demo data
+   - **Plan** — check off tasks (saved per example)
+   - **Scoreboard** — KPIs, coach text, charts, weekly log, CSV export
+   - **Settings** — theme, reset demo modal
+5. **`DashboardModuleView`** — routes each `/dashboard/[module]` to the right screen; **setup gate** (redirect + toast if you skip setup).
+6. **Extended `DashboardProvider`** — `setStatePersisted`, `toast`, `resetDemo`, `setExample`.
+7. **Interactive state** — buyer statuses, reply edits, directory checklists, plan tasks, scoreboard rows (same keys as legacy).
+
+### Why we did it
+
+| Action | Why |
+|--------|-----|
+| Client components for interactivity | Clicks, forms, and `localStorage` only run in the browser |
+| `dashboardMod.ts` accessors | One place to load per-example JSON slices |
+| Keep legacy CSS class names | Visual parity with `backup/legacy-static-site/app.html` |
+| Setup gate | Matches “describe your product first” flow in old `app.js` |
+
+### What you should see locally
+
+1. **`/dashboard/setup`** — pick Fokus / Glow / Pixel, fill form, **Analyze my product** → overlay → **audit**.
+2. **`/dashboard/audit`** — headlines, ICP cards, competitors, copy buttons.
+3. **`/dashboard/plan`** — check tasks; progress bar updates; state survives refresh.
+4. **`/dashboard/scoreboard`** — charts, coach panel, add row, **Export CSV**.
+5. **`/dashboard/settings`** — reset demo clears `ll_state_v2`.
+6. Try opening **`/dashboard/audit`** before setup — you should be sent back to setup with a toast.
+
+Suggested commit:
+
+```text
+feat: step 9 — port dashboard module screens from legacy app
+```
+
+---
+
 ## Project folders (where everything lives)
 
 ```
@@ -446,14 +494,14 @@ NextLane/                          ← project root (your Git repo)
 │   │   ├── dashboard/
 │   │   │   ├── layout.tsx         ← Step 8: shell (sidebar, topbar, onboard)
 │   │   │   ├── page.tsx           ← redirects to /dashboard/setup
-│   │   │   └── [module]/page.tsx  ← Step 8 placeholders; Step 9 real screens
+│   │   │   └── [module]/page.tsx  ← Step 9: DashboardModuleView
 │   │   ├── globals.css            ← Tailwind + @theme (Step 2)
 │   │   └── api/health/route.ts    ← /api/health (Step 1)
 │   ├── styles/                    ← Step 2: tokens.css, base.css
 │   ├── components/
 │   │   ├── providers/             ← Step 3: ThemeProvider
 │   │   ├── layout/                ← Step 3: header, footer, logo, theme
-│   │   ├── dashboard/             ← Step 8: app shell components
+│   │   ├── dashboard/             ← Step 8 shell + Step 9 screens/ui
 │   │   ├── icons/                 ← Step 3: rocket icon
 │   │   ├── ui/                    ← buttons, cards (Steps 4–6)
 │   │   ├── hooks/                 ← Step 8: useDashboardState
@@ -533,20 +581,9 @@ Why this helps beginners: your Git history becomes a **tutorial** — each commi
 
 ---
 
-## Steps 9–10 — preview (what and how)
+## Step 10 — preview (what and how)
 
-Below is **what** each **upcoming** step will deliver. Steps **1–8** are documented above (not removed from this guide).
-
-### Step 9 — Dashboard modules (core screens)
-
-| | |
-|---|---|
-| **What** | Port main screens: setup, audit, channels, plan, scoreboard (and others as time allows) |
-| **Why** | This is the product demo users explore after the landing |
-| **How** | One screen component per module; read from typed data in Step 7; reuse UI primitives from `components/ui` |
-| **You check** | Load an example project; switch modules; data renders like the old `app.js` |
-
----
+Steps **1–9** are documented above (not removed from this guide).
 
 ### Step 10 — Polish and ship readiness
 
@@ -571,7 +608,7 @@ Below is **what** each **upcoming** step will deliver. Steps **1–8** are docum
 | 6 ✅ | Demo, pricing, FAQ, CTA | `marketing-bottom.css`, `miniDemo.ts` |
 | 7 ✅ | Typed `data.json` | `src/data/`, `types/demo.ts` |
 | 8 ✅ | Dashboard frame | `src/app/dashboard/`, `dashboard-shell.css` |
-| 9 | Dashboard screens | `src/components/dashboard/` |
+| 9 ✅ | Dashboard screens | `screens/`, `dashboard-screens.css`, `dashboardMod.ts` |
 | 10 | SEO, polish, deploy notes | `src/app`, `README.md`, `docs/` |
 
 For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION_ROADMAP.md).
@@ -598,7 +635,7 @@ For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION
 1. **This guide** — `docs/BEGINNER_GUIDE.md`  
 2. **Short roadmap** — `docs/MIGRATION_ROADMAP.md`  
 3. **Old working UI** — open files in `backup/legacy-static-site/`  
-4. **Next step in chat** — after you push, say e.g. **“Step 9”** and we continue in order  
+4. **Next step in chat** — after you push, say e.g. **“Step 10”** and we continue in order  
 
 Official docs (when you are curious, not required now):
 
@@ -608,4 +645,4 @@ Official docs (when you are curious, not required now):
 
 ---
 
-*Last updated: Steps **1–8** documented in full above. Step 9 = dashboard module screens.*
+*Last updated: Steps **1–9** documented in full above. Step 10 = polish and ship readiness.*

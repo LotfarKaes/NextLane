@@ -1,5 +1,5 @@
 import { notFound } from "next/navigation";
-import { DashboardModulePlaceholder } from "@/components/dashboard/DashboardModulePlaceholder";
+import { DashboardModuleView } from "@/components/dashboard/DashboardModuleView";
 import { isDashboardRoute, SCREEN_TITLES } from "@/config/dashboard";
 import type { DashboardRoute } from "@/types/dashboard";
 
@@ -20,5 +20,5 @@ export async function generateMetadata({ params }: PageProps) {
 export default async function DashboardModulePage({ params }: PageProps) {
   const { module } = await params;
   if (!isDashboardRoute(module)) notFound();
-  return <DashboardModulePlaceholder module={module} />;
+  return <DashboardModuleView module={module} />;
 }

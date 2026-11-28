@@ -11,7 +11,7 @@ import type { DashboardRoute } from "@/types/dashboard";
 
 export function DashboardShell({ children }: { children: ReactNode }) {
   const pathname = usePathname();
-  const { markViewed, hydrated } = useDashboard();
+  const { markViewed, hydrated, toasts } = useDashboard();
 
   useEffect(() => {
     if (!hydrated || !pathname) return;
@@ -31,7 +31,13 @@ export function DashboardShell({ children }: { children: ReactNode }) {
         {children}
       </main>
     </div>
-    <div id="toast-wrap" className="pointer-events-none fixed inset-x-0 bottom-4 z-50 flex flex-col items-center gap-2" />
+    <div id="toast-wrap">
+      {toasts.map((t) => (
+        <div key={t.id} className="toast">
+          {t.message}
+        </div>
+      ))}
+    </div>
   </div>
   );
 }

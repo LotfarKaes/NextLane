@@ -97,7 +97,7 @@ export type ResultsSeries = ExampleDataMap<ResultWeekRow[]>;
 
 /**
  * Nested module payloads (launch pack, buyers, SEO, …) are large.
- * Step 9 will narrow these when each dashboard screen is ported.
+ * Dashboard screens use typed helpers in `types/dashboard-modules.ts` and `data/dashboardMod.ts`.
  */
 export type ModulePayload = Record<string, unknown>;
 
