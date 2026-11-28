@@ -26,7 +26,7 @@ Open [http://localhost:3000](http://localhost:3000).
 
 ## Migration status
 
-**Step 1 complete** — scaffold and backup. New to the project? Start with [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md). Quick checklist: [`docs/MIGRATION_ROADMAP.md`](docs/MIGRATION_ROADMAP.md).
+**Step 2 complete** — design tokens + Tailwind theme. See [`docs/DESIGN_TOKENS.md`](docs/DESIGN_TOKENS.md). Guide: [`docs/BEGINNER_GUIDE.md`](docs/BEGINNER_GUIDE.md).
 
 ## Scripts
 

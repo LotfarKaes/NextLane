@@ -1,6 +1,8 @@
 # NextLane — beginner’s guide (what, why, how)
 
-This document explains the **NextLane** project in plain language: what we are building, what has already been done (**Step 1**), and what will happen in **Steps 2–10**.
+This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1 and 2)**, and what will happen in **Steps 3–10**.
+
+Each finished step has its **own section** below (what / why / how). New steps are **added**; older steps are not removed from this guide.
 
 You do **not** need to be an expert. Read one section at a time. After each step in the real project, you **commit and push to Git**, then come back and ask for the next step (for example: “Step 2”).
 
@@ -12,12 +14,13 @@ You do **not** need to be an expert. Read one section at a time. After each step
 2. [Technologies (simple explanations)](#technologies-simple-explanations)
 3. [How the old site and the new app relate](#how-the-old-site-and-the-new-app-relate)
 4. [Step 1 — what we did, why, and how](#step-1--what-we-did-why-and-how)
-5. [Project folders (where everything lives)](#project-folders-where-everything-lives)
-6. [Commands you will use often](#commands-you-will-use-often)
-7. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
-8. [Steps 2–10 — preview (what and how)](#steps-210--preview-what-and-how)
-9. [Small glossary](#small-glossary)
-10. [Where to get help](#where-to-get-help)
+5. [Step 2 — what we did, why, and how](#step-2--what-we-did-why-and-how)
+6. [Project folders (where everything lives)](#project-folders-where-everything-lives)
+7. [Commands you will use often](#commands-you-will-use-often)
+8. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
+9. [Steps 3–10 — preview (what and how)](#steps-310--preview-what-and-how)
+10. [Small glossary](#small-glossary)
+11. [Where to get help](#where-to-get-help)
 
 ---
 
@@ -90,7 +93,7 @@ src/                           ← NEW (Next.js app we build step by step)
 4. Added a **`backend/`** folder as a **placeholder** (no real server yet).  
 5. Added **`GET /api/health`** — a tiny JSON response to prove the app can host API routes later.  
 6. Wrote **`src/config/site.ts`** — one place for the name “NextLane” and description.  
-7. Put a **simple placeholder home page** that says migration Step 1 is done.  
+7. Put a **simple placeholder home page** that said migration Step 1 was done (the home page was **improved in Step 2**, but everything else from this list is still in the repo).  
 8. Checked that **`npm run build`** and **`npm run typecheck`** succeed.
 
 ### Why we did it
@@ -114,12 +117,65 @@ src/                           ← NEW (Next.js app we build step by step)
 5. **API route** — `src/app/api/health/route.ts` returns JSON like `{ ok: true, service: "nextlane-web", ... }`.  
 6. **Docs** — `docs/MIGRATION_ROADMAP.md` lists all 10 steps; this file explains them for beginners.
 
-### What you should see locally
+### What you should have seen after Step 1 only
+
+After `npm install` and `npm run dev` (at the end of Step 1, before Step 2):
+
+- **http://localhost:3000** — gray/simple placeholder with “NextLane” and Step 1 bullet list.  
+- **http://localhost:3000/api/health** — small JSON message (proof that API routes work).  
+
+**Still true today:** backup, folders, `site.ts`, `/api/health`, and `backend/` were **not removed** in Step 2.
+
+---
+
+## Step 2 — what we did, why, and how
+
+**Status: ✅ Step 2 is complete.**
+
+Step 2 **added** design styling on top of Step 1. It did **not** delete the backup, health API, or folder layout from Step 1.
+
+### What we did
+
+1. Created **`src/styles/tokens.css`** — copied color, shadow, radius, and layout variables from `backup/legacy-static-site/css/styles.css` (light + dark).  
+2. Created **`src/styles/base.css`** — body text, links, focus ring, and helpers `.wrap`, `.eyebrow`, `.grad-text`.  
+3. Updated **`src/app/globals.css`** — imports tokens + base, maps variables into **Tailwind v4** `@theme` (e.g. `bg-bg`, `text-fg`, `bg-accent`).  
+4. Set **`data-theme="light"`** on `<html>` in `layout.tsx` so dark tokens match the old site (`[data-theme="dark"]`).  
+5. Updated **`src/app/page.tsx`** — token swatch demo + short copy using the new colors (replaces only the Step 1 placeholder text, not the whole app).  
+6. Added **`src/components/dev/ThemePreviewToggle.tsx`** — temporary light/dark button (saved theme in **Step 3**).  
+7. Wrote **`docs/DESIGN_TOKENS.md`** — cheat sheet: CSS variable → Tailwind class.  
+8. Re-ran **`npm run build`** and **`npm run typecheck`** — both pass.
+
+### Why we did it
+
+| Action | Why |
+|--------|-----|
+| `tokens.css` | One source of truth for colors; same names as legacy CSS |
+| `@theme` in Tailwind | Use `bg-card` instead of copying long hex codes in every component |
+| `data-theme` on `<html>` | Same dark-mode pattern as the old `home.js` / `styles.css` |
+| Swatch home page | Quick visual check that light/dark tokens work before building the real landing |
+| `DESIGN_TOKENS.md` | Beginners know which class to use when porting HTML |
+| Keep Step 1 files | Migration is additive; backup and API stay for reference and future work |
+
+### How we did it (technical summary)
+
+1. Opened legacy `styles.css` → copied `:root` and `[data-theme="dark"]` blocks into `tokens.css`.  
+2. Wired **`globals.css`**: `@import "tailwindcss"` → `tokens.css` → `base.css` → `@theme inline { --color-bg: var(--bg); ... }`.  
+3. Mapped semantic names: `--text` → Tailwind `text-fg`, `--text-2` → `text-fg-secondary` (clearer than `text-text`).  
+4. Styled `<body>` with `bg-bg text-fg` in `layout.tsx` so every page uses the token background.  
+
+### What you should see locally (after Step 1 + Step 2)
 
 After `npm install` and `npm run dev`:
 
-- **http://localhost:3000** — placeholder home with “NextLane” and Step 1 notes.  
-- **http://localhost:3000/api/health** — small JSON message (proof that API routes work).
+- **http://localhost:3000** — soft gray **background**, colored **swatch cards**, gradient headline, input with **accent focus ring**, **Toggle light / dark** button.  
+- **http://localhost:3000/api/health** — **unchanged** from Step 1.  
+- **`backup/legacy-static-site/`** — **unchanged** from Step 1.  
+
+Suggested commit:
+
+```text
+feat: step 2 — design tokens and Tailwind theme
+```
 
 ---
 
@@ -134,16 +190,19 @@ NextLane/                          ← project root (your Git repo)
 │   ├── README.md                  ← future API (empty for now)
 │   └── package.json
 ├── docs/
-│   ├── BEGINNER_GUIDE.md          ← this file
+│   ├── BEGINNER_GUIDE.md          ← this file (Steps 1 & 2 detailed)
+│   ├── DESIGN_TOKENS.md           ← Step 2 token cheat sheet
 │   └── MIGRATION_ROADMAP.md       ← short step table
 ├── public/                        ← images, icons (served as-is)
 ├── src/
 │   ├── app/                       ← pages & API (Next.js App Router)
-│   │   ├── layout.tsx             ← wrapper for all pages
-│   │   ├── page.tsx               ← home page /
-│   │   ├── globals.css            ← global styles + Tailwind
-│   │   └── api/health/route.ts    ← /api/health
+│   │   ├── layout.tsx             ← wrapper for all pages (Step 1 + theme attr Step 2)
+│   │   ├── page.tsx               ← home page / (Step 1, content updated Step 2)
+│   │   ├── globals.css            ← Tailwind + @theme (Step 2)
+│   │   └── api/health/route.ts    ← /api/health (Step 1)
+│   ├── styles/                    ← Step 2: tokens.css, base.css
 │   ├── components/
+│   │   ├── dev/                   ← Step 2: theme preview toggle (temporary)
 │   │   ├── ui/                    ← buttons, cards (Steps 3–6)
 │   │   ├── layout/                ← header, footer (Step 3–4)
 │   │   ├── marketing/             ← landing sections (Steps 4–6)
@@ -194,40 +253,22 @@ We follow the same rhythm for Steps 1–10:
 4. **You come back** and say **“Step 3”** (or whatever is next).  
 5. Repeat until Step 10.
 
-Example commit message:
+Example commit messages:
 
 ```text
 chore: step 1 — Next.js scaffold and legacy backup
+feat: step 2 — design tokens and Tailwind theme
 ```
 
 Why this helps beginners: your Git history becomes a **tutorial** — each commit is one lesson.
 
----
-
-## Steps 2–10 — preview (what and how)
-
-Below is **what** each step will deliver and **how** we will approach it. Steps 2–10 are **not done yet** unless marked ✅.
-
-### Step 1 ✅ — Foundation
-
-| | |
-|---|---|
-| **What** | Backup + Next.js app + folders + health API + docs |
-| **How** | Already completed (see [Step 1 section](#step-1--what-we-did-why-and-how)) |
-| **You** | Commit, push, then ask for Step 2 |
+**Completed steps in detail:** [Step 1](#step-1--what-we-did-why-and-how) · [Step 2](#step-2--what-we-did-why-and-how)
 
 ---
 
-### Step 2 — Design tokens (colors, fonts, spacing)
+## Steps 3–10 — preview (what and how)
 
-| | |
-|---|---|
-| **What** | Make the new app **look like** the old site at the CSS level: colors, radii, shadows, light/dark theme variables |
-| **Why** | So we don’t rewrite styles twice; Tailwind uses the same “design language” as `backup/legacy-static-site/css/styles.css` |
-| **How** | Read CSS variables from legacy `styles.css` → add them to `src/app/globals.css` with Tailwind v4 `@theme`; document token names in a short comment or `docs/` note |
-| **You check** | Home page still simple, but classes like `bg-background` or `text-muted` match the old palette |
-
----
+Below is **what** each **upcoming** step will deliver. Steps **1 and 2** are already documented above (not removed from this guide).
 
 ### Step 3 — App shell (layout everyone shares)
 
@@ -322,7 +363,7 @@ Below is **what** each step will deliver and **how** we will approach it. Steps 
 | Step | What you get | Main folders |
 |------|----------------|--------------|
 | 1 ✅ | Next.js scaffold, backup, health API | `src/app`, `backup/`, `backend/` |
-| 2 | Colors & theme tokens | `src/app/globals.css` |
+| 2 ✅ | Colors & theme tokens | `src/styles/tokens.css`, `globals.css` |
 | 3 | Header, footer, theme | `src/components/layout/` |
 | 4 | Hero + nav + strip | `src/components/marketing/` |
 | 5 | Problem, how, features | `src/components/marketing/` |
@@ -356,7 +397,7 @@ For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION
 1. **This guide** — `docs/BEGINNER_GUIDE.md`  
 2. **Short roadmap** — `docs/MIGRATION_ROADMAP.md`  
 3. **Old working UI** — open files in `backup/legacy-static-site/`  
-4. **Next step in chat** — after you push, say e.g. **“Step 2”** and we continue in order  
+4. **Next step in chat** — after you push, say e.g. **“Step 3”** and we continue in order  
 
 Official docs (when you are curious, not required now):
 
@@ -366,4 +407,4 @@ Official docs (when you are curious, not required now):
 
 ---
 
-*Last updated: Step 1 complete — placeholder home and `/api/health` are live; landing and dashboard UI come in Steps 2–9.*
+*Last updated: Steps **1** and **2** are both documented in full above. Step 3 = header, footer, and saved theme.*

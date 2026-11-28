@@ -8,8 +8,8 @@ Work one step at a time: finish the step, commit, push, then ask for the next st
 
 | Step | Focus | Outcome |
 |------|--------|---------|
-| **1** | Foundation | Legacy backup, Next.js app, folder structure, backend placeholder, health API |
-| **2** | Design tokens | Port CSS variables from `styles.css` into Tailwind v4 `@theme` + `globals.css` |
+| **1** ✅ | Foundation | Legacy backup, Next.js app, folder structure, backend placeholder, health API |
+| **2** ✅ | Design tokens | `src/styles/tokens.css`, `@theme` in `globals.css`, `docs/DESIGN_TOKENS.md` |
 | **3** | App shell | Root layout, theme toggle, shared `SiteHeader` / `SiteFooter`, Inter fonts |
 | **4** | Landing — top | Hero, trust strip, sticky nav (marketing route group) |
 | **5** | Landing — middle | Problem, how-it-works, 9-module features grid |

@@ -23,8 +23,10 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" className={`${inter.variable} h-full antialiased`}>
-      <body className="min-h-full flex flex-col font-sans">{children}</body>
+    <html lang="en" data-theme="light" className={`${inter.variable} h-full antialiased`}>
+      <body className="flex min-h-full flex-col bg-bg text-fg font-sans">
+        {children}
+      </body>
     </html>
   );
 }

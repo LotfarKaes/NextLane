@@ -1,0 +1,85 @@
+/* ============================================================
+   NextLane design tokens (ported from backup/legacy-static-site/css/styles.css)
+   Light defaults on :root; dark overrides on [data-theme="dark"].
+   Use via CSS var(--bg) or Tailwind utilities mapped in globals.css @theme.
+   ============================================================ */
+
+:root {
+  --font-sans-stack: var(--font-inter), "Inter", -apple-system, BlinkMacSystemFont,
+    "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --bg: #f6f7fb;
+  --bg-soft: #eef0f7;
+  --card: #ffffff;
+  --card-2: #f9fafc;
+  --border: #e5e8f0;
+  --border-strong: #d4d9e6;
+
+  --text: #171b26;
+  --text-2: #4a5165;
+  --muted: #7a8199;
+
+  --accent: #5b5bd6;
+  --accent-strong: #4747c2;
+  --accent-soft: #eceefc;
+  --accent-text: #4040b8;
+  --on-accent: #ffffff;
+
+  --green: #178a50;
+  --green-soft: #e3f5eb;
+  --amber: #9a6700;
+  --amber-soft: #fdf3d7;
+  --red: #c2273a;
+  --red-soft: #fbe7ea;
+  --blue: #175cd3;
+  --blue-soft: #e7f0fe;
+
+  --accent-gradient-end: #9b6bd6;
+
+  --shadow-sm: 0 1px 2px rgba(23, 27, 38, 0.06);
+  --shadow-md: 0 4px 16px rgba(23, 27, 38, 0.08);
+  --shadow-lg: 0 12px 40px rgba(23, 27, 38, 0.14);
+
+  --radius: 12px;
+  --radius-sm: 8px;
+  --radius-lg: 18px;
+
+  --sidebar-w: 248px;
+  --topbar-h: 60px;
+
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #0f1117;
+  --bg-soft: #151823;
+  --card: #191d29;
+  --card-2: #1f2432;
+  --border: #2a3040;
+  --border-strong: #3a4256;
+
+  --text: #eceef5;
+  --text-2: #b6bcd0;
+  --muted: #7e869e;
+
+  --accent: #7c7cf0;
+  --accent-strong: #9494f7;
+  --accent-soft: #262a48;
+  --accent-text: #a5a5ff;
+  --on-accent: #ffffff;
+
+  --green: #4cc38a;
+  --green-soft: #16321f;
+  --amber: #f0b429;
+  --amber-soft: #33280e;
+  --red: #f2708a;
+  --red-soft: #3a1a22;
+  --blue: #6ea8fe;
+  --blue-soft: #17253f;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 16px rgba(0, 0, 0, 0.45);
+  --shadow-lg: 0 12px 40px rgba(0, 0, 0, 0.55);
+
+  color-scheme: dark;
+}
