@@ -5,11 +5,12 @@ import { NoteBanner } from "@/components/dashboard/ui/NoteBanner";
 import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { modGrowthLoops } from "@/data/dashboardMod";
+import { getActiveExampleId } from "@/lib/dashboardExample";
 import { badgeClassFor } from "@/lib/dashboardBadges";
 
 export function LoopsScreen() {
   const { state } = useDashboard();
-  const g = modGrowthLoops(state.ex);
+  const g = modGrowthLoops(getActiveExampleId(state));
 
   return (
     <>

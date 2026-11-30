@@ -6,12 +6,13 @@ import { NoteBanner } from "@/components/dashboard/ui/NoteBanner";
 import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { modSeo } from "@/data/dashboardMod";
+import { getActiveExampleId } from "@/lib/dashboardExample";
 
 type TabId = "comp" | "alt" | "faq";
 
 export function SeoScreen() {
   const { state } = useDashboard();
-  const s = modSeo(state.ex);
+  const s = modSeo(getActiveExampleId(state));
   const [tab, setTab] = useState<TabId>("comp");
 
   const faqSchema = useMemo(

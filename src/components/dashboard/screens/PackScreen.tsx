@@ -5,12 +5,14 @@ import { NoteBanner } from "@/components/dashboard/ui/NoteBanner";
 import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { modLaunchPack } from "@/data/dashboardMod";
+import { getActiveExampleId } from "@/lib/dashboardExample";
 import { badgeClassFor } from "@/lib/dashboardBadges";
 
 export function PackScreen() {
   const { state, setStatePersisted, toast } = useDashboard();
-  const p = modLaunchPack(state.ex);
-  const checks = state.pack[state.ex] ?? {};
+  const exId = getActiveExampleId(state);
+  const p = modLaunchPack(exId);
+  const checks = state.pack[exId] ?? {};
 
   const fullListing = `${p.taglines[0]}\n\n${p.shortDescription}\n\n${p.featureBullets.map((b) => `- ${b}`).join("\n")}`;
 

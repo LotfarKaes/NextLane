@@ -52,9 +52,26 @@ export interface SeoModuleData {
   geoTips: string[];
 }
 
+export type OutreachPlatform =
+  | "instagram"
+  | "tiktok"
+  | "facebook"
+  | "linkedin"
+  | "reddit"
+  | "youtube"
+  | "newsletter"
+  | "podcast"
+  | "blog"
+  | "x";
+
 export interface OutreachProspect {
   name: string;
-  type: string;
+  /** @deprecated use role — kept for older demo rows */
+  type?: string;
+  role?: string;
+  platform?: OutreachPlatform;
+  handle?: string;
+  fit?: number;
   audience: string;
   why: string;
   start: string;

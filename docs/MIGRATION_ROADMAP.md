@@ -17,7 +17,7 @@ Work one step at a time: finish the step, commit, push, then ask for the next st
 | **7** ✅ | Data layer | `src/data/demo.json`, `types/demo.ts`, `getDemoData()`, `/api/demo` |
 | **8** ✅ | Dashboard shell | `/dashboard` layout, sidebar, top bar, onboarding, `/dashboard/[module]` placeholders |
 | **9** ✅ | Dashboard modules | All 12 screens ported from `app.js` with interactive state |
-| **10** | Polish & ship | Metadata/SEO, CSV export, lint/build CI notes, remove dead code |
+| **10** ✅ | Polish & ship | SEO (`sitemap`, OG image), `DEPLOY.md`, GitHub Actions CI, lint hygiene |
 
 ## Commands
 

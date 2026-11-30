@@ -1,7 +1,13 @@
 import demoJson from "@/data/demo.json";
 import type { DemoData, ExampleId } from "@/types/demo";
 
-export const EXAMPLE_IDS: readonly ExampleId[] = ["fokus", "glow", "pixel"] as const;
+export const EXAMPLE_IDS: readonly ExampleId[] = [
+  "fokus",
+  "glow",
+  "pixel",
+  "laxicon",
+  "svenskaflow",
+] as const;
 
 function isExampleId(value: string): value is ExampleId {
   return (EXAMPLE_IDS as readonly string[]).includes(value);

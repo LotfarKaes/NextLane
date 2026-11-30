@@ -1,6 +1,6 @@
 {
-  "version": "2.0",
-  "demoNote": "Demo mode: every number, draft and analysis in this app is simulated sample data. Nothing is crawled, scraped or sent anywhere.",
+  "version": "2.2",
+  "demoNote": "Demo mode: module outputs are simulated, but Lexicon (laxicon) and SvenskaFlow (svenskaflow) use public facts from their websites. Other examples are fictional.",
   "analyzingMessages": [
     "Reading your website like a first-time visitor...",
     "Running the 5-second messaging test...",
@@ -11,6 +11,28 @@
     "Writing your 30-day daily action plan..."
   ],
   "examples": [
+    {
+      "id": "svenskaflow",
+      "productName": "SvenskaFlow",
+      "description": "One platform for newcomers: professional Swedish, curated Swedish job listings, and citizenship prep — language, careers, and integration in one place.",
+      "customer": "International professionals moving to Sweden (IT, healthcare, trades) who need Swedish for work and daily life",
+      "price": "Subscription (online, self-paced + job board)",
+      "businessType": "SaaS",
+      "hours": 10,
+      "budget": "$100-500",
+      "site": "svenskaflow.se"
+    },
+    {
+      "id": "laxicon",
+      "productName": "Lexicon",
+      "description": "Sweden's largest corporate training partner — IT, Microsoft 365, leadership and YH programmes for organizations, in classroom and online since 1979.",
+      "customer": "HR, L&D and IT managers in Swedish companies (≈200–5 000 employees)",
+      "price": "Enterprise / per course (custom quote)",
+      "businessType": "Service",
+      "hours": 8,
+      "budget": "$500+",
+      "site": "lexicongruppen.se"
+    },
     {
       "id": "fokus",
       "productName": "Fokus",
@@ -243,10 +265,179 @@
         }
       ],
       "positioning": "PixelPro designs conversion-focused landing pages for early-stage startups: one page, one flat price of $1,200, live in 14 days - the exact scope agencies won't sell and marketplaces can't deliver."
+    },
+    "laxicon": {
+      "currentHeadline": "Sveriges största kompetensutvecklare av företag och organisationer",
+      "verdict": "Fails the 5-second test for a specific buyer. The headline is credible but generic — the page immediately splits into recruiting (Python teachers), open courses (Excel, Copilot), and news. A procurement or L&D lead cannot tell which path is for them, what you deliver first, or why Lexicon vs Informator or LinkedIn Learning — so they bounce to compare elsewhere.",
+      "rewrites": [
+        "Corporate IT & leadership training — 420+ courses, classroom or live online across Sweden",
+        "Microsoft 365, Excel and AI courses your teams actually use — booked by HR in one call",
+        "From Excel basics to SAFe and ITIL — Sweden's training partner since 1979 (1.7M learners)"
+      ],
+      "icp": [
+        {
+          "name": "L&D / HR manager (mellanstort bolag)",
+          "traits": "200–2 000 employees, yearly kompetensbudget, buys 10–40 course seats/year, needs invoices and supplier agreements",
+          "pains": "Vendors are fragmented; hard to prove ROI; managers request Excel, Teams and AI training ad hoc; compliance deadlines",
+          "where": [
+            "LinkedIn (HR Sverige)",
+            "HR Sverige community",
+            "Kompetensföretagens nätverk"
+          ]
+        },
+        {
+          "name": "IT-/digitaliseringschef",
+          "traits": "Public or private sector, Microsoft 365 rollout, security and AI literacy mandates",
+          "pains": "Teams adoption stalls; Copilot licences underused; needs vendor who can combine Excel, Power BI and säkerhet",
+          "where": [
+            "Microsoft partner events",
+            "IT-chefsforum",
+            "Offentlig sektor upphandling (e.g. VGR-style frameworks)"
+          ]
+        }
+      ],
+      "competitors": [
+        {
+          "name": "Informator",
+          "pricing": "Per course / corporate agreement",
+          "positioning": "IT- och affärsutbildning i Sverige",
+          "strength": "Strong IT course catalog, known brand with enterprises",
+          "weakness": "Less breadth outside IT; weaker on leadership/YH narrative",
+          "yourGap": "Lexicon combines IT, affärsutbildning, YH and arbetsmarknad under one national footprint (47 years, 630 trainers)"
+        },
+        {
+          "name": "LinkedIn Learning for Business",
+          "pricing": "Per seat / year",
+          "positioning": "On-demand video library",
+          "strength": "Low friction, unlimited consumption, global content",
+          "weakness": "No live trainers, weak completion rates, no Swedish public-sector procurement comfort",
+          "yourGap": "Lexicon delivers live, trainer-led outcomes and certificates employers recognize (e.g. ITIL, SAFe)"
+        },
+        {
+          "name": "Academic Work / niche bootcamps",
+          "pricing": "Project-based",
+          "positioning": "Short intensive tech training",
+          "strength": "Agile positioning for developers",
+          "weakness": "Not a full competence partner for Excel → ledarskap → projekt",
+          "yourGap": "Lexicon is the 'one invoice' partner for mixed teams, not only developers"
+        },
+        {
+          "name": "Coursera for Business",
+          "pricing": "Enterprise license",
+          "positioning": "University-backed online courses",
+          "strength": "Brand prestige, analytics dashboards",
+          "weakness": "Self-serve; HR still chases completion; limited Swedish-language live support",
+          "yourGap": "Lexicon Interactive + classroom = accountability and local language delivery"
+        }
+      ],
+      "positioning": "For Swedish organizations that need measurable competence — not another empty video library — Lexicon combines 420+ trainer-led courses (IT, Microsoft 365, leadership, YH) with consulting and digital learning, so HR and IT leaders buy once and cover Excel, Copilot, projekt and säkerhet from Sweden's largest provider since 1979."
+    },
+    "svenskaflow": {
+      "currentHeadline": "Learn Swedish. Land your dream job in Sweden.",
+      "verdict": "Passes the 5-second test better than most language apps: the promise is clear (language → job). Weakness: the page is long — 1 500+ modules, job cards, citizenship, testimonials — before a price or 'start free' anchor. Visitors may scroll past the offer comparing you to free Duolingo unless the 'jobs + citizenship' bundle is repeated early.",
+      "rewrites": [
+        "Swedish for work + real job listings + citizenship prep — one platform for newcomers",
+        "1 500+ workplace lessons and 500+ Swedish jobs — built for engineers, nurses, and trades",
+        "From personnummer stress to fika confidence — learn Swedish that recruiters actually care about"
+      ],
+      "icp": [
+        {
+          "name": "Tech newcomer (0–18 months in Sweden)",
+          "traits": "Engineer or developer, English at work, A2–B1 Swedish, personnummer secured, targets Spotify/scale-up roles in Stockholm",
+          "pains": "Duolingo feels touristy; LinkedIn jobs are English-only but interviews need Swedish; citizenship rules feel opaque",
+          "where": [
+            "Reddit r/TillSverige",
+            "Facebook newcomer groups",
+            "LinkedIn #lifeinSweden"
+          ]
+        },
+        {
+          "name": "Healthcare / public sector newcomer",
+          "traits": "Nurse or care worker, needs vocational Swedish + citizenship knowledge, limited study time",
+          "pains": "SFI schedule doesn't fit shifts; must pass language + society knowledge for long-term stay",
+          "where": [
+            "Arbetsförmedlingan pathways",
+            "Migrant mentor networks",
+            "YouTube Swedish-for-work channels"
+          ]
+        }
+      ],
+      "competitors": [
+        {
+          "name": "Duolingo",
+          "pricing": "Free; Super ~$7/mo",
+          "positioning": "Gamified language for everyone",
+          "strength": "Free, huge brand, daily habit loop",
+          "weakness": "Weak workplace Swedish and zero job or citizenship path",
+          "yourGap": "SvenskaFlow bundles profession lessons, job board, and 18 citizenship topics — integration, not streaks"
+        },
+        {
+          "name": "Babbel / Folkuniversitetet online",
+          "pricing": "~$7–15/mo or course fees",
+          "positioning": "Structured courses",
+          "strength": "Trusted pedagogy, clear levels",
+          "weakness": "No Swedish job aggregation or citizenship quiz track",
+          "yourGap": "Real job matches (e.g. tech roles) + AI interview practice positioning on site"
+        },
+        {
+          "name": "SFI (public adult education)",
+          "pricing": "Free (eligible residents)",
+          "positioning": "Government Swedish for immigrants",
+          "strength": "Free, recognised, in-person community",
+          "weakness": "Slow slots, generic curriculum, not job-search oriented",
+          "yourGap": "Online, professional vocabulary by industry, 10 interface languages"
+        },
+        {
+          "name": "LinkedIn Jobs alone",
+          "pricing": "Free browse",
+          "positioning": "Job search only",
+          "strength": "Every listing, filter by city",
+          "weakness": "No language upskilling; overwhelming for newcomers",
+          "yourGap": "Jobs + lessons in one flow; 4 800+ learners/month social proof on homepage"
+        }
+      ],
+      "positioning": "For international professionals building a life in Sweden, SvenskaFlow combines workplace Swedish (1 500+ modules), daily job listings, and citizenship preparation — so you move from first phrases to confident interviews without juggling Duolingo, Arbetsförmedlingen, and random PDFs."
     }
   },
   "channels": {
     "fokus": {
+      "ranking": [
+        {
+          "name": "Bottom-funnel SEO + AI answers (GEO)",
+          "fit": 92,
+          "summary": "Comparison pages catch buyers searching alternatives and asking ChatGPT.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Software directories & launch platforms",
+          "fit": 85,
+          "summary": "Product Hunt-style sites send trials and backlinks in week one.",
+          "effortLabel": "Low effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Community answers (Reddit & niche forums)",
+          "fit": 71,
+          "summary": "Consultants ask for tool advice where a helpful reply beats ads.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "LinkedIn outreach",
+          "fit": 52,
+          "summary": "Works better above $100/mo ACV; tight math at $15/mo without proof.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Paid ads",
+          "fit": 38,
+          "summary": "Category CPCs burn a small budget before meaningful trials.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Higher cost"
+        }
+      ],
       "top": [
         {
           "rank": 1,
@@ -283,6 +474,43 @@
       ]
     },
     "glow": {
+      "ranking": [
+        {
+          "name": "Instagram Reels + TikTok organic",
+          "fit": 90,
+          "summary": "Pour videos and gift buyers scroll here daily — one viral reel beats a month of ads.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Pinterest + Google search (gift intent)",
+          "fit": 82,
+          "summary": "Gift and home-decor searches with wallet-out intent that compounds over months.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Etsy & marketplace SEO",
+          "fit": 68,
+          "summary": "Shoppers already browsing candles — optimize listings before paying for traffic.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Influencer seeding (micro)",
+          "fit": 55,
+          "summary": "Product is photogenic but margin is thin until repeat rate is proven.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Google Ads",
+          "fit": 36,
+          "summary": "Candle keywords are expensive for a $34 AOV without repeat purchases.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Higher cost"
+        }
+      ],
       "top": [
         {
           "rank": 1,
@@ -319,6 +547,43 @@
       ]
     },
     "pixel": {
+      "ranking": [
+        {
+          "name": "LinkedIn outreach (founders + dev agencies)",
+          "fit": 91,
+          "summary": "Founders announce launches publicly — personalized DMs close $1,200 projects.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Partnerships with dev agencies & no-code freelancers",
+          "fit": 84,
+          "summary": "Agencies need design overflow without hiring — warm partners send steady referrals.",
+          "effortLabel": "Low effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Dribbble / Behance portfolio SEO",
+          "fit": 62,
+          "summary": "Design buyers browse portfolios — slower than outreach for a solo founder.",
+          "effortLabel": "High effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "SEO (comparison content)",
+          "fit": 45,
+          "summary": "Months of writing to rank; capacity caps at a few projects per month anyway.",
+          "effortLabel": "High effort",
+          "costLabel": "Low cash cost"
+        },
+        {
+          "name": "Paid ads",
+          "fit": 32,
+          "summary": "Design leads cost $60–120 each — one project barely covers a month of spend.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Higher cost"
+        }
+      ],
       "top": [
         {
           "rank": 1,
@@ -351,6 +616,159 @@
         {
           "name": "Paid ads",
           "reason": "Design-service keywords cost $60-120 per lead. One landing ($1,200) barely covers a month of ads with zero guarantee."
+        }
+      ]
+    },
+    "laxicon": {
+      "ranking": [
+        {
+          "name": "Bottom-funnel SEO (comparison + course intent)",
+          "fit": 94,
+          "summary": "Procurement-ready searches for Excel, ITIL, and Copilot training match your catalog.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "LinkedIn organic (HR & IT leaders)",
+          "fit": 88,
+          "summary": "L&D and IT-chefer discover providers through case studies and course news.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Partner webinars with Microsoft ecosystem",
+          "fit": 72,
+          "summary": "Credibility transfer from vendor-aligned events — longer sales cycle.",
+          "effortLabel": "High effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "TikTok / Reels-first",
+          "fit": 41,
+          "summary": "B2B training decisions are not made on short video alone.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Low-budget Google Ads (generic keywords)",
+          "fit": 35,
+          "summary": "Broad utbildning CPC competes with universities without intent-specific landings.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Higher cost"
+        }
+      ],
+      "top": [
+        {
+          "rank": 1,
+          "name": "Bottom-funnel SEO (comparison + course intent)",
+          "fit": 94,
+          "effort": "Medium",
+          "timeToResult": "6–10 weeks",
+          "cost": "$0",
+          "why": "Buyers search 'Excel utbildning företag', 'ITIL kurs Stockholm', 'Microsoft 365 Copilot utbildning'. Lexicon already has the catalog — comparison and locality pages capture procurement-ready traffic both Google and AI assistants cite."
+        },
+        {
+          "rank": 2,
+          "name": "LinkedIn organic + thought leadership (HR & IT leaders)",
+          "fit": 88,
+          "effort": "Medium",
+          "timeToResult": "2–4 weeks",
+          "cost": "$0–500 (boost)",
+          "why": "L&D and IT-chefer live on LinkedIn. Course outcomes (Copilot, Excel, säkerhet), customer cases (e.g. public sector wins), and YH news build trust faster than cold outreach for high-ticket corporate training."
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Product Hunt / indie hacker directories",
+          "reason": "Audience is founders hunting SaaS tools, not Swedish HR buying 20 Excel seats."
+        },
+        {
+          "name": "TikTok / Reels-first",
+          "reason": "Can support employer brand later, but B2B training decisions are not made on pour videos."
+        },
+        {
+          "name": "Low-budget Google Ads on generic keywords",
+          "reason": "Broad 'utbildning' CPC competes with universities; without landing pages per intent, CPA exceeds margin on open courses."
+        }
+      ]
+    },
+    "svenskaflow": {
+      "ranking": [
+        {
+          "name": "Bottom-funnel SEO + GEO (work + citizenship intent)",
+          "fit": 93,
+          "summary": "Searchers ask for work Swedish, citizenship topics, and the same questions in ChatGPT.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "SFI Facebook communities",
+          "fit": 92,
+          "summary": "Direct access to relevant learners",
+          "effortLabel": "Low effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Teacher partnerships",
+          "fit": 87,
+          "summary": "Access to an existing trusted audience",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Short-form video + newcomer communities",
+          "fit": 86,
+          "summary": "TikTok/Reels and Reddit/Facebook groups — job-card proof spreads before buyers find SFI.",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Educational TikTok videos",
+          "fit": 82,
+          "summary": "Strong product-content fit to test",
+          "effortLabel": "Medium effort",
+          "costLabel": "Low cost"
+        },
+        {
+          "name": "Paid advertising",
+          "fit": 43,
+          "summary": "Requires conversion evidence and budget",
+          "effortLabel": "Medium effort",
+          "costLabel": "Higher cost"
+        }
+      ],
+      "top": [
+        {
+          "rank": 1,
+          "name": "Bottom-funnel SEO + GEO (work + citizenship intent)",
+          "fit": 93,
+          "effort": "Medium",
+          "timeToResult": "4–8 weeks",
+          "cost": "$0",
+          "why": "Searchers ask 'learn Swedish for work Sweden', 'citizenship test topics', and the same questions in ChatGPT. Comparison pages and FAQ match the site's 18 citizenship topics and profession tracks (IT 131 lessons, healthcare 120)."
+        },
+        {
+          "rank": 2,
+          "name": "Short-form video + newcomer communities",
+          "fit": 86,
+          "effort": "Medium",
+          "timeToResult": "2–4 weeks",
+          "cost": "$0–200",
+          "why": "Homepage shows 4 800+ learners/month and multilingual UI (10 languages). TikTok/Reels + r/TillSverige and Facebook groups reach people before they know SFI exists — job card screenshots (e.g. Spotify listing) are shareable proof."
+        }
+      ],
+      "rejected": [
+        {
+          "name": "Enterprise L&D outbound",
+          "reason": "Core buyer is individual newcomers, not HR buying 500 seats — Lexicon-style sales cycle is wrong motion."
+        },
+        {
+          "name": "Product Hunt as sole channel",
+          "reason": "Useful launch spike for edtech, but retention comes from SEO and community, not PH audience alone."
+        },
+        {
+          "name": "Generic display ads",
+          "reason": "Duolingo owns cheap language keywords; CPA only works with tight landing pages per profession (IT vs healthcare)."
         }
       ]
     }
@@ -554,6 +972,138 @@
           ]
         }
       ]
+    },
+    "laxicon": {
+      "taglines": [
+        "Lexicon — trainer-led IT & leadership courses for Swedish organizations since 1979",
+        "420+ courses: Excel, Microsoft 365 Copilot, ITIL, SAFe — classroom or live online",
+        "One national partner for kompetensutveckling: IT, affär, YH and arbetsmarknad"
+      ],
+      "shortDescription": "Lexicon is Sweden's largest corporate training provider (lexicongruppen.se). Since 1979 we have trained 1.7M learners through 630 educators and 420 courses — from Excel and Power BI to ITIL®, SAFe® and practical informationssäkerhet. HR and IT leaders book open courses or tailored programmes in Stockholm, Göteborg, Örebro and online.",
+      "featureBullets": [
+        "420+ open and tailored courses across IT, affärsutbildning, ledarskap and YH",
+        "Microsoft 365, Excel, Power BI, AI promptning and Teams — trainer-led, not passive video",
+        "Certifications: ITIL®, SAFe®, project management and säker utveckling",
+        "Lexicon Interactive — e-learning and blended paths for distributed teams",
+        "Public-sector and enterprise frameworks (e.g. regional procurement wins)"
+      ],
+      "directories": [
+        {
+          "name": "Dribbble",
+          "url": "dribbble.com",
+          "fit": "High",
+          "why": "Where L&D leads and agencies go to judge design quality. Your shots are your SEO here.",
+          "checklist": [
+            "Upgrade to Pro (removes watermarks, enables contact button)",
+            "Post 6 shots: 3 course catalogue pages, 1 teardown graphic, 2 process frames",
+            "Every shot links to the live page or case study",
+            "Fill bio with positioning line + 'Available for projects'"
+          ]
+        },
+        {
+          "name": "Behance",
+          "url": "behance.net",
+          "fit": "Medium",
+          "why": "Case studies rank on Google ('course catalogue page case study fintech') - long-tail proof.",
+          "checklist": [
+            "Publish 2 full case studies (problem, process, result, numbers)",
+            "Add 'Available for freelance' badge in profile settings",
+            "Curate one moodboard per niche (SaaS, fintech, AI tools)",
+            "Cross-embed case studies on your site for backlink symmetry"
+          ]
+        },
+        {
+          "name": "Clutch",
+          "url": "clutch.com",
+          "fit": "Medium",
+          "why": "Startups comparing 'design agency vs freelancer' check Clutch reviews - your 3 client reviews live here.",
+          "checklist": [
+            "Create free provider profile (agency-style is allowed for studios)",
+            "Request 3 client reviews via Clutch's form (they interview clients)",
+            "Add portfolio items and service focus 'Landing pages'",
+            "Set budget band $1,000-5,000 so you appear in startup filters"
+          ]
+        },
+        {
+          "name": "DesignRush",
+          "url": "designrush.com",
+          "fit": "Low",
+          "why": "Aggregator traffic is lower intent, but the free listing earns another branded search result for your name.",
+          "checklist": [
+            "Free listing with portfolio link",
+            "Answer their agency questionnaire (takes 20 min)",
+            "Skip their paid placement - not worth it at your volume"
+          ]
+        }
+      ]
+    },
+    "svenskaflow": {
+      "taglines": [
+        "SvenskaFlow — Swedish, jobs, and citizenship for newcomers",
+        "Learn workplace Swedish. Browse 500+ jobs. Pass your citizenship prep.",
+        "1 500+ lessons · 18 citizenship topics · Built for life in Sweden"
+      ],
+      "shortDescription": "SvenskaFlow (svenskaflow.se) helps international professionals integrate: structured Swedish (grammar through workplace fika scenarios), aggregated job listings across Sweden, and 15–18 citizenship topics with quizzes. Supports 10 languages in the UI; 1 500+ lesson modules across professions including IT, healthcare, and SFI levels.",
+      "featureBullets": [
+        "Three pillars: Language · Job market · Citizenship prep on one platform",
+        "Profession tracks: Engineering/IT, healthcare, hospitality, SFI B–D, and more",
+        "Workplace culture: fika scenarios, flat hierarchy tips, real dialogue lines",
+        "Job board: filter by city and industry; listings updated daily (per site)",
+        "Independent platform — study online at your own pace (info@svenskaflow.se)"
+      ],
+      "directories": [
+        {
+          "name": "Product Hunt",
+          "url": "producthunt.com",
+          "fit": "High",
+          "why": "Biggest early-adopter audience; a top-10 day finish can bring 500-1500 visits plus lasting backlinks.",
+          "checklist": [
+            "Create maker profile with photo and bio",
+            "Paste tagline (max 60 chars) and short description",
+            "Prepare gallery: 5 images - logo, daily list, learner timeline, portal, pricing",
+            "Schedule launch for Tuesday-Thursday, 12:01 AM PT",
+            "Line up 5 supporters for first-hour comments (no vote begging)",
+            "Prep maker comment: why you built it, who it is for"
+          ]
+        },
+        {
+          "name": "AlternativeTo",
+          "url": "alternativeto.net",
+          "fit": "High",
+          "why": "Ranks on Google for 'X alternative' searches - exactly your bottom-funnel buyers.",
+          "checklist": [
+            "Submit as application under 'Project Management'",
+            "Add as alternative to Duolingo, Asana and Notion",
+            "Fill pricing (subscription), platforms and screenshots",
+            "Write 2-sentence 'why is SvenskaFlow a good alternative' answer",
+            "Ask existing users to upvote the listing"
+          ]
+        },
+        {
+          "name": "SaaSHub",
+          "url": "saashub.com",
+          "fit": "Medium",
+          "why": "Fast approval, clean dofollow listing, competes on the same 'alternatives' keywords.",
+          "checklist": [
+            "Submit with tagline and description from this pack",
+            "Add 4 screenshots and pricing",
+            "List alternatives: Duolingo, Notion, Asana, Bonsai",
+            "Verify listing email and claim ownership"
+          ]
+        },
+        {
+          "name": "Capterra",
+          "url": "capterra.com",
+          "fit": "Medium",
+          "why": "Buyers here are actively comparing tools with budget. Free listing; reviews compound over months.",
+          "checklist": [
+            "Create free vendor profile",
+            "Fill product details, pricing and screenshots",
+            "Enable 'collect reviews' link and send to 5 friendly users",
+            "Add FAQ from the SEO module to the profile"
+          ]
+        }
+      ]
     }
   },
   "buyers": {
@@ -716,6 +1266,114 @@
           "text": "MRR at $900. My landing page converts at 1.2%. At what point do you pay a designer vs keep iterating yourself?",
           "signal": "Conversion math question - answer earns trust with the whole thread, not just OP.",
           "reply": "Quick math: at $900 MRR and 1.2%, doubling conversion = doubling traffic's value, which usually beats another month of features. Rule of thumb I give founders: iterate yourself while copy is unclear (cheap fixes), pay a designer once copy works but layout/mobile/proof fight you. I do fixed-price 14-day redesigns ($1,200, PixelPro) - and even if you DIY, spend this week on your headline; it's usually 80% of the lift."
+        }
+      ]
+    },
+    "laxicon": {
+      "posts": [
+        {
+          "id": "p1",
+          "platform": "Reddit",
+          "where": "r/startups",
+          "author": "u/ceo_of_nothing",
+          "intent": "High",
+          "text": "Launching in 5 weeks. Product works, copy is written, but our course catalogue page is embarrassing. Agencies quoted us $8k and 2 months. What are L&D leads actually doing for course catalogue pages now?",
+          "signal": "Budget conflict ($8k too much) + hard deadline = your exact offer.",
+          "reply": "Founder-side reality: you need one page that converts, not a brand system. That's why fixed-scope designers exist now - flat price, two weeks. I do exactly this (course catalogue pages for early-stage startups, Offert, 14 days - Lexicon). Non-pitch advice that works regardless: steal structure from 3 pages in your category, keep one primary CTA, and ship v1 ugly-but-clear. Happy to do a free 5-min teardown of yours if useful."
+        },
+        {
+          "id": "p2",
+          "platform": "Indie Hackers",
+          "where": "Design & launch thread",
+          "author": "Tom W. (building in public)",
+          "intent": "High",
+          "text": "Who designs your course catalogue pages? I can code anything but everything I design looks like 2012 Bootstrap. Willing to pay someone who gets conversions, not just pretty.",
+          "signal": "Explicit buying intent + names the conversion angle that is your differentiator.",
+          "reply": "'Gets conversions, not just pretty' is the whole spec. Process that works: start from your hero copy, design the first screen around ONE action, then earn the scroll. I run this as a 14-day fixed-scope service (Lexicon) - week 1 teardown + wireframe, week 2 design + Framer build. If you want to DIY first, my free checklist: headline promise, 3-step how-it-works, single proof section, one CTA repeated 3 times."
+        },
+        {
+          "id": "p3",
+          "platform": "X/Twitter",
+          "where": "Build-in-public reply thread",
+          "author": "@mira_builds",
+          "intent": "Medium",
+          "text": "Unpopular: most indie course catalogue pages convert terribly. Everyone copies the same Tailwind template. Who are the designers that actually understand funnels?",
+          "signal": "Asks for recommendations publicly - a name-drop here is warm, not cold.",
+          "reply": "This is exactly the gap I built Lexicon around - every project starts with a conversion teardown of the current page before any pixels. Recommend starting with your headline A/B (promise vs pain) before touching layout; most 'bad design' is actually unclear promise. Happy to look at yours, Mira - free 5-point teardown, no strings."
+        },
+        {
+          "id": "p4",
+          "platform": "LinkedIn",
+          "where": "Founder post",
+          "author": "Josh P. - fintech founder",
+          "intent": "High",
+          "text": "Just raised our pre-seed. Next 60 days: new course catalogue page, waitlist, pilot outreach. If anyone knows a designer who works fast and speaks 'conversion' - tag them.",
+          "signal": "Budget + urgency + public ask for referrals. Perfect timing.",
+          "reply": "Congrats on the round, Josh! This is exactly what I do: conversion-first course catalogue pages for early-stage startups, fixed Offert, live in 14 days (recent fintech + devtool examples in my featured section). I can start with a free 5-point teardown of your current page this week - useful whether we work together or not."
+        },
+        {
+          "id": "p5",
+          "platform": "Reddit",
+          "where": "r/SaaS",
+          "author": "u/bootstrapped_ben",
+          "intent": "Medium",
+          "text": "MRR at $900. My course catalogue page converts at 1.2%. At what point do you pay a designer vs keep iterating yourself?",
+          "signal": "Conversion math question - answer earns trust with the whole thread, not just OP.",
+          "reply": "Quick math: at $900 MRR and 1.2%, doubling conversion = doubling traffic's value, which usually beats another month of features. Rule of thumb I give L&D leads: iterate yourself while copy is unclear (cheap fixes), pay a designer once copy works but layout/mobile/proof fight you. I do fixed-price 14-day redesigns (Offert, Lexicon) - and even if you DIY, spend this week on your headline; it's usually 80% of the lift."
+        }
+      ]
+    },
+    "svenskaflow": {
+      "posts": [
+        {
+          "id": "p1",
+          "platform": "Reddit",
+          "where": "r/consulting",
+          "author": "u/strategy_sam",
+          "intent": "High",
+          "text": "I manage 7 learners across Duolingo, a notebook and 40 browser tabs. Every Sunday I rebuild my to-do list from scratch. How do you all track deliverables across retainer learners without drowning?",
+          "signal": "Names the exact tool stack + the exact pain SvenskaFlow removes. Actively asking for a fix.",
+          "reply": "I felt this exact pain - my Sunday rebuild ritual was the reason I built SvenskaFlow. Honest take: the fix is less about another board and more about one place that assembles 'what's due for each learner today' automatically. Two things that helped me before the tool existed: (1) one Duolingo list per learner, sorted by due date, nothing else; (2) a Friday 30-min sweep to pre-plan Monday. If you want, happy to share how I structure it - no pitch."
+        },
+        {
+          "id": "p2",
+          "platform": "Reddit",
+          "where": "r/freelance",
+          "author": "u/brandi_mktg",
+          "intent": "High",
+          "text": "Client work tracking is killing me. I have 5 retainer learners and I keep missing small deliverables. Asana feels like overkill for one person. What are you using?",
+          "signal": "Says 'Asana feels like overkill for one person' - your positioning statement verbatim.",
+          "reply": "Solo here too - Asana's team features are exactly why I bounced off it. What worked for me was flipping the model: instead of a project board I look at, the tool hands me a list. If you want a lightweight test, write tomorrow's 3 priorities per learner in one note each evening; it shows whether the 'daily list' approach fits before you adopt anything. (For transparency: I build SvenskaFlow, a daily-list tool for exactly this - happy to answer questions.)"
+        },
+        {
+          "id": "p3",
+          "platform": "Indie Hackers",
+          "where": "Solo consulting group",
+          "author": "Priya R.",
+          "intent": "Medium",
+          "text": "Solo newcomers: what does your project management stack look like in 2026? I'm on Notion + Google Calendar and dropping balls occasionally.",
+          "signal": "Stack question with a visible failure ('dropping balls'). Good fit for a process-first answer.",
+          "reply": "Notion + Calendar works until learner count passes ~4, then context-switching eats you. The stack that survived for me: Calendar for time, one doc per learner for context, and a daily assembler that merges both into one list. That third piece is what I now ship as SvenskaFlow. If you're DIY-ing it, a Notion dashboard with a 'today' filtered view gets you 70% there."
+        },
+        {
+          "id": "p4",
+          "platform": "LinkedIn",
+          "where": "Consultant post",
+          "author": "Marcus T. - operations newcomer",
+          "intent": "Medium",
+          "text": "Unpopular opinion: most newcomers don't need Asana. They need to stop treating Swedish study like a software team. Still waiting for a tool that just tells me what to do today on each learner.",
+          "signal": "Publicly describes your product in one sentence. High-visibility place to be useful.",
+          "reply": "This is exactly the gap I kept hitting as a newcomer - 'tell me what to do today, per learner' is a different job than team project management. I've been building that as SvenskaFlow; happy to give you a walkthrough if you're curious, and either way I'd love to hear how you structure Swedish study now."
+        },
+        {
+          "id": "p5",
+          "platform": "Facebook group",
+          "where": "Freelance Consultants Collective (12k members)",
+          "author": "Danielle W.",
+          "intent": "High",
+          "text": "Looking for a simple PM tool. Asana is too heavy, Duolingo is too loose. Needs: daily view across learners, reminders, nothing else. Budget under $20/mo.",
+          "signal": "Explicit requirements + budget that matches your price exactly.",
+          "reply": "SvenskaFlow was built for this exact spec - daily view across learners, reminders, no team features. It's subscription. If you try it, I'd genuinely love your feedback on the daily brief: that screen is where most of the magic is. (Mod: hope a founder answer is OK - removing if not.)"
         }
       ]
     }
@@ -997,6 +1655,195 @@
         "Create one comparison page per famous alternative (DesignJoy, agencies, marketplaces) - assistants answer 'X vs Y' with these.",
         "Keep case-study numbers concrete (conversion before/after) - specifics get quoted in AI answers."
       ]
+    },
+    "laxicon": {
+      "comparisons": [
+        {
+          "title": "Lexicon vs DesignJoy: which design service fits a one-page launch?",
+          "keyword": "pixelpro vs designjoy",
+          "meta": "DesignJoy subscription vs Lexicon fixed project: price, scope, timeline and which to choose for a single course catalogue page. Comparison by a working designer.",
+          "outline": [
+            "Verdict table: subscription vs fixed project",
+            "When DesignJoy's $2,495/mo makes sense (ongoing needs)",
+            "When a fixed Offert project wins (one page, one deadline)",
+            "Delivery model comparison",
+            "What each includes for a course catalogue page",
+            "Decision checklist"
+          ],
+          "intro": "DesignJoy and Lexicon solve different problems: one rents you a designer by the month, the other sells you a finished course catalogue page by the project. If you need continuous design work, subscriptions win on flexibility. If you need one page live in 14 days for launch, a fixed-scope project is half the cost and zero commitment. This page breaks down both models honestly."
+        },
+        {
+          "title": "Lexicon vs hiring a design agency: the Offert vs $8,000 question",
+          "keyword": "course catalogue page designer vs agency",
+          "meta": "What a $8,000 agency package buys vs a Offert fixed course catalogue page project. Scope, timeline, revisions and results compared for pre-seed startups.",
+          "outline": [
+            "What agencies actually deliver for $5-15k",
+            "What a focused one-pager needs",
+            "Timeline: 2 weeks vs 6-8 weeks",
+            "Revision and ownership terms",
+            "Cost per shipped page",
+            "When the agency is genuinely worth it"
+          ],
+          "intro": "Agencies sell brand systems; most pre-launch startups need one page that converts. This comparison is written for L&D leads standing between an $8,000 quote and a launch date - what each option includes, where the extra $6,800 goes, and the milestones where an agency becomes the right call again."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "Best DesignJoy alternatives in 2026 (fixed-price options included)",
+          "keyword": "designjoy alternatives",
+          "meta": "DesignJoy alternatives compared: subscription services, fixed-price course catalogue page designers, and freelance options. Pricing and scope for each.",
+          "outline": [
+            "Why people look for DesignJoy alternatives (commitment, price)",
+            "Lexicon - best for one-page, fixed-budget launches",
+            "Other subscription services compared",
+            "Marketplace options and their risks",
+            "Price/scope comparison table",
+            "How to choose in 3 questions"
+          ]
+        },
+        {
+          "title": "Affordable course catalogue page design for startups: every option ranked",
+          "keyword": "affordable course catalogue page design for startups",
+          "meta": "From $50 templates to $8k agencies: every way startups get course catalogue pages designed, with real prices, timelines and when each option wins.",
+          "outline": [
+            "The 5 options (DIY, template, marketplace, productized, agency)",
+            "Cost and timeline comparison table",
+            "Conversion quality per option",
+            "Lexicon: the fixed-price middle path",
+            "Pre-launch checklist before spending anything",
+            "FAQ"
+          ],
+          "intro": "Startup course catalogue pages exist on a $50-to-$15,000 spectrum, and most L&D leads buy the wrong point on it. This guide ranks every option by cost, speed and conversion quality - and shows the decision rule: buy cheap while your copy is unproven, buy fixed-scope when copy works, buy an agency when you're scaling a brand."
+        }
+      ],
+      "faq": [
+        {
+          "q": "How much does a course catalogue page design cost?",
+          "a": "Lexicon designs startup course catalogue pages for a fixed Offert: strategy, two design directions, one revision round, and a live Framer/Webflow build, delivered in 14 days."
+        },
+        {
+          "q": "How is Lexicon different from a design subscription like DesignJoy?",
+          "a": "Subscriptions rent you a designer monthly ($2,495/mo at DesignJoy); Lexicon sells one finished page for Offert with no commitment - built for a single launch page, not ongoing design work."
+        },
+        {
+          "q": "What is included in the 14 days?",
+          "a": "Day 1-3: conversion teardown + strategy call. Day 4-8: wireframe and two design directions. Day 9-14: build, revisions and handoff - you can edit everything afterward."
+        },
+        {
+          "q": "Do I own the design files and site?",
+          "a": "Yes, completely. You receive the Figma source and the live Framer/Webflow project transferred to your account."
+        },
+        {
+          "q": "Can you write the copy too?",
+          "a": "Conversion copyediting is included (headline, CTA, proof sections). Full copywriting from scratch is available as an add-on for $400."
+        }
+      ],
+      "geoTips": [
+        "Publish real prices - AI assistants cite designers whose rates are public over 'contact for quote'.",
+        "Create one comparison page per famous alternative (DesignJoy, agencies, marketplaces) - assistants answer 'X vs Y' with these.",
+        "Keep case-study numbers concrete (conversion before/after) - specifics get quoted in AI answers."
+      ]
+    },
+    "svenskaflow": {
+      "comparisons": [
+        {
+          "title": "SvenskaFlow vs Duolingo: which fits a newcomer professional in 2026?",
+          "keyword": "svenskaflow vs trello",
+          "meta": "SvenskaFlow vs Duolingo compared for newcomer professionals: setup time, daily planning, learner views and pricing. See where a subscription learner hub beats a $5/mo empty canvas.",
+          "outline": [
+            "The 5-second verdict table",
+            "Where Duolingo wins (free, flexible, familiar)",
+            "Where Duolingo costs you weekends (self-built systems decay)",
+            "Daily planning: manual boards vs SvenskaFlow morning brief",
+            "Pricing math for a workforce of one",
+            "Who should pick which"
+          ],
+          "intro": "Duolingo is a blank canvas; SvenskaFlow is a finished studio. If you manage 3-10 retainer learners alone, the real cost of Duolingo is not its $5 price - it is the hours you spend rebuilding a system Duolingo never gave you. This page breaks down setup time, daily planning, learner visibility and pricing so you can decide in five minutes."
+        },
+        {
+          "title": "SvenskaFlow vs Asana: do you really need team software?",
+          "keyword": "svenskaflow vs asana",
+          "meta": "Asana vs SvenskaFlow for newcomer professionals and 2-3 person shops. Compare seats, notifications, daily focus and cost at subscription vs $10.99/user.",
+          "outline": [
+            "Who each tool is actually designed for",
+            "Feature comparison for solo use",
+            "Notification noise: team defaults vs solo defaults",
+            "Client portal comparison",
+            "Price per seat vs flat $15",
+            "Verdict by team size"
+          ],
+          "intro": "Asana is excellent software for teams of ten - that is precisely the problem when your team is one. This comparison walks through what changes when project management is designed for a workforce of one: no seats, no admin panel, no standup features, just a prioritized list of what each learner needs today."
+        },
+        {
+          "title": "SvenskaFlow vs Notion: stop building, start planning",
+          "keyword": "svenskaflow vs notion",
+          "meta": "Notion vs SvenskaFlow for newcomers: setup weekends, templates vs zero setup, and which one still helps you in month six.",
+          "outline": [
+            "The Notion setup trap (12 templates deep at 1 AM)",
+            "What SvenskaFlow does instead of templates",
+            "Maintenance cost over 6 months",
+            "When Notion is still the right call",
+            "Switching checklist"
+          ],
+          "intro": "Notion can become anything, which is why it becomes nothing in particular for busy newcomers. We compare the first-week experience, the month-six reality, and the total maintenance cost of a self-built system versus SvenskaFlow, where the learner system arrives finished."
+        }
+      ],
+      "alternatives": [
+        {
+          "title": "7 Best Duolingo alternatives for newcomer professionals (2026)",
+          "keyword": "trello alternatives for newcomers",
+          "meta": "Tested Duolingo alternatives for newcomer professionals. Comparison of daily planning, learner views and pricing - including free and subscription options.",
+          "outline": [
+            "How we evaluated (solo use, Swedish study, price)",
+            "SvenskaFlow - best for newcomers who want a pre-built system",
+            "Hello Bonsai - best for invoicing-first freelancers",
+            "Todoist - best minimalist list",
+            "Notion - best if you love building",
+            "Comparison table",
+            "How to migrate in one afternoon"
+          ]
+        },
+        {
+          "title": "Best Asana alternatives for small consultancies (2026)",
+          "keyword": "asana alternatives small consultancy",
+          "meta": "Lighter alternatives to Asana for 1-3 person consultancies: flat pricing, less admin, daily learner focus. Ranked with pricing.",
+          "outline": [
+            "Why teams of 1-3 outgrow Asana",
+            "SvenskaFlow - flat subscription, built for Swedish study",
+            "Duolingo - free fallback",
+            "Bonsai - admin suite",
+            "Table: seats, price, daily focus",
+            "Migration notes"
+          ]
+        }
+      ],
+      "faq": [
+        {
+          "q": "What is SvenskaFlow?",
+          "a": "SvenskaFlow is project management for newcomer professionals. It merges each learner's emails, files and deadlines into one prioritized daily action list, so you always know what to do next."
+        },
+        {
+          "q": "How much does SvenskaFlow cost?",
+          "a": "SvenskaFlow is subscriptionnth flat with unlimited learners. There is a free 14-day trial and no per-seat pricing."
+        },
+        {
+          "q": "Is SvenskaFlow a good Duolingo alternative for newcomers?",
+          "a": "Yes, if your Duolingo boards keep decaying. SvenskaFlow arrives pre-structured for Swedish study: no board design, no template hunting, and a morning brief that Duolingo cannot generate."
+        },
+        {
+          "q": "Does SvenskaFlow work for teams?",
+          "a": "SvenskaFlow is optimized for newcomer professionals and 2-3 person shops. It deliberately skips enterprise features like SSO and workload planning."
+        },
+        {
+          "q": "Can I share progress with learners?",
+          "a": "Yes. Every learner gets a read-only portal showing milestones and this week's progress - no learner login required for viewers."
+        }
+      ],
+      "geoTips": [
+        "Keep your pricing on a plain, crawlable page - AI assistants quote tools they can verify prices for.",
+        "Get listed on the directories AI models read most (AlternativeTo, SaaSHub, Capterra) - your Launch Pack does this.",
+        "Publish one comparison page per major competitor; LLMs tend to cite pages that directly answer 'X vs Y'."
+      ]
     }
   },
   "outreach": {
@@ -1005,6 +1852,9 @@
         {
           "name": "The Solo Consultant Letter",
           "type": "Newsletter",
+          "platform": "newsletter",
+          "role": "Newsletter",
+          "fit": 86,
           "audience": "4,200 solo consultants, weekly",
           "why": "Readers match your ICP exactly; sponsorships or a tool-review feature are affordable at this list size.",
           "start": "Pitch: 'A tool your readers already describe in their own words - the daily client list.'"
@@ -1012,6 +1862,9 @@
         {
           "name": "Freddy Alvarez - ConsultTech Podcast",
           "type": "Podcast",
+          "platform": "podcast",
+          "role": "Podcast host",
+          "fit": 82,
           "audience": "~2,000 downloads/episode, consultant-heavy",
           "why": "Episodes run 'tools consultants actually use' - a natural 15-minute founder story slot.",
           "start": "Pitch: 'The Sunday-night to-do rebuild is a great episode topic - I have data from 300 consultants on it.'"
@@ -1019,6 +1872,10 @@
         {
           "name": "Maya Chen - LinkedIn creator",
           "type": "Micro-influencer",
+          "platform": "linkedin",
+          "role": "Influencer",
+          "handle": "linkedin.com/in/mayachen",
+          "fit": 88,
           "audience": "18k followers, freelance-ops content",
           "why": "Her posts about consultant burnout already sound like your landing page. A honest-review collab converts.",
           "start": "Offer: 3 months free + affiliate 30% first year, in exchange for one honest review post."
@@ -1026,6 +1883,9 @@
         {
           "name": "Harriet Osei - 'Agency Journeys' newsletter",
           "type": "Newsletter",
+          "platform": "newsletter",
+          "role": "Newsletter",
+          "fit": 84,
           "audience": "2,800 boutique agency owners",
           "why": "Boutique duos are your second ICP; she features one tool per issue.",
           "start": "Pitch angle: 'What the 2-person agency versions of solo chaos look like - and the flat-$15 fix.'"
@@ -1074,6 +1934,9 @@
         {
           "name": "The Cozy Edit",
           "type": "Newsletter",
+          "platform": "newsletter",
+          "role": "Newsletter",
+          "fit": 85,
           "audience": "11k subscribers, weekly home-decor finds",
           "why": "Gift-guide issues in Nov-Dec; past features drove 200+ orders for a similar brand.",
           "start": "Pitch: 'A candle with a built-in second gift - the crystal reveal on the final burn.'"
@@ -1081,6 +1944,10 @@
         {
           "name": "@cozywithcam - TikTok creator",
           "type": "Micro-influencer",
+          "platform": "tiktok",
+          "role": "Influencer",
+          "handle": "@cozywithcam",
+          "fit": 92,
           "audience": "24k followers, cozy-decor Reels",
           "why": "Her candle-melt ASMR posts already pull 100k+ views; a reveal video is native to her feed.",
           "start": "Offer: 2 free candles + 15% affiliate code, full creative control."
@@ -1088,6 +1955,10 @@
         {
           "name": "@thequietnest - Instagram creator",
           "type": "Micro-influencer",
+          "platform": "instagram",
+          "role": "Content creator",
+          "handle": "@thequietnest",
+          "fit": 89,
           "audience": "31k followers, self-care aesthetic",
           "why": "Her 'Sunday reset' audience is your ritualist ICP; crystal reveal fits her content arc.",
           "start": "Offer: gifted collab + Reel feature swap on your 9k account."
@@ -1095,6 +1966,9 @@
         {
           "name": "Amber & Oak (local boutique, Austin)",
           "type": "Retail partner",
+          "platform": "instagram",
+          "role": "Retail partner",
+          "fit": 78,
           "audience": "Walk-in gift buyers + 6k Instagram",
           "why": "Local cross-promo: their shelf space for your story, your Reels for their foot traffic.",
           "start": "Pitch a 20-candle wholesale test with a co-hosted in-store reveal event."
@@ -1143,6 +2017,9 @@
         {
           "name": "Northbeam Dev Studio",
           "type": "Dev agency",
+          "platform": "linkedin",
+          "role": "Agency partner",
+          "fit": 90,
           "audience": "8-person dev shop, 4-6 startup builds/quarter",
           "why": "They quote builds without design capacity - you become their invisible design arm at partner rates.",
           "start": "Pitch: 'White-label landing design for your builds - 14 days, partner pricing, your PM keeps the client.'"
@@ -1150,6 +2027,9 @@
         {
           "name": "Dana Ito - Webflow freelancer",
           "type": "No-code freelancer",
+          "platform": "linkedin",
+          "role": "Freelancer",
+          "fit": 85,
           "audience": "Solo Webflow developer, 2-3 projects/month",
           "why": "She loses bids that need design; you lose bids that need builds. Mutual referral, both win.",
           "start": "Pitch: 'When a client needs design-first, I refer you - and vice versa. Coffee call?'"
@@ -1157,6 +2037,9 @@
         {
           "name": "Indie Founders Weekly podcast",
           "type": "Podcast",
+          "platform": "podcast",
+          "role": "Podcast host",
+          "fit": 81,
           "audience": "3,000 founder listeners",
           "why": "Runs 'launch toolkit' episodes; a landing-page teardown episode positions you as the expert, not an ad.",
           "start": "Pitch: 'I'll do a live teardown of 3 listener landing pages - fixes founders can apply tonight.'"
@@ -1164,6 +2047,9 @@
         {
           "name": "Priya N. - pre-seed fintech founder",
           "type": "LinkedIn prospect",
+          "platform": "linkedin",
+          "role": "Direct prospect",
+          "fit": 79,
           "audience": "Just raised, hiring page in bio, launch in 8 weeks",
           "why": "Public launch timeline = visible urgency; warm path via her investor's portfolio newsletter.",
           "start": " opener: 'Saw the pre-seed news - congrats. Teardown of your current page, free, 5 points, no pitch attached?'"
@@ -1203,6 +2089,195 @@
           {
             "day": "Day 9",
             "body": "Quick close-out: I hold 2 project slots per month and {month} has one left. If the launch page is still unsolved by then, grab it here: {link}. Either way - go make the launch loud. And my teardown offer stands for any portfolio company of your investors."
+          }
+        ]
+      }
+    },
+    "laxicon": {
+      "prospects": [
+        {
+          "name": "HR Tech Nordics newsletter",
+          "platform": "newsletter",
+          "role": "Newsletter",
+          "fit": 91,
+          "audience": "9k HR & IT leaders, Nordic",
+          "why": "Features one training vendor per issue — Copilot/Excel upskilling fits Lexicon's catalog.",
+          "start": "Pitch: 'Microsoft 365 upskilling bundle for teams that skipped formal ITIL — case study from your public wins.'"
+        },
+        {
+          "name": "Malin Berg — L&D on LinkedIn",
+          "platform": "linkedin",
+          "role": "Influencer",
+          "handle": "linkedin.com/in/malinberg",
+          "fit": 88,
+          "audience": "31k followers, corporate training",
+          "why": "Carousels on Copilot adoption — natural slot for open courses vs Informator comparison.",
+          "start": "Offer: guest carousel on 'how we structure Excel seat purchases' + affiliate on open courses."
+        },
+        {
+          "name": "Utbildningspodden",
+          "platform": "podcast",
+          "role": "Podcast host",
+          "fit": 84,
+          "audience": "~4k/listen, Swedish L&D",
+          "why": "Interview format for training providers — YH + företagsutbildning angle.",
+          "start": "Pitch: 'YH och öppna kurser — hur Lexicon kombinerar Excel, säkerhet och AI i en kundresa.'"
+        },
+        {
+          "name": "Microsoft Partner community (Sweden)",
+          "platform": "facebook",
+          "role": "Community admin",
+          "fit": 82,
+          "audience": "Partner group, procurement threads",
+          "why": "Partners recommend trainers when clients ask for Copilot — co-marketing webinar swap.",
+          "start": "Hej — we run public Copilot/Excel open courses. Open to a co-hosted tips session for the group (no hard sell)."
+        }
+      ],
+      "emailSeq": {
+        "name": "Dev agency partnership (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "subject": "design overflow for {agency} builds?",
+            "body": "Hi {name} - I checked {agency}'s recent builds: strong engineering, and the course catalogue pages are visibly where clients feel the gap. I run Lexicon: conversion-first landing design for startups, fixed Offert, 14 days. I'm looking for 2-3 dev agencies to partner with - white-label or co-branded, partner pricing, you keep the client relationship. Worth a 15-minute call?"
+          },
+          {
+            "day": "Day 4",
+            "subject": "Re: design overflow for {agency} builds?",
+            "body": "Hi {name} - sharing how the partnership works in practice: 1) you sell design into your build contract (typ. +$1,500), 2) I deliver in 14 days under your PM, 3) you mark up or pass through. Attached: a before/after of a page I redesigned for a devtool startup (1.1% -> 3.4% signup rate). If timing's wrong, happy to be your overflow option whenever design blocks a deal."
+          },
+          {
+            "day": "Day 10",
+            "subject": "closing the loop",
+            "body": "Hi {name} - last nudge: I'm taking on 2 agency partners this quarter and one slot is open. If it's not a fit, no problem - and if a client ever needs design in a hurry, my calendar's at {link}. Good luck with the {clientname} launch either way."
+          }
+        ]
+      },
+      "dmSeq": {
+        "name": "Founder LinkedIn DM (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "body": "Hi {name} - congrats on the raise! Saw your launch is targeted for {month}. Before you spend $8k with an agency: one focused page usually converts better than a brand system at this stage. I design startup course catalogue pages fixed-price (Offert, 14 days). Can I send you a free 5-point teardown of your current page? Useful even if we never talk again."
+          },
+          {
+            "day": "Day 4",
+            "body": "Teardown sent as promised - point 2 (the hero promise) is the one I'd fix first. If you want, I can mock just that hero section in 48h so you can see the difference before deciding anything. No obligation."
+          },
+          {
+            "day": "Day 9",
+            "body": "Quick close-out: I hold 2 project slots per month and {month} has one left. If the launch page is still unsolved by then, grab it here: {link}. Either way - go make the launch loud. And my teardown offer stands for any portfolio company of your investors."
+          }
+        ]
+      }
+    },
+    "svenskaflow": {
+      "prospects": [
+        {
+          "name": "Elin — Learn Swedish Daily",
+          "platform": "tiktok",
+          "role": "Content creator",
+          "handle": "@learnswedishdaily",
+          "fit": 94,
+          "audience": "52k TikTok, job & SFI tips",
+          "why": "Her 'Swedish for work' clips match your profession tracks — job-card screenshots and citizenship FAQs are native content.",
+          "start": "Hi Elin — love the IT-in-Sweden series. I run SvenskaFlow (work + citizenship paths, 10 UI languages). Happy to gift lifetime access if you want to test the healthcare track — zero script, honest reaction only."
+        },
+        {
+          "name": "Marcus — Life in Sweden",
+          "platform": "instagram",
+          "role": "Influencer",
+          "handle": "@lifeinsweden",
+          "fit": 91,
+          "audience": "38k IG, newcomer reels",
+          "why": "Relocation carousel posts attract people before they find SFI — affiliate + Reel swap fits his format.",
+          "start": "Marcus — your relocation checklist reel is basically our onboarding. Can I send a partner link + 3 free months for you? 25% affiliate on any signup you drive, no posting obligation."
+        },
+        {
+          "name": "Anna Lindqvist",
+          "platform": "facebook",
+          "role": "Community admin",
+          "handle": "SFI & newcomers Sweden (group)",
+          "fit": 89,
+          "audience": "24k members, daily questions",
+          "why": "Group rules allow resource posts when helpful — weekly AMA or pinned 'tools thread' beats ads.",
+          "start": "Hi Anna — I built SvenskaFlow for work Swedish + citizenship prep (not Duolingo-style games). Would a pinned monthly tip + free codes for your group be useful? Happy to co-write the post with you so it isn't spammy."
+        },
+        {
+          "name": "u/kommerhit",
+          "platform": "reddit",
+          "role": "Community mod",
+          "handle": "r/TillSverige",
+          "fit": 88,
+          "audience": "45k+, housing & language threads",
+          "why": "Mod-approved resource comments rank forever — newcomers search 'learn Swedish for job' weekly.",
+          "start": "Hej — I'm the founder of SvenskaFlow. I saw the megathread on language resources. I can share a free comparison checklist (SFI vs apps vs work tracks) with no link unless mods approve — want me to draft it?"
+        },
+        {
+          "name": "Svenska för alla med Josefine",
+          "platform": "youtube",
+          "role": "Blogger / educator",
+          "handle": "youtube.com/@svenskaföralle",
+          "fit": 86,
+          "audience": "18k subs, citizenship B1 tips",
+          "why": "Long-form pairs with your 18 citizenship topics — one co-hosted video on 'interview Swedish' crosses audiences.",
+          "start": "Josefine — your citizenship vocab series is the exact gap between Duolingo and the real test. Open to a collab lesson using our citizenship module + affiliate for viewers?"
+        },
+        {
+          "name": "Sara Nguyen",
+          "platform": "linkedin",
+          "role": "Influencer",
+          "handle": "Integration & tech careers",
+          "fit": 84,
+          "audience": "22k followers, IT newcomers",
+          "why": "Posts on Tech jobs in Stockholm — aligns with your IT 131-lesson track and Spotify-style job cards.",
+          "start": "Hi Sara — noticed your post on landing first dev job in Sweden. I teach structured work Swedish (IT track). Could I guest-comment a carousel on 'interview phrases that aren't in textbooks' — and offer your network a trial link?"
+        },
+        {
+          "name": "New in Sweden Letter",
+          "platform": "newsletter",
+          "role": "Newsletter",
+          "handle": "Beehiiv, ~6.2k expats",
+          "fit": 80,
+          "audience": "Weekly newcomers digest",
+          "why": "Sponsored tool slot or honest review — readers are pre-SFI and pay for structure.",
+          "start": "Pitch: 'One structured app for work Swedish + citizenship — not gamified vocab.' Offer readers 30% off first 3 months with tracking link."
+        }
+      ],
+      "emailSeq": {
+        "name": "Creator / blogger partnership (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "subject": "collab idea for your {platform} audience",
+            "body": "Hi {name} - your {topic} content reaches exactly the newcomers we built SvenskaFlow for (work Swedish + citizenship paths, profession tracks like IT/healthcare). Not asking for a sponsored post - I want to gift full access and a 25-30% affiliate link if you ever mention it honestly. Interested in a 10-min call or should I send login first?"
+          },
+          {
+            "day": "Day 4",
+            "subject": "Re: collab idea for your {platform} audience",
+            "body": "Quick follow-up with something useful either way: our free 'first 30 days in Sweden' study plan PDF (SFI vs apps vs work tracks) - happy to share for your community with zero branding if you prefer. If you try SvenskaFlow, the citizenship + job-interview modules are what people quote back most."
+          },
+          {
+            "day": "Day 9",
+            "subject": "closing the loop",
+            "body": "Last note from me. If timing is bad, no worries - affiliate offer stays open whenever. If you run a resources roundup, we'd fit under 'structured Swedish for work' not gaming-style apps. Thanks for helping newcomers navigate Sweden either way."
+          }
+        ]
+      },
+      "dmSeq": {
+        "name": "Social DM to creators (3 steps)",
+        "steps": [
+          {
+            "day": "Day 1",
+            "body": "Hi {name} - your {recent post} is basically the problem we solve (Swedish for work, not just tourist phrases). I run SvenskaFlow - can I gift you access to try the {track} track? No posting required; only if it actually helps your audience."
+          },
+          {
+            "day": "Day 4",
+            "body": "Sent access if you want it. If the job-card / citizenship modules are useful on camera, I can give you a custom partner link (25% rev share). If not, totally fine - always happy to answer newcomer Swedish questions."
+          },
+          {
+            "day": "Day 8",
+            "body": "Closing the loop - no more pitches. If you ever want co-content (e.g. 'phrases IT interviews in Sweden'), I'd love to collab. Either way, keep making the newcomer journey less lonely."
           }
         ]
       }
@@ -1407,6 +2482,133 @@
           "note": "Framer's own directory sends briefs where the client already chose the tool - you skip the 'which platform' debate entirely."
         }
       ]
+    },
+    "laxicon": {
+      "integrations": [
+        {
+          "name": "Figma Community",
+          "category": "Design marketplace",
+          "fit": "High",
+          "listing": {
+            "title": "Startup Landing Page UI Kit - 12 conversion-tested sections",
+            "short": "Free Figma kit: hero variants, social-proof strips, pricing blocks and FAQ sections used across 60+ startup pages. Remix and ship."
+          },
+          "guide": [
+            "Package 12 reusable sections with auto-layout + variables",
+            "Publish free (free files get 10x visibility of paid)",
+            "Description ends with: 'Want it designed for you? Lexicon - Offert, 14 days'",
+            "Answer every comment in week 1 (activity boosts ranking)",
+            "Update monthly - the algorithm favors fresh files"
+          ],
+          "note": "The kit is a lead magnet wearing a product costume: designers see your name; L&D leads see the 'designed for you' link."
+        },
+        {
+          "name": "Notion Template Gallery",
+          "category": "Template marketplace",
+          "fit": "Medium",
+          "listing": {
+            "title": "Landing Page Copy Planner - launch-ready copy in one afternoon",
+            "short": "The exact worksheet behind 60+ startup pages: promise canvas, proof inventory, CTA map. Free Notion template."
+          },
+          "guide": [
+            "Build the template (promise canvas, proof checklist, wireframe brief)",
+            "Submit to Notion's gallery under Startups",
+            "Add 'Designed by Lexicon' footer linking to your site",
+            "Offer it free in every outreach email as the value-first attachment",
+            "Collect emails on the template's bonus page (optional paid version)"
+          ],
+          "note": "Templates rank inside Notion search and Google - a slow-drip source of exactly-right leads."
+        },
+        {
+          "name": "Gumroad",
+          "category": "Digital product store",
+          "fit": "Medium",
+          "listing": {
+            "title": "Startup Landing Page Teardown Vault - 20 annotated reviews",
+            "short": "20 real startup course catalogue pages annotated with what to fix and why. $29. The thinking behind a Offert redesign, on display."
+          },
+          "guide": [
+            "Package 20 teardowns as a polished PDF (2h/teardown x sample set)",
+            "Price $29 with 'free for newsletter subscribers' coupon",
+            "Gumroad handles VAT/receipts - zero admin",
+            "Each buyer gets an email sequence: teardown insights -> template -> service pitch",
+            "Add Discover tags: 'course catalogue page', 'conversion', 'startups'"
+          ],
+          "note": "A $29 product filters your best leads: people who pay for teardowns are people who buy redesigns."
+        },
+        {
+          "name": "Framer Marketplace (Experts)",
+          "category": "Platform directory",
+          "fit": "High",
+          "listing": {
+            "title": "Lexicon - Framer Expert: course catalogue pages in 14 days",
+            "short": "Conversion-focused startup course catalogue pages, designed and built in Framer. Fixed Offert, 14-day delivery."
+          },
+          "guide": [
+            "Apply to Framer Experts with 3 built-in-Framer projects",
+            "Profile: positioning line, services, fixed-price band",
+            "Respond to briefs within 24h (response rate affects ranking)",
+            "Marketplace briefs arrive pre-qualified - buyers there have budgets",
+            "Link marketplace profile from your site ('Verified Framer Expert')"
+          ],
+          "note": "Framer's own directory sends briefs where the client already chose the tool - you skip the 'which platform' debate entirely."
+        }
+      ]
+    },
+    "svenskaflow": {
+      "integrations": [
+        {
+          "name": "Slack App Directory",
+          "category": "Communication",
+          "fit": "High",
+          "listing": {
+            "title": "SvenskaFlow for Slack - your learner list, delivered daily",
+            "short": "Get each newcomer's morning brief in Slack: what is due today for every learner, what slipped, what can wait. Approve tasks without leaving Slack."
+          },
+          "guide": [
+            "Build /svenskaflow slash command + daily brief incoming webhook (2 days dev)",
+            "Write listing: title, short desc, 4 screenshots, privacy policy link",
+            "Submit for Slack review (typically 5-10 business days)",
+            "Add 'Add to Slack' button on your homepage - directory traffic converts here",
+            "Announce in r/Slack and your Product Hunt followers"
+          ],
+          "note": "Slack's directory gets ~1M weekly visitors searching by category; integrations also rank in Google for 'svenskaflow slack'."
+        },
+        {
+          "name": "Chrome Web Store",
+          "category": "Browser extension",
+          "fit": "High",
+          "listing": {
+            "title": "SvenskaFlow Quick List - your daily learner list in every new tab",
+            "short": "See today's learner priorities in every new tab. Mark tasks done from the browser; syncs with your SvenskaFlow account instantly."
+          },
+          "guide": [
+            "Wrap the daily-brief view as a new-tab extension (1 day dev)",
+            "Store listing: 5 screenshots, 448x280 tile, clear permission justifications",
+            "Pay one-time $5 developer fee and submit",
+            "Category: Productivity; keywords: Swedish study, daily planner, newcomer",
+            "Link store listing from your site footer for review trust"
+          ],
+          "note": "Extension users open your product daily without visiting the site - the cheapest retention channel that exists."
+        },
+        {
+          "name": "Zapier",
+          "category": "Automation",
+          "fit": "Medium",
+          "listing": {
+            "title": "SvenskaFlow - connect Swedish study to 7,000 apps",
+            "short": "Turn form submissions, emails or CRMs into SvenskaFlow tasks automatically. Push completed work back to your reporting stack."
+          },
+          "guide": [
+            "Expose 3 triggers (task due, task done, learner added) + 2 actions (create task, log hours)",
+            "Submit integration via Zapier's partner form (free tier approval ~2-3 weeks)",
+            "Build 5 Zap templates: 'Email to learner task', 'Calendly booking to task', etc.",
+            "Zapier listing adds a high-authority backlink and an 'Apps' trust signal",
+            "Announce: 'SvenskaFlow now connects to 7,000 apps' post + email"
+          ],
+          "note": "Marketplace listings are the only channel where visitors arrive already needing a tool like yours."
+        }
+      ]
     }
   },
   "growthLoops": {
@@ -1524,6 +2726,84 @@
           "day": "Day 3 - Habit loop",
           "subject": "The aftercare that keeps your page converting",
           "body": "Your page is designed to be iterated, not admired. Monthly ritual (20 min): 1) screenshot your page, 2) check signup rate vs last month, 3) swap ONE element (headline, proof, or CTA) and note the change. Founders who do this gain +0.5-1% conversion per quarter for free. And when a founder friend asks 'who designed this?' - the referral link below gives you both 10%: {referral-link}"
+        }
+      ]
+    },
+    "laxicon": {
+      "loops": [
+        {
+          "name": "'Designed by Lexicon' footer badge",
+          "how": "Every client page gets a tasteful 'Designed by Lexicon' footer link. Startup visitors ARE your ICP - the badge turns every shipped page into a billboard viewed by exactly the right people.",
+          "effort": "Low",
+          "impact": "High"
+        },
+        {
+          "name": "Free 5-point course catalogue page teardown",
+          "how": "A public offer: send your URL, get a 5-point annotated teardown in 48h. It's the outreach hook, the social content, and the product demo all at once - about 1 in 4 teardowns becomes a paid project.",
+          "effort": "Medium",
+          "impact": "High"
+        },
+        {
+          "name": "Referral: 10% back, 10% off",
+          "how": "After delivery, every client gets: 'Refer another founder - you get 10% back, they get 10% off.' L&D leads talk to L&D leads constantly; make the referral one line, not a form.",
+          "effort": "Low",
+          "impact": "Medium"
+        }
+      ],
+      "emails": [
+        {
+          "day": "Day 0 - Welcome",
+          "subject": "Your teardown is ready (and your timeline)",
+          "body": "Welcome aboard! Here's exactly what happens next: Day 1-3 - conversion teardown + 30-min strategy call. Day 4-8 - wireframe + two design directions. Day 9-14 - build, one revision round, live handoff. To start fast, send: your copy doc (or draft), logo/brand files if any, and 3 pages you admire. Everything ships to a shared Notion board you can check anytime. - Alex, Lexicon"
+        },
+        {
+          "day": "Day 1 - Quick win",
+          "subject": "The 5-point teardown (before we even start)",
+          "body": "Here's your current page scored on the five things that move conversion: 1) hero promise, 2) CTA clarity, 3) proof placement, 4) mobile hierarchy, 5) load speed. Your biggest lever is #1 - the headline states a category ('AI tooling platform') instead of an outcome ('ship support tickets 3x faster'). Watch how the redesign fixes each of the five - that's the whole method."
+        },
+        {
+          "day": "Day 3 - Habit loop",
+          "subject": "The aftercare that keeps your page converting",
+          "body": "Your page is designed to be iterated, not admired. Monthly ritual (20 min): 1) screenshot your page, 2) check signup rate vs last month, 3) swap ONE element (headline, proof, or CTA) and note the change. L&D leads who do this gain +0.5-1% conversion per quarter for free. And when a founder friend asks 'who designed this?' - the referral link below gives you both 10%: {referral-link}"
+        }
+      ]
+    },
+    "svenskaflow": {
+      "loops": [
+        {
+          "name": "'Powered by SvenskaFlow' learner-portal badge",
+          "how": "Every shared learner portal carries a small footer badge. Consultants who love the tool show it to their learners - some of whom are newcomers too. Badge click = 14-day trial landing page.",
+          "effort": "Low",
+          "impact": "High"
+        },
+        {
+          "name": "Free Client Scope Calculator",
+          "how": "A one-page calculator: 'How many learner hours can you actually bill this quarter?' Result email requires signup. It ranks for 'billable hours calculator' and feeds the top of funnel forever.",
+          "effort": "Medium",
+          "impact": "High"
+        },
+        {
+          "name": "Refer a newcomer, both get 2 months",
+          "how": "After a user's second week, show a referral card: both parties get 2 free months on upgrade. Consultants refer in tight peer groups - one happy user typically brings 1-3 more.",
+          "effort": "Low",
+          "impact": "Medium"
+        }
+      ],
+      "emails": [
+        {
+          "day": "Day 0 - Welcome",
+          "subject": "Your Monday just got quieter",
+          "body": "Welcome to SvenskaFlow! Here is the 4-minute path to your first win: 1) add your learners, 2) connect email or paste last week's threads, 3) open tomorrow's Morning Brief. Most newcomers see a usable daily list within one coffee break. Reply to this email with your learner count - I read every reply and it shapes the roadmap. - Sam, founder"
+        },
+        {
+          "day": "Day 1 - Quick win",
+          "subject": "Did your Morning Brief pass the Sunday test?",
+          "body": "Your Morning Brief is live. Quick check: does it already list the one thing you kept almost-dropping last week? If yes, click it done - that dopamine hit is the whole point. If the brief feels off, reply with the learner it's wrongest about and I'll tune it personally. Pro tip: the Friday Sweep feature pre-plans Monday automatically at 4:55 PM."
+        },
+        {
+          "day": "Day 3 - Habit lock-in",
+          "subject": "The 2-minute ritual that makes SvenskaFlow stick",
+          "body": "Users who survive week one keep SvenskaFlow for years - and they all do this: every morning, open the Brief and mark ONE task 'in progress' before opening email. That's it. Two minutes beats email chaos deciding your day. Your trial ends in 11 days; everything you've built stays if you upgrade (subscription). Here's 20% off your first 3 months if you decide this week: WELCOME20"
         }
       ]
     }
@@ -2632,6 +3912,748 @@
           }
         ]
       }
+    ],
+    "laxicon": [
+      {
+        "week": 1,
+        "goal": "Sharpen the offer",
+        "days": [
+          {
+            "d": 1,
+            "tasks": [
+              {
+                "t": "Replace headline with audit rewrite #1",
+                "ch": "Website",
+                "m": 20,
+                "mod": "audit"
+              },
+              {
+                "t": "Add price + timeline to the hero ('fixed Offert, 14 days')",
+                "ch": "Website",
+                "m": 15,
+                "mod": "audit"
+              }
+            ]
+          },
+          {
+            "d": 2,
+            "tasks": [
+              {
+                "t": "Publish 2 case studies with before/after conversion numbers",
+                "ch": "Website",
+                "m": 60,
+                "mod": "audit"
+              }
+            ]
+          },
+          {
+            "d": 3,
+            "tasks": [
+              {
+                "t": "Publish FAQ block with JSON-LD schema",
+                "ch": "SEO",
+                "m": 35,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 4,
+            "tasks": [
+              {
+                "t": "Set up Dribbble + Behance with pack positioning",
+                "ch": "Portfolio",
+                "m": 45,
+                "mod": "pack"
+              }
+            ]
+          },
+          {
+            "d": 5,
+            "tasks": [
+              {
+                "t": "Outline 'Lexicon vs DesignJoy' page",
+                "ch": "SEO",
+                "m": 40,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 6,
+            "tasks": [
+              {
+                "t": "Build prospect list: 10 dev agencies + 5 L&D leads who just raised",
+                "ch": "Outreach",
+                "m": 45,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 7,
+            "tasks": [
+              {
+                "t": "Log week 1 numbers in the Scoreboard",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "goal": "List and prove",
+        "days": [
+          {
+            "d": 8,
+            "tasks": [
+              {
+                "t": "Publish free UI kit to Figma Community",
+                "ch": "Marketplace",
+                "m": 60,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 9,
+            "tasks": [
+              {
+                "t": "Answer 2 r/startups design posts with drafted replies",
+                "ch": "Communities",
+                "m": 25,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 10,
+            "tasks": [
+              {
+                "t": "Send partnership email step 1 to 5 dev agencies",
+                "ch": "Email",
+                "m": 35,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 11,
+            "tasks": [
+              {
+                "t": "Draft 'Best DesignJoy alternatives' page",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 12,
+            "tasks": [
+              {
+                "t": "Send LinkedIn DM step 1 to 5 L&D leads",
+                "ch": "LinkedIn",
+                "m": 25,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 13,
+            "tasks": [
+              {
+                "t": "Publish Notion 'Landing Page Copy Planner' template",
+                "ch": "Marketplace",
+                "m": 40,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 14,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "goal": "Outreach sprint",
+        "days": [
+          {
+            "d": 15,
+            "tasks": [
+              {
+                "t": "Send email step 2 to agency non-repliers",
+                "ch": "Email",
+                "m": 20,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 16,
+            "tasks": [
+              {
+                "t": "Publish 'Lexicon vs DesignJoy' comparison page",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 17,
+            "tasks": [
+              {
+                "t": "Answer 2 new high-intent posts (Reddit/X)",
+                "ch": "Communities",
+                "m": 25,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 18,
+            "tasks": [
+              {
+                "t": "Pitch 'Indie L&D leads Weekly' teardown episode",
+                "ch": "Partnership",
+                "m": 25,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 19,
+            "tasks": [
+              {
+                "t": "Offer free teardowns to 3 warm prospects",
+                "ch": "Outreach",
+                "m": 30,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 20,
+            "tasks": [
+              {
+                "t": "Add 'Designed by Lexicon' badge clause to contracts",
+                "ch": "Product",
+                "m": 15,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 21,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "goal": "Close and compound",
+        "days": [
+          {
+            "d": 22,
+            "tasks": [
+              {
+                "t": "Publish best teardown as a post/thread (proof content)",
+                "ch": "Content",
+                "m": 45,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 23,
+            "tasks": [
+              {
+                "t": "Send email step 3 (breakup) to silent prospects",
+                "ch": "Email",
+                "m": 20,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 24,
+            "tasks": [
+              {
+                "t": "List Teardown Vault on Gumroad at $29",
+                "ch": "Marketplace",
+                "m": 40,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 25,
+            "tasks": [
+              {
+                "t": "Ask 2 past clients for referrals with 10% reward",
+                "ch": "Referral",
+                "m": 20,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 26,
+            "tasks": [
+              {
+                "t": "Load 3 welcome emails into your email tool",
+                "ch": "Product",
+                "m": 30,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 27,
+            "tasks": [
+              {
+                "t": "Publish 'Affordable course catalogue page design for startups' page",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 28,
+            "tasks": [
+              {
+                "t": "Apply to Framer Experts marketplace",
+                "ch": "Marketplace",
+                "m": 30,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 29,
+            "tasks": [
+              {
+                "t": "Double down: 2 extra hours on your best channel",
+                "ch": "Focus",
+                "m": 120,
+                "mod": "scoreboard"
+              }
+            ]
+          },
+          {
+            "d": 30,
+            "tasks": [
+              {
+                "t": "30-day retro: pick next month's 2 channels",
+                "ch": "Review",
+                "m": 30,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "svenskaflow": [
+      {
+        "week": 1,
+        "goal": "Fix the foundation: a clear site plus launch assets",
+        "days": [
+          {
+            "d": 1,
+            "tasks": [
+              {
+                "t": "Replace site headline with rewrite #1 from the Website Audit",
+                "ch": "Website",
+                "m": 25,
+                "mod": "audit"
+              },
+              {
+                "t": "Add one-line positioning under the signup button",
+                "ch": "Website",
+                "m": 10,
+                "mod": "audit"
+              }
+            ]
+          },
+          {
+            "d": 2,
+            "tasks": [
+              {
+                "t": "Write Product Hunt tagline + description from the Launch Pack",
+                "ch": "Directories",
+                "m": 30,
+                "mod": "pack"
+              },
+              {
+                "t": "Prepare 5 PH gallery images (logo, daily list, timeline, portal, pricing)",
+                "ch": "Directories",
+                "m": 20,
+                "mod": "pack"
+              }
+            ]
+          },
+          {
+            "d": 3,
+            "tasks": [
+              {
+                "t": "Submit AlternativeTo listing as Duolingo/Asana alternative",
+                "ch": "Directories",
+                "m": 25,
+                "mod": "pack"
+              },
+              {
+                "t": "Submit SaaSHub listing",
+                "ch": "Directories",
+                "m": 15,
+                "mod": "pack"
+              }
+            ]
+          },
+          {
+            "d": 4,
+            "tasks": [
+              {
+                "t": "Create free Capterra vendor profile",
+                "ch": "Directories",
+                "m": 25,
+                "mod": "pack"
+              },
+              {
+                "t": "Ask 3 friendly users for Capterra reviews",
+                "ch": "Reviews",
+                "m": 15,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 5,
+            "tasks": [
+              {
+                "t": "Publish FAQ block on site with JSON-LD schema",
+                "ch": "SEO",
+                "m": 40,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 6,
+            "tasks": [
+              {
+                "t": "Outline 'SvenskaFlow vs Duolingo' page from the SEO module",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 7,
+            "tasks": [
+              {
+                "t": "Log this week's numbers in the Scoreboard",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 2,
+        "goal": "Show up where newcomers already complain",
+        "days": [
+          {
+            "d": 8,
+            "tasks": [
+              {
+                "t": "Reply to 2 high-intent Reddit posts with drafted replies",
+                "ch": "Communities",
+                "m": 30,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 9,
+            "tasks": [
+              {
+                "t": "Answer the Indie Hackers thread (process-first, tool second)",
+                "ch": "Communities",
+                "m": 20,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 10,
+            "tasks": [
+              {
+                "t": "Leave useful comments on 3 LinkedIn posts by newcomers",
+                "ch": "LinkedIn",
+                "m": 25,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 11,
+            "tasks": [
+              {
+                "t": "Send 5 connection requests to newcomer professionals with a note",
+                "ch": "LinkedIn",
+                "m": 15,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 12,
+            "tasks": [
+              {
+                "t": "Outline 'Best Duolingo alternatives' listicle",
+                "ch": "SEO",
+                "m": 45,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 13,
+            "tasks": [
+              {
+                "t": "Draft 'SvenskaFlow vs Asana' intro + verdict table",
+                "ch": "SEO",
+                "m": 40,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 14,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 3,
+        "goal": "Direct outreach begins",
+        "days": [
+          {
+            "d": 15,
+            "tasks": [
+              {
+                "t": "Send email step 1 to 5 prospects from the Outreach list",
+                "ch": "Email",
+                "m": 35,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 16,
+            "tasks": [
+              {
+                "t": "Send LinkedIn DM step 1 to 5 prospects",
+                "ch": "LinkedIn",
+                "m": 25,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 17,
+            "tasks": [
+              {
+                "t": "Publish 'SvenskaFlow vs Duolingo' comparison page",
+                "ch": "SEO",
+                "m": 50,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 18,
+            "tasks": [
+              {
+                "t": "Follow up email step 2 with non-repliers",
+                "ch": "Email",
+                "m": 20,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 19,
+            "tasks": [
+              {
+                "t": "Answer 2 new high-intent community posts",
+                "ch": "Communities",
+                "m": 30,
+                "mod": "buyers"
+              }
+            ]
+          },
+          {
+            "d": 20,
+            "tasks": [
+              {
+                "t": "Start Zapier integration submission",
+                "ch": "Marketplace",
+                "m": 40,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 21,
+            "tasks": [
+              {
+                "t": "Weekly review + log numbers",
+                "ch": "Review",
+                "m": 15,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "week": 4,
+        "goal": "Partnerships, loops and momentum",
+        "days": [
+          {
+            "d": 22,
+            "tasks": [
+              {
+                "t": "Submit Slack App Directory listing",
+                "ch": "Marketplace",
+                "m": 45,
+                "mod": "marketplaces"
+              }
+            ]
+          },
+          {
+            "d": 23,
+            "tasks": [
+              {
+                "t": "Ship 'Powered by SvenskaFlow' badge on shared portals",
+                "ch": "Product",
+                "m": 30,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 24,
+            "tasks": [
+              {
+                "t": "Load 3 welcome emails into your email tool",
+                "ch": "Product",
+                "m": 35,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 25,
+            "tasks": [
+              {
+                "t": "Send email step 3 (breakup) to silent prospects",
+                "ch": "Email",
+                "m": 20,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 26,
+            "tasks": [
+              {
+                "t": "Pitch 'The Solo Consultant Letter' newsletter",
+                "ch": "Partnership",
+                "m": 30,
+                "mod": "outreach"
+              }
+            ]
+          },
+          {
+            "d": 27,
+            "tasks": [
+              {
+                "t": "Publish 'Best Duolingo alternatives' page",
+                "ch": "SEO",
+                "m": 50,
+                "mod": "seo"
+              }
+            ]
+          },
+          {
+            "d": 28,
+            "tasks": [
+              {
+                "t": "Turn on referral offer after user week 2",
+                "ch": "Product",
+                "m": 30,
+                "mod": "loops"
+              }
+            ]
+          },
+          {
+            "d": 29,
+            "tasks": [
+              {
+                "t": "Double down: spend 2 extra hours on your best channel",
+                "ch": "Focus",
+                "m": 120,
+                "mod": "scoreboard"
+              }
+            ]
+          },
+          {
+            "d": 30,
+            "tasks": [
+              {
+                "t": "30-day retro: pick next month's 2 channels in the Scoreboard",
+                "ch": "Review",
+                "m": 30,
+                "mod": "scoreboard"
+              }
+            ]
+          }
+        ]
+      }
     ]
   },
   "results": {
@@ -2760,6 +4782,90 @@
         "hours": 9,
         "top": "LinkedIn"
       }
+    ],
+    "laxicon": [
+      {
+        "week": "Week 1",
+        "visitors": 85,
+        "signups": 6,
+        "customers": 0,
+        "hours": 8,
+        "top": "SEO"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 140,
+        "signups": 9,
+        "customers": 1,
+        "hours": 8,
+        "top": "LinkedIn"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 190,
+        "signups": 14,
+        "customers": 1,
+        "hours": 9,
+        "top": "LinkedIn"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 260,
+        "signups": 18,
+        "customers": 2,
+        "hours": 8,
+        "top": "Partnerships"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 320,
+        "signups": 24,
+        "customers": 3,
+        "hours": 9,
+        "top": "SEO"
+      }
+    ],
+    "svenskaflow": [
+      {
+        "week": "Week 1",
+        "visitors": 210,
+        "signups": 9,
+        "customers": 0,
+        "hours": 7,
+        "top": "SEO"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 340,
+        "signups": 15,
+        "customers": 1,
+        "hours": 6,
+        "top": "Social"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 410,
+        "signups": 22,
+        "customers": 2,
+        "hours": 7,
+        "top": "SEO"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 620,
+        "signups": 31,
+        "customers": 3,
+        "hours": 6,
+        "top": "Communities"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 780,
+        "signups": 44,
+        "customers": 5,
+        "hours": 8,
+        "top": "SEO"
+      }
     ]
   },
   "results2": {
@@ -2887,6 +4993,90 @@
         "customers": 0,
         "hours": 9,
         "top": "Instagram"
+      }
+    ],
+    "laxicon": [
+      {
+        "week": "Week 1",
+        "visitors": 85,
+        "signups": 6,
+        "customers": 0,
+        "hours": 8,
+        "top": "Social"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 95,
+        "signups": 6,
+        "customers": 0,
+        "hours": 10,
+        "top": "Email"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 90,
+        "signups": 5,
+        "customers": 1,
+        "hours": 9,
+        "top": "Product"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 100,
+        "signups": 7,
+        "customers": 0,
+        "hours": 10,
+        "top": "Other"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 92,
+        "signups": 6,
+        "customers": 0,
+        "hours": 9,
+        "top": "Email"
+      }
+    ],
+    "svenskaflow": [
+      {
+        "week": "Week 1",
+        "visitors": 210,
+        "signups": 9,
+        "customers": 0,
+        "hours": 7,
+        "top": "Email"
+      },
+      {
+        "week": "Week 2",
+        "visitors": 250,
+        "signups": 11,
+        "customers": 0,
+        "hours": 8,
+        "top": "Product"
+      },
+      {
+        "week": "Week 3",
+        "visitors": 240,
+        "signups": 10,
+        "customers": 1,
+        "hours": 9,
+        "top": "Social"
+      },
+      {
+        "week": "Week 4",
+        "visitors": 260,
+        "signups": 12,
+        "customers": 1,
+        "hours": 8,
+        "top": "Other"
+      },
+      {
+        "week": "Week 5",
+        "visitors": 230,
+        "signups": 9,
+        "customers": 0,
+        "hours": 9,
+        "top": "Paid search"
       }
     ]
   },

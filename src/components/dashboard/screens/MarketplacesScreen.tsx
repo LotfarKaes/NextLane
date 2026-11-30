@@ -5,11 +5,12 @@ import { NoteBanner } from "@/components/dashboard/ui/NoteBanner";
 import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { modMarketplaces } from "@/data/dashboardMod";
+import { getActiveExampleId } from "@/lib/dashboardExample";
 import { badgeClassFor } from "@/lib/dashboardBadges";
 
 export function MarketplacesScreen() {
   const { state } = useDashboard();
-  const m = modMarketplaces(state.ex);
+  const m = modMarketplaces(getActiveExampleId(state));
 
   return (
     <>

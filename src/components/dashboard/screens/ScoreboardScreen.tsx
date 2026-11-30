@@ -8,6 +8,7 @@ import { getDemoData } from "@/data/loadDemoData";
 import { BarChart, LineChart } from "@/lib/dashboardCharts";
 import { fillTemplate } from "@/lib/dashboardBadges";
 import type { ResultWeekRow } from "@/types/demo";
+import { getActiveExampleId } from "@/lib/dashboardExample";
 import { SCOREBOARD_CHANNELS } from "@/types/dashboard-modules";
 
 function Kpi({
@@ -41,6 +42,7 @@ function CoachLine({ tag, text, cls }: { tag: string; text: string; cls: string 
 
 export function ScoreboardScreen() {
   const { state, setStatePersisted, toast, currentExample, hydrated } = useDashboard();
+  const exId = getActiveExampleId(state);
   const data = getDemoData();
   const [form, setForm] = useState({
     week: "",
@@ -53,16 +55,16 @@ export function ScoreboardScreen() {
 
   useEffect(() => {
     if (!hydrated) return;
-    if (state.results[state.ex]?.length) return;
-    const mode = state.mode[state.ex] === "b" ? "results2" : "results";
-    const seed = JSON.parse(JSON.stringify(data[mode][state.ex])) as ResultWeekRow[];
+    if (state.results[exId]?.length) return;
+    const mode = state.mode[exId] === "b" ? "results2" : "results";
+    const seed = JSON.parse(JSON.stringify(data[mode][exId])) as ResultWeekRow[];
     setStatePersisted((prev) => ({
       ...prev,
-      results: { ...prev.results, [prev.ex]: seed },
+      results: { ...prev.results, [exId]: seed },
     }));
-  }, [hydrated, state.ex, state.results, state.mode, data, setStatePersisted]);
+  }, [hydrated, exId, state.results, state.mode, data, setStatePersisted]);
 
-  const rows = state.results[state.ex] ?? [];
+  const rows = useMemo(() => state.results[exId] ?? [], [state.results, exId]);
 
   const stats = useMemo(() => {
     const totals = rows.reduce(
@@ -113,16 +115,16 @@ export function ScoreboardScreen() {
 
   function toggleScenario() {
     setStatePersisted((prev) => {
-      const nextMode = prev.mode[prev.ex] === "b" ? "a" : "b";
+      const nextMode = prev.mode[exId] === "b" ? "a" : "b";
       const key = nextMode === "b" ? "results2" : "results";
-      const seed = JSON.parse(JSON.stringify(data[key][prev.ex])) as ResultWeekRow[];
+      const seed = JSON.parse(JSON.stringify(data[key][exId])) as ResultWeekRow[];
       queueMicrotask(() =>
         toast(`New scenario loaded: ${nextMode === "b" ? "spread too thin" : "focused channels"}`),
       );
       return {
         ...prev,
-        mode: { ...prev.mode, [prev.ex]: nextMode },
-        results: { ...prev.results, [prev.ex]: seed },
+        mode: { ...prev.mode, [exId]: nextMode },
+        results: { ...prev.results, [exId]: seed },
       };
     });
   }
@@ -139,7 +141,7 @@ export function ScoreboardScreen() {
     };
     setStatePersisted((prev) => ({
       ...prev,
-      results: { ...prev.results, [prev.ex]: [...(prev.results[prev.ex] ?? []), row] },
+      results: { ...prev.results, [exId]: [...(prev.results[exId] ?? []), row] },
     }));
     toast("Week logged — coach updated");
     setForm({ week: "", vis: "", sig: "", cus: "", hrs: "", top: form.top });
@@ -147,9 +149,9 @@ export function ScoreboardScreen() {
 
   function deleteRow(index: number) {
     setStatePersisted((prev) => {
-      const next = [...(prev.results[prev.ex] ?? [])];
+      const next = [...(prev.results[exId] ?? [])];
       next.splice(index, 1);
-      return { ...prev, results: { ...prev.results, [prev.ex]: next } };
+      return { ...prev, results: { ...prev.results, [exId]: next } };
     });
   }
 

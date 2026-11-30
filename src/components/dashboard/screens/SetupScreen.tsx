@@ -9,6 +9,7 @@ import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { getDemoData } from "@/data/loadDemoData";
 import type { SetupFormState } from "@/types/dashboard";
+import { resolveExampleIdFromSetup } from "@/lib/dashboardExample";
 import type { ExampleId } from "@/types/demo";
 
 const BUSINESS_TYPES = ["SaaS", "E-commerce", "Service", "Course", "App"] as const;
@@ -71,8 +72,13 @@ export function SetupScreen() {
     setErrors(nextErrors);
     if (Object.values(nextErrors).some(Boolean)) return;
 
+    const exampleId = resolveExampleIdFromSetup(state, {
+      productName: name,
+      site: form.site,
+    });
+
     const setup: SetupFormState = {
-      exampleId: state.ex,
+      exampleId,
       productName: name,
       description: desc,
       customer,
@@ -83,7 +89,7 @@ export function SetupScreen() {
       site: form.site.trim(),
     };
 
-    setStatePersisted((prev) => ({ ...prev, setup }));
+    setStatePersisted((prev) => ({ ...prev, setup, ex: exampleId }));
     setAnalyzing(true);
   }
 
@@ -112,6 +118,11 @@ export function SetupScreen() {
               onClick={() => pickExample(x.id)}
             >
               {x.productName}{" "}
+              {x.id === "laxicon" || x.id === "svenskaflow" ? (
+                <span className="badge badge-green" title={x.site}>
+                  {x.site}
+                </span>
+              ) : null}
               <span className="badge badge-muted">{x.businessType}</span>
             </button>
           ))}

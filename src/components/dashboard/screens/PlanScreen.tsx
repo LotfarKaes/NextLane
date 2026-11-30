@@ -5,14 +5,17 @@ import { useMemo } from "react";
 import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { modPlan } from "@/data/dashboardMod";
+import { getActiveExampleId } from "@/lib/dashboardExample";
 import type { DashboardRoute } from "@/types/dashboard";
 
 export function PlanScreen() {
   const { state, setStatePersisted, toast } = useDashboard();
-  const weeks = modPlan(state.ex);
-  const tasks = state.tasks[state.ex] ?? {};
+  const exId = getActiveExampleId(state);
+  const weeks = modPlan(exId);
+  const taskMap = useMemo(() => state.tasks[exId] ?? {}, [state.tasks, exId]);
 
   const { totalTasks, doneTasks, daysDone } = useMemo(() => {
+    const tasks = taskMap;
     const total = weeks.reduce((n, w) => n + w.days.reduce((m, d) => m + d.tasks.length, 0), 0);
     const done = Object.keys(tasks).filter((k) => tasks[k]).length;
     const days = weeks.reduce(
@@ -20,7 +23,7 @@ export function PlanScreen() {
       0,
     );
     return { totalTasks: total, doneTasks: done, daysDone: days };
-  }, [weeks, tasks]);
+  }, [weeks, taskMap]);
 
   function toggleTask(key: string, dayNum: number, taskCount: number) {
     setStatePersisted((prev) => {
@@ -64,7 +67,7 @@ export function PlanScreen() {
       </div>
 
       {weeks.map((w, wi) => {
-        const daysDoneWeek = w.days.filter((d) => d.tasks.every((t, i) => tasks[`${d.d}-${i}`])).length;
+        const daysDoneWeek = w.days.filter((d) => d.tasks.every((t, i) => taskMap[`${d.d}-${i}`])).length;
         return (
           <details key={w.week} className="week-block" open={wi === 0}>
             <summary>
@@ -75,7 +78,7 @@ export function PlanScreen() {
             </summary>
             <div className="week-days">
               {w.days.map((d) => {
-                const allDone = d.tasks.every((t, i) => tasks[`${d.d}-${i}`]);
+                const allDone = d.tasks.every((t, i) => taskMap[`${d.d}-${i}`]);
                 return (
                   <div key={d.d} className={`day-row${allDone ? " complete" : ""}`}>
                     <div className="day-label">
@@ -84,7 +87,7 @@ export function PlanScreen() {
                     </div>
                     {d.tasks.map((t, i) => {
                       const key = `${d.d}-${i}`;
-                      const checked = !!tasks[key];
+                      const checked = !!taskMap[key];
                       return (
                         <div key={key} className="task-row">
                           <label className="check-row" style={{ padding: 0 }}>

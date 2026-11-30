@@ -299,6 +299,213 @@
 .channel-meta { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0; }
 .channel-why { font-size: .88rem; color: var(--text-2); }
 
+.chip-xs {
+  font-size: .68rem;
+  padding: 3px 8px;
+}
+
+/* ---------- Channel opportunity ranking (Feature 02) ---------- */
+.channel-opp-ranking {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 20px 22px;
+  margin-bottom: 6px;
+}
+.channel-opp-ranking-title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  margin: 0 0 4px;
+  color: var(--text);
+}
+.channel-opp-ranking-sub {
+  font-size: .82rem;
+  color: var(--muted);
+  margin: 0 0 18px;
+}
+.channel-opp-ranking-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.channel-opp-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+.channel-opp-num {
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  background: var(--accent-soft);
+  color: var(--accent-text);
+  font-weight: 800;
+  font-size: .85rem;
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+.channel-opp-body { flex: 1; min-width: 0; }
+.channel-opp-headline {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+  margin-bottom: 6px;
+}
+.channel-opp-headline b {
+  font-size: .92rem;
+  color: var(--text);
+  line-height: 1.3;
+}
+.channel-opp-score {
+  flex-shrink: 0;
+  text-align: right;
+  font-size: .72rem;
+  color: var(--muted);
+  line-height: 1.1;
+}
+.channel-opp-score b {
+  font-size: 1rem;
+  color: var(--green);
+  font-weight: 800;
+}
+.channel-opp-bar {
+  height: 5px;
+  border-radius: 999px;
+  background: var(--border);
+  overflow: hidden;
+  margin-bottom: 8px;
+}
+.channel-opp-bar-fill {
+  height: 100%;
+  border-radius: 999px;
+  background: var(--accent);
+  transition: width 0.35s ease;
+}
+.channel-opp-summary {
+  font-size: .82rem;
+  color: var(--text-2);
+  margin: 0 0 8px;
+  line-height: 1.45;
+}
+.channel-opp-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+/* ---------- Outreach partners (Feature 06) ---------- */
+.outreach-intro {
+  font-size: .86rem;
+  color: var(--text-2);
+  margin: -6px 0 16px;
+  max-width: 52rem;
+}
+.outreach-partner-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 14px;
+}
+.outreach-partner-card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 16px 18px 18px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.outreach-partner-card:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+.outreach-partner-head {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 12px;
+}
+.outreach-partner-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.outreach-partner-icon-wrap {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  display: grid;
+  place-items: center;
+  background: var(--card-2);
+  border: 1px solid var(--border);
+  flex-shrink: 0;
+}
+.outreach-partner-card--instagram .outreach-partner-icon-wrap { color: #e4405f; }
+.outreach-partner-card--tiktok .outreach-partner-icon-wrap { color: var(--text); }
+.outreach-partner-card--facebook .outreach-partner-icon-wrap { color: #1877f2; }
+.outreach-partner-card--linkedin .outreach-partner-icon-wrap { color: #0a66c2; }
+.outreach-partner-card--reddit .outreach-partner-icon-wrap { color: #ff4500; }
+.outreach-partner-card--youtube .outreach-partner-icon-wrap { color: #ff0000; }
+.outreach-partner-card--newsletter .outreach-partner-icon-wrap,
+.outreach-partner-card--podcast .outreach-partner-icon-wrap,
+.outreach-partner-card--blog .outreach-partner-icon-wrap { color: var(--accent-text); }
+.outreach-partner-platform {
+  display: block;
+  font-size: .72rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .05em;
+  color: var(--muted);
+}
+.outreach-partner-rank {
+  font-size: .78rem;
+  color: var(--text-2);
+}
+.outreach-partner-fit {
+  text-align: right;
+  font-size: .68rem;
+  color: var(--muted);
+  flex-shrink: 0;
+}
+.outreach-partner-fit b {
+  font-size: 1.05rem;
+  color: var(--green);
+  font-weight: 800;
+}
+.outreach-partner-name {
+  font-size: 1rem;
+  margin: 0;
+  line-height: 1.3;
+}
+.outreach-partner-handle {
+  font-size: .82rem;
+  color: var(--accent-text);
+  font-weight: 600;
+}
+.outreach-partner-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.outreach-partner-why {
+  font-size: .86rem;
+  color: var(--text-2);
+  margin: 0;
+  line-height: 1.45;
+  flex: 1;
+}
+.outreach-partner-opener {
+  font-size: .82rem;
+  margin-top: 4px;
+}
+
 /* ---------- Checklists (directories) ---------- */
 .dir-card .dir-head { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 8px; }
 .dir-card .dir-head h3 { flex: 1; }

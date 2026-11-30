@@ -1,10 +1,14 @@
 "use client";
 
+import { useMemo } from "react";
 import { CopyButton } from "@/components/dashboard/ui/CopyButton";
 import { NoteBanner } from "@/components/dashboard/ui/NoteBanner";
+import { OutreachPartnerCard } from "@/components/dashboard/ui/OutreachPartnerCard";
 import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { modOutreach } from "@/data/dashboardMod";
+import { getActiveExampleId } from "@/lib/dashboardExample";
+import { outreachFitScore } from "@/lib/outreachProspect";
 import type { OutreachSequence } from "@/types/dashboard-modules";
 
 function SequenceBlock({ seq, defaultOpen }: { seq: OutreachSequence; defaultOpen?: boolean }) {
@@ -34,41 +38,41 @@ function SequenceBlock({ seq, defaultOpen }: { seq: OutreachSequence; defaultOpe
 
 export function OutreachScreen() {
   const { state } = useDashboard();
-  const o = modOutreach(state.ex);
+  const o = modOutreach(getActiveExampleId(state));
+
+  const partners = useMemo(
+    () => [...o.prospects].sort((a, b) => outreachFitScore(b) - outreachFitScore(a)),
+    [o.prospects],
+  );
 
   return (
     <>
       <ScreenHead
         kicker="Feature 06"
         title="Outreach & creator partnership engine"
-        lede="Warm audiences you can borrow: newsletters, micro-influencers and direct prospects — with short 3-step sequences that get replies, not reports of spam."
+        lede="Influencers, bloggers, and community hosts ranked by audience fit — with openers and 3-step DM or email sequences so you partner instead of spam."
       />
       <NoteBanner kind="info">
-        Rule of thumb: 3 short steps beat 1 long email. Every step gives value first — the ask comes last.
+        Rule of thumb: lead with value (free access, content swap, affiliate). Logos show where to reach them — Instagram,
+        TikTok, Reddit, LinkedIn, newsletters, and more.
       </NoteBanner>
 
-      <div className="subhead">Who to contact first</div>
-      <div className="grid-2">
-        {o.prospects.map((p) => (
-          <div key={p.name} className="card card-hover">
-            <div style={{ display: "flex", justifyContent: "space-between", gap: 10, alignItems: "flex-start", marginBottom: 8 }}>
-              <h3 style={{ fontSize: "0.98rem" }}>{p.name}</h3>
-              <span className="badge badge-accent">{p.type}</span>
-            </div>
-            <div style={{ marginBottom: 10 }}>
-              <span className="chip">{p.audience}</span>
-            </div>
-            <p style={{ fontSize: "0.86rem", marginBottom: 10 }}>{p.why}</p>
-            <div className="copy-block" style={{ fontSize: "0.82rem" }}>
-              {p.start}
-              <CopyButton text={p.start} label="Copy opener" />
-            </div>
-          </div>
+      <div className="subhead">Best creators &amp; partners for your niche</div>
+      <p className="outreach-intro">
+        Mixed list: micro-influencers, bloggers, group admins, and podcasts — sorted by how well their audience matches
+        your buyers.
+      </p>
+
+      <div className="outreach-partner-grid">
+        {partners.map((p, i) => (
+          <OutreachPartnerCard key={p.name + (p.handle ?? "")} prospect={p} rank={i + 1} />
         ))}
       </div>
 
-      <div className="subhead">Your sequences</div>
-      <SequenceBlock seq={o.emailSeq} />
+      <div className="subhead" style={{ marginTop: 24 }}>
+        Your outreach sequences
+      </div>
+      <SequenceBlock seq={o.emailSeq} defaultOpen />
       <SequenceBlock seq={o.dmSeq} />
     </>
   );

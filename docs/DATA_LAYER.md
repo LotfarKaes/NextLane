@@ -15,6 +15,10 @@ const fokus = getExampleById("fokus");
 
 Types: `src/types/demo.ts` (`DemoData`, `ExampleId`, …).
 
+**Example `laxicon` (Lexicon):** public content from [lexicongruppen.se](https://lexicongruppen.se/). Re-run `node scripts/seed-laxicon-demo.mjs` if needed.
+
+**Example `svenskaflow` (SvenskaFlow):** public content from [svenskaflow.se](https://svenskaflow.se/) (language, jobs, citizenship). Re-run `node scripts/seed-svenskaflow-demo.mjs` if needed.
+
 ## Legacy vs Next.js
 
 | Legacy | Next.js |

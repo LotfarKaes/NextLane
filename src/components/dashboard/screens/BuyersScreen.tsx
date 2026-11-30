@@ -1,22 +1,24 @@
 "use client";
 
 import { useState } from "react";
-import { CopyBlock, CopyButton } from "@/components/dashboard/ui/CopyButton";
+import { CopyBlock } from "@/components/dashboard/ui/CopyButton";
 import { NoteBanner } from "@/components/dashboard/ui/NoteBanner";
 import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { modBuyers } from "@/data/dashboardMod";
+import { getActiveExampleId } from "@/lib/dashboardExample";
 import { BUYER_STATUSES, type BuyerStatus } from "@/types/dashboard-modules";
 
 export function BuyersScreen() {
   const { state, setStatePersisted, toast } = useDashboard();
-  const data = modBuyers(state.ex);
-  const statuses = state.buyer[state.ex] ?? {};
+  const exId = getActiveExampleId(state);
+  const data = modBuyers(exId);
+  const statuses = state.buyer[exId] ?? {};
   const [editing, setEditing] = useState<string | null>(null);
   const [draft, setDraft] = useState("");
 
   function replyFor(postId: string, fallback: string) {
-    return state.edits[state.ex]?.[postId] ?? fallback;
+    return state.edits[exId]?.[postId] ?? fallback;
   }
 
   function setStatus(postId: string, value: BuyerStatus) {
@@ -24,7 +26,7 @@ export function BuyersScreen() {
       ...prev,
       buyer: {
         ...prev.buyer,
-        [prev.ex]: { ...(prev.buyer[prev.ex] ?? {}), [postId]: value },
+        [exId]: { ...(prev.buyer[exId] ?? {}), [postId]: value },
       },
     }));
     toast(`Marked as "${value}"`);
@@ -41,7 +43,7 @@ export function BuyersScreen() {
       ...prev,
       edits: {
         ...prev.edits,
-        [prev.ex]: { ...(prev.edits[prev.ex] ?? {}), [postId]: value },
+        [exId]: { ...(prev.edits[exId] ?? {}), [postId]: value },
       },
     }));
     setEditing(null);

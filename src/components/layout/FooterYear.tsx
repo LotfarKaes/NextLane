@@ -1,14 +1,14 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useSyncExternalStore } from "react";
 
-/** Year renders after mount so static prerender stays valid. */
+/** Avoid server/client year mismatch during static prerender. */
 export function FooterYear() {
-  const [year, setYear] = useState<string>("");
+  const year = useSyncExternalStore(
+    () => () => {},
+    () => String(new Date().getFullYear()),
+    () => "\u00A0",
+  );
 
-  useEffect(() => {
-    setYear(String(new Date().getFullYear()));
-  }, []);
-
-  return <>{year || "\u00A0"}</>;
+  return <>{year}</>;
 }

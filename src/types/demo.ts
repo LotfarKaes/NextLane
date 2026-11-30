@@ -1,5 +1,5 @@
 /** Demo dataset keys for the three sample products (matches legacy data.json). */
-export type ExampleId = "fokus" | "glow" | "pixel";
+export type ExampleId = "fokus" | "glow" | "pixel" | "laxicon" | "svenskaflow";
 
 export type ExampleDataMap<T> = Record<ExampleId, T>;
 
@@ -55,7 +55,16 @@ export interface RejectedChannel {
   reason: string;
 }
 
+export interface ChannelOpportunityRank {
+  name: string;
+  fit: number;
+  summary: string;
+  effortLabel: string;
+  costLabel: string;
+}
+
 export interface ChannelsData {
+  ranking?: ChannelOpportunityRank[];
   top: ChannelMatch[];
   rejected: RejectedChannel[];
 }

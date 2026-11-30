@@ -1,6 +1,6 @@
 # NextLane — beginner’s guide (what, why, how)
 
-This document explains the **NextLane** project in plain language: what we are building, what is **already done (Steps 1–9)**, and what will happen in **Step 10**.
+This document explains the **NextLane** project in plain language: what we are building, and what is **already done (all 10 steps)**.
 
 Each finished step has its **own section** below (what / why / how). New steps are **added**; older steps are not removed from this guide.
 
@@ -22,12 +22,13 @@ You do **not** need to be an expert. Read one section at a time. After each step
 10. [Step 7 — what we did, why, and how](#step-7--what-we-did-why-and-how)
 11. [Step 8 — what we did, why, and how](#step-8--what-we-did-why-and-how)
 12. [Step 9 — what we did, why, and how](#step-9--what-we-did-why-and-how)
-13. [Project folders (where everything lives)](#project-folders-where-everything-lives)
-14. [Commands you will use often](#commands-you-will-use-often)
-15. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
-16. [Step 10 — preview (what and how)](#step-10--preview-what-and-how)
-17. [Small glossary](#small-glossary)
-18. [Where to get help](#where-to-get-help)
+13. [Step 10 — what we did, why, and how](#step-10--what-we-did-why-and-how)
+14. [Project folders (where everything lives)](#project-folders-where-everything-lives)
+15. [Commands you will use often](#commands-you-will-use-often)
+16. [How to work step by step (Git habit)](#how-to-work-step-by-step-git-habit)
+17. [Quick reference — all steps in one table](#quick-reference--all-steps-in-one-table)
+18. [Small glossary](#small-glossary)
+19. [Where to get help](#where-to-get-help)
 
 ---
 
@@ -469,6 +470,34 @@ feat: step 9 — port dashboard module screens from legacy app
 
 ---
 
+## Step 10 — what we did, why, and how
+
+**Status: ✅ Step 10 is complete. Migration finished.**
+
+Ship-ready polish: SEO, deploy notes, and CI.
+
+### What we did
+
+1. **SEO & sharing** — `metadataBase`, Open Graph, Twitter cards; home JSON-LD (`MarketingJsonLd`); dynamic **`opengraph-image.tsx`**; `robots.ts`, `sitemap.ts`, `manifest.ts`; dashboard **`noindex`**.
+2. **`NEXT_PUBLIC_SITE_URL`** — [`.env.example`](../.env.example) and [`DEPLOY.md`](./DEPLOY.md).
+3. **CI** — [`.github/workflows/ci.yml`](../.github/workflows/ci.yml) (`typecheck`, `lint`, `build`).
+4. **Lint** — ignore `backup/` in ESLint; hydration-friendly `useSyncExternalStore` for footer year and dashboard state.
+5. **`site.ts`** — long meta description aligned with legacy landing.
+
+### What you should see locally
+
+- **`/robots.txt`**, **`/sitemap.xml`**, view-source on `/` for JSON-LD.
+- `npm run lint` — no errors (after `backup/` ignored).
+- Deploy with `NEXT_PUBLIC_SITE_URL` set — OG URLs use your domain.
+
+Suggested commit:
+
+```text
+chore: step 10 — SEO, deploy docs, and CI polish
+```
+
+---
+
 ## Project folders (where everything lives)
 
 ```
@@ -480,8 +509,9 @@ NextLane/                          ← project root (your Git repo)
 │   ├── README.md                  ← future API (empty for now)
 │   └── package.json
 ├── docs/
-│   ├── BEGINNER_GUIDE.md          ← this file (Steps 1–7 detailed)
+│   ├── BEGINNER_GUIDE.md          ← this file (Steps 1–10)
 │   ├── DATA_LAYER.md              ← Step 7 data guide
+│   ├── DEPLOY.md                  ← Step 10 deploy guide
 │   ├── DESIGN_TOKENS.md           ← Step 2 token cheat sheet
 │   └── MIGRATION_ROADMAP.md       ← short step table
 ├── public/                        ← images, icons (served as-is)
@@ -581,21 +611,6 @@ Why this helps beginners: your Git history becomes a **tutorial** — each commi
 
 ---
 
-## Step 10 — preview (what and how)
-
-Steps **1–9** are documented above (not removed from this guide).
-
-### Step 10 — Polish and ship readiness
-
-| | |
-|---|---|
-| **What** | SEO **metadata**, Open Graph, favicon, CSV export behavior, clean dead code, README for deploy |
-| **Why** | Professional finish; ready for Vercel or similar hosting |
-| **How** | `metadata` in layouts; verify `npm run build` + `lint`; document env vars; optional note on `backend/` integration |
-| **You check** | Production build works; pages have correct titles; no broken links |
-
----
-
 ## Quick reference — all steps in one table
 
 | Step | What you get | Main folders |
@@ -609,7 +624,7 @@ Steps **1–9** are documented above (not removed from this guide).
 | 7 ✅ | Typed `data.json` | `src/data/`, `types/demo.ts` |
 | 8 ✅ | Dashboard frame | `src/app/dashboard/`, `dashboard-shell.css` |
 | 9 ✅ | Dashboard screens | `screens/`, `dashboard-screens.css`, `dashboardMod.ts` |
-| 10 | SEO, polish, deploy notes | `src/app`, `README.md`, `docs/` |
+| 10 ✅ | SEO, polish, deploy | `DEPLOY.md`, `sitemap.ts`, CI workflow |
 
 For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION_ROADMAP.md).
 
@@ -635,7 +650,7 @@ For a compact version of this table, see also [MIGRATION_ROADMAP.md](./MIGRATION
 1. **This guide** — `docs/BEGINNER_GUIDE.md`  
 2. **Short roadmap** — `docs/MIGRATION_ROADMAP.md`  
 3. **Old working UI** — open files in `backup/legacy-static-site/`  
-4. **Next step in chat** — after you push, say e.g. **“Step 10”** and we continue in order  
+4. **Deploy** — see [`docs/DEPLOY.md`](./DEPLOY.md) when you are ready to host  
 
 Official docs (when you are curious, not required now):
 
@@ -645,4 +660,4 @@ Official docs (when you are curious, not required now):
 
 ---
 
-*Last updated: Steps **1–9** documented in full above. Step 10 = polish and ship readiness.*
+*Last updated: Steps **1–10** complete. Deploy: [`DEPLOY.md`](./DEPLOY.md).*

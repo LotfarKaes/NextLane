@@ -10,7 +10,8 @@ import {
 } from "react";
 import { DASHBOARD_STORAGE_KEY } from "@/config/dashboard";
 import { getDemoData } from "@/data/loadDemoData";
-import { DEFAULT_DASHBOARD_STATE, useDashboardState } from "@/hooks/useDashboardState";
+import { getActiveExampleId } from "@/lib/dashboardExample";
+import { DEFAULT_DASHBOARD_STATE, replaceDashboardSnapshot, useDashboardState } from "@/hooks/useDashboardState";
 import type { DashboardState } from "@/types/dashboard";
 import type { DemoExample, ExampleId } from "@/types/demo";
 
@@ -58,13 +59,14 @@ export function DashboardProvider({ children }: { children: ReactNode }) {
     } catch {
       /* ignore */
     }
-    setStatePersisted(() => fresh);
-  }, [setStatePersisted]);
+    replaceDashboardSnapshot(fresh);
+  }, []);
 
   const currentExample = useMemo(() => {
     const data = getDemoData();
-    return data.examples.find((e) => e.id === state.ex) ?? data.examples[0];
-  }, [state.ex]);
+    const id = getActiveExampleId(state);
+    return data.examples.find((e) => e.id === id) ?? data.examples[0];
+  }, [state.ex, state.setup]);
 
   const value = useMemo(
     () => ({

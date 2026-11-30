@@ -1,35 +1,25 @@
 "use client";
 
-import { CopyBlock, CopyButton } from "@/components/dashboard/ui/CopyButton";
-import { NoteBanner } from "@/components/dashboard/ui/NoteBanner";
+import { CopyButton } from "@/components/dashboard/ui/CopyButton";
 import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { modAnalysis } from "@/data/dashboardMod";
+import { getActiveExample, getActiveExampleId } from "@/lib/dashboardExample";
 
 export function AuditScreen() {
-  const { state, currentExample } = useDashboard();
-  const ex = currentExample!;
-  const a = modAnalysis(state.ex);
+  const { state } = useDashboard();
+  const exampleId = getActiveExampleId(state);
+  const ex = getActiveExample(state);
+  const site = state.setup?.site?.trim() || ex?.site || "your site";
+  const a = modAnalysis(exampleId);
 
   return (
     <>
       <ScreenHead
         kicker="Feature 01"
         title="Website positioning & competitor analyzer"
-        lede={`A simulated scan of ${ex.site}: the 5-second messaging test, sharper headlines, defined buyer profiles and your direct competitors.`}
+        lede={`Positioning review for ${site}: sharper headlines, buyer profiles, and competitors tailored to your offer.`}
       />
-      <NoteBanner kind="warn">
-        This is a simulated scan of <b>{ex.site}</b>. In the real product your live site is crawled the same way — verify
-        every suggestion before shipping.
-      </NoteBanner>
-
-      <div className="subhead">The 5-second test</div>
-      <div className="card">
-        <div className="bad-headline">{a.currentHeadline}</div>
-        <div className="verdict">
-          <b>Verdict:</b> {a.verdict}
-        </div>
-      </div>
 
       <div className="subhead">Rewritten headlines</div>
       <div className="card">
