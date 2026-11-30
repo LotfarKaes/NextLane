@@ -6,12 +6,14 @@ import { useState } from "react";
 import { Modal } from "@/components/dashboard/ui/Modal";
 import { ScreenHead } from "@/components/dashboard/ui/ScreenHead";
 import { useDashboard } from "@/components/dashboard/DashboardProvider";
+import { useAuth } from "@/components/providers/AuthProvider";
 import { useTheme } from "@/components/providers/ThemeProvider";
 import { getDemoData } from "@/data/loadDemoData";
 
 export function SettingsScreen() {
   const router = useRouter();
   const { state, resetDemo, toast, currentExample } = useDashboard();
+  const { user, logout } = useAuth();
   const { theme, setTheme } = useTheme();
   const [confirmReset, setConfirmReset] = useState(false);
   const data = getDemoData();
@@ -21,6 +23,29 @@ export function SettingsScreen() {
   return (
     <>
       <ScreenHead kicker="Account" title="Settings" lede="Demo preferences. Everything is stored in your browser only — reset any time." />
+
+      {user ? (
+        <div className="card" style={{ marginBottom: 16 }}>
+          <h3 style={{ marginBottom: 8 }}>Signed in</h3>
+          <p style={{ fontSize: "0.88rem", marginBottom: 4 }}>
+            <b>{user.fullName}</b> — {user.email}
+          </p>
+          <div style={{ display: "flex", gap: 8, flexWrap: "wrap", marginBottom: 14 }}>
+            <span className="chip">{user.provider === "google" ? "Google" : "Email"}</span>
+          </div>
+          <button
+            type="button"
+            className="btn btn-ghost btn-sm"
+            onClick={() => {
+              logout();
+              router.push("/login");
+              toast("Logged out");
+            }}
+          >
+            Log out
+          </button>
+        </div>
+      ) : null}
 
       <div className="card" style={{ marginBottom: 16 }}>
         <h3 style={{ marginBottom: 8 }}>Project</h3>

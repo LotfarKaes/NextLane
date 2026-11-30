@@ -1,8 +1,8 @@
 import type { Metadata } from "next";
 import "@/styles/dashboard-shell.css";
 import "@/styles/dashboard-screens.css";
-import { DashboardProvider } from "@/components/dashboard/DashboardProvider";
-import { DashboardShell } from "@/components/dashboard/DashboardShell";
+import "@/styles/auth.css";
+import { DashboardLayoutClient } from "@/components/dashboard/DashboardLayoutClient";
 import { dashboardMetadata } from "@/lib/metadata";
 
 export const metadata: Metadata = dashboardMetadata(
@@ -11,9 +11,5 @@ export const metadata: Metadata = dashboardMetadata(
 );
 
 export default function DashboardLayout({ children }: { children: React.ReactNode }) {
-  return (
-    <DashboardProvider>
-      <DashboardShell>{children}</DashboardShell>
-    </DashboardProvider>
-  );
+  return <DashboardLayoutClient>{children}</DashboardLayoutClient>;
 }
