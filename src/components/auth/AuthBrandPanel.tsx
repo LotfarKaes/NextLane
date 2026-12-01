@@ -1,5 +1,6 @@
 import Link from "next/link";
 import { BrandLogo } from "@/components/layout/BrandLogo";
+import { FooterYear } from "@/components/layout/FooterYear";
 
 export function AuthBrandPanel() {
   return (
@@ -14,7 +15,9 @@ export function AuthBrandPanel() {
           you connect a real backend.
         </p>
       </div>
-      <p style={{ fontSize: "0.8rem", color: "var(--muted)" }}>© {new Date().getFullYear()} NextLane</p>
+      <p style={{ fontSize: "0.8rem", color: "var(--muted)" }}>
+        © <FooterYear /> NextLane
+      </p>
     </aside>
   );
 }

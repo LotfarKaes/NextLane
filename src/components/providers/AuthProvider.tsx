@@ -4,14 +4,13 @@ import {
   createContext,
   useCallback,
   useContext,
-  useEffect,
   useMemo,
-  useState,
+  useSyncExternalStore,
   type ReactNode,
 } from "react";
 import {
   findUserByEmail,
-  readSession,
+  readSessionSnapshot,
   registerUser,
   toAuthUser,
   validateLogin,
@@ -34,18 +33,49 @@ type AuthContextValue = {
 
 const AuthContext = createContext<AuthContextValue | null>(null);
 
-export function AuthProvider({ children }: { children: ReactNode }) {
-  const [user, setUser] = useState<AuthUser | null>(null);
-  const [hydrated, setHydrated] = useState(false);
+const AUTH_STORE_EVENT = "ll-auth-store-changed";
 
-  useEffect(() => {
-    setUser(readSession());
-    setHydrated(true);
-  }, []);
+function subscribeAuth(onChange: () => void) {
+  if (typeof window === "undefined") return () => {};
+  const handler = () => onChange();
+  window.addEventListener(AUTH_STORE_EVENT, handler);
+  window.addEventListener("storage", handler);
+  return () => {
+    window.removeEventListener(AUTH_STORE_EVENT, handler);
+    window.removeEventListener("storage", handler);
+  };
+}
+
+function notifyAuthStore() {
+  if (typeof window !== "undefined") {
+    window.dispatchEvent(new Event(AUTH_STORE_EVENT));
+  }
+}
+
+export function AuthProvider({ children }: { children: ReactNode }) {
+  const sessionRaw = useSyncExternalStore(
+    subscribeAuth,
+    readSessionSnapshot,
+    () => "",
+  );
+  const hydrated = useSyncExternalStore(
+    subscribeAuth,
+    () => true,
+    () => false,
+  );
+
+  const user = useMemo((): AuthUser | null => {
+    if (!sessionRaw) return null;
+    try {
+      return JSON.parse(sessionRaw) as AuthUser;
+    } catch {
+      return null;
+    }
+  }, [sessionRaw]);
 
   const persist = useCallback((next: AuthUser | null) => {
     writeSession(next);
-    setUser(next);
+    notifyAuthStore();
   }, []);
 
   const login = useCallback(

@@ -18,11 +18,16 @@ function writeUsers(users: StoredUser[]) {
   localStorage.setItem(USERS_KEY, JSON.stringify(users));
 }
 
+/** Stable string for `useSyncExternalStore` — must not parse to a new object each call. */
+export function readSessionSnapshot(): string {
+  if (typeof window === "undefined") return "";
+  return localStorage.getItem(SESSION_KEY) ?? "";
+}
+
 export function readSession(): AuthUser | null {
-  if (typeof window === "undefined") return null;
+  const raw = readSessionSnapshot();
+  if (!raw) return null;
   try {
-    const raw = localStorage.getItem(SESSION_KEY);
-    if (!raw) return null;
     return JSON.parse(raw) as AuthUser;
   } catch {
     return null;
