@@ -16,7 +16,6 @@ export function AuditScreen() {
   return (
     <>
       <ScreenHead
-        kicker="Feature 01"
         title="Website positioning & competitor analyzer"
         lede={`Positioning review for ${site}: sharper headlines, buyer profiles, and competitors tailored to your offer.`}
       />

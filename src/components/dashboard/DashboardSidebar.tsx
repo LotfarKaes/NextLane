@@ -42,23 +42,12 @@ export function DashboardSidebar() {
               >
                 <DashboardNavIcon id={item.icon} />
                 <span>{item.label}</span>
-                {"num" in item && item.num ? <span className="nav-num">{item.num}</span> : null}
               </Link>
             );
           })}
         </div>
       ))}
 
-      <div className="sidebar-foot">
-        <div className="card">
-          <h4>All data is simulated</h4>
-          <p>This demo never calls an AI or crawls a site. Every screen runs on local sample data.</p>
-          <Link href="/" className="btn btn-soft btn-sm btn-block no-underline hover:no-underline">
-            <DashboardNavIcon id="home" size={14} />
-            Back to landing page
-          </Link>
-        </div>
-      </div>
     </aside>
   );
 }

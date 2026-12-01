@@ -53,7 +53,6 @@ export function BuyersScreen() {
   return (
     <>
       <ScreenHead
-        kicker="Feature 03"
         title="High-intent buyer & community finder"
         lede="People already asking for what you sell — with a helpful, non-spammy reply drafted for each. Answer first, link second."
       />

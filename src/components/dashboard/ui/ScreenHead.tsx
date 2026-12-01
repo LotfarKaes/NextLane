@@ -6,7 +6,7 @@ export function ScreenHead({
   lede,
   actions,
 }: {
-  kicker: string;
+  kicker?: string;
   title: string;
   lede?: string;
   actions?: ReactNode;
@@ -15,7 +15,7 @@ export function ScreenHead({
     <div className="screen-head">
       <div className="screen-head-row">
         <div>
-          <span className="kicker">{kicker}</span>
+          {kicker ? <span className="kicker">{kicker}</span> : null}
           <h2>{title}</h2>
           {lede ? <p className="lede">{lede}</p> : null}
         </div>

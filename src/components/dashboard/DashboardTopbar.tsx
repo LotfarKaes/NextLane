@@ -38,11 +38,6 @@ export function DashboardTopbar() {
         ) : null}
       </div>
 
-      <span className="demo-badge">
-        <i aria-hidden />
-        <span>Demo mode: data is simulated</span>
-      </span>
-
       <div className="topbar-right">
         <ThemeToggle />
         <div className="avatar" title={authUser ? `${authUser.fullName} (${authUser.email})` : name}>

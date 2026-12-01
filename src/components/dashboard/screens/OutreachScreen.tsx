@@ -48,7 +48,6 @@ export function OutreachScreen() {
   return (
     <>
       <ScreenHead
-        kicker="Feature 06"
         title="Outreach & creator partnership engine"
         lede="Influencers, bloggers, and community hosts ranked by audience fit — with openers and 3-step DM or email sequences so you partner instead of spam."
       />

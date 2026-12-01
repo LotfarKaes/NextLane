@@ -160,7 +160,6 @@ export function ScoreboardScreen() {
   return (
     <>
       <ScreenHead
-        kicker="Feature 09"
         title="Growth tracker & AI coach"
         lede="Log visitors, signups and hours each week. The coach reads your numbers and tells you exactly what to do more of, keep testing, and stop."
         actions={

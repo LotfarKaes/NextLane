@@ -156,15 +156,6 @@ export const featuresSection = {
       linkLabel: "Open Marketplaces ↗",
     },
     {
-      num: "08",
-      slug: "loops",
-      icon: "loops" as ModuleIconId,
-      title: "Viral Loop & Retention Booster",
-      description:
-        '"Powered by" badges, referral rewards, free mini-tools — plus three ready welcome emails that stop the leaky bucket before it starts.',
-      linkLabel: "Open Growth Loops ↗",
-    },
-    {
       num: "09",
       slug: "plan",
       icon: "plan" as ModuleIconId,

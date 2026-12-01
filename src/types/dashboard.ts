@@ -9,7 +9,6 @@ export type DashboardRoute =
   | "pack"
   | "seo"
   | "marketplaces"
-  | "loops"
   | "plan"
   | "scoreboard"
   | "settings";

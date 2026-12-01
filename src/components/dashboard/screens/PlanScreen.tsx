@@ -44,7 +44,6 @@ export function PlanScreen() {
   return (
     <>
       <ScreenHead
-        kicker="Feature 09"
         title="30-day daily action checklist"
         lede="The whole strategy broken into 2–3 small tasks per day. Small daily habits are what keep solo founders consistent until growth shows up."
       />

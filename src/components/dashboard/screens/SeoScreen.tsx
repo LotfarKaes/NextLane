@@ -36,7 +36,6 @@ export function SeoScreen() {
   return (
     <>
       <ScreenHead
-        kicker="Feature 05"
         title="Bottom-funnel SEO & AI search (GEO)"
         lede="Pages that catch buyers comparing tools on Google — and answer snippets that ChatGPT and Gemini can quote. Bottom-funnel first: comparisons, alternatives, FAQ."
       />

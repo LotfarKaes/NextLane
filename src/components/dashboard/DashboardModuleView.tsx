@@ -7,7 +7,6 @@ import { useDashboard } from "@/components/dashboard/DashboardProvider";
 import { AuditScreen } from "@/components/dashboard/screens/AuditScreen";
 import { BuyersScreen } from "@/components/dashboard/screens/BuyersScreen";
 import { ChannelsScreen } from "@/components/dashboard/screens/ChannelsScreen";
-import { LoopsScreen } from "@/components/dashboard/screens/LoopsScreen";
 import { MarketplacesScreen } from "@/components/dashboard/screens/MarketplacesScreen";
 import { OutreachScreen } from "@/components/dashboard/screens/OutreachScreen";
 import { PackScreen } from "@/components/dashboard/screens/PackScreen";
@@ -59,8 +58,6 @@ export function DashboardModuleView({ module }: { module: DashboardRoute }) {
       return <SeoScreen />;
     case "marketplaces":
       return <MarketplacesScreen />;
-    case "loops":
-      return <LoopsScreen />;
     case "plan":
       return <PlanScreen />;
     case "scoreboard":

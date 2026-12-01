@@ -21,7 +21,6 @@ export function ChannelsScreen() {
   return (
     <>
       <ScreenHead
-        kicker="Feature 02"
         title="Channel-fit & buyer match engine"
         lede="Your price point and audience, ranked by fit — then narrowed to the two channels that deserve 100% of your effort this month."
       />

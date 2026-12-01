@@ -35,7 +35,6 @@ export function PackScreen() {
   return (
     <>
       <ScreenHead
-        kicker="Feature 04"
         title="Directory & launch pack generator"
         lede="A ready-to-paste kit for launch sites: taglines, descriptions, feature bullets and a submission checklist per directory."
       />

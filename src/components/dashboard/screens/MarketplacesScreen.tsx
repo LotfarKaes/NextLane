@@ -15,7 +15,6 @@ export function MarketplacesScreen() {
   return (
     <>
       <ScreenHead
-        kicker="Feature 07"
         title="Integration & app marketplace launcher"
         lede="Listed inside ecosystems that already have buyers with credit cards out. Each card is a full store listing plus the setup steps to get approved."
       />
